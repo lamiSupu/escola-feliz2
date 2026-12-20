@@ -1,0 +1,172 @@
+Kutoma
+Kuwerenga manambala
+Pirewedwe
+Ukhondo
+Ababereki
+Basa ya pa nyumba
+Ndandanda ya ndzidzi
+Afrika
+Mavidiyo
+Kupita patsogolo
+Kwa banja
+Ndiani ali kupfunza?
+Cita akaunti yanga
+Cita akaunti inango
+Dzina langa
+Pyaka
+Mbava yanga
+Cita na kutoma
+Pita
+Bwerera
+Pukuta
+Moni! Tipfunze tikutsanzaya?
+Toma kupfunza
+Toma
+Pitiriza
+Moni, {0}! Mwafika mwadidi ku Escola Feliz.
+Moni, {0}! Pitiriza pomwe mudasiya: {1}.
+Cifuno canga ca lero
+pa nyenyezi 10 lero
+Cinesa ca ntsiku
+Tawira
+Mafala a ntsiku
+Ukufuna kupfunza ciani lero?
+Nyenyezi {0}
+Pfunza na mavidiyo
+Ona mavidiyo onsene
+Kuwerenga kwene
+Kupfunzira kuwerenga
+Thimizira
+Bulusa
+Wanza
+Gawa
+Onesesa
+Inango
+Tabela ya kuwanza
+Mabvuto a nkhani
+Phedzo
+Mpikisano wa masegundu 60
+Njira za kukumbuka
+Mibvundzo ya mafala
+Makadi a mafala
+Longa mafala
+Mafala manango
+Cipwitikizi
+Cingerezi
+Cifulansa
+Mbava
+Pinyama
+Manambala
+Banja
+Sikola
+Mwadidi kakamwe!
+Pyakudabwisa!
+Mwadidi!
+Mwadidi kupiringana!
+{0} Mwagumana nyenyezi.
+{0} Mwagumana nyenyezi. {1}
+Ndi ineyi tayu. Yesera pontho!
+Mbvundzo {0} wa {1}
+Tsanzaya pontho
+Mwamalisa!
+Ukhondo: kusunga thupi langa
+Kusamba manja mwadidi
+Nyowesa manja na madzi akucena.
+Ikha sabau mbucita thovu lizinji.
+Pakhula zikhatho, kumbuyo kwa manja na pakati pa minwe.
+Leka kuduwala nzala na minwe mikulu.
+Pakhula masegundu 20.
+Tsuka na madzi mbuyumisa na toalha yakucena.
+Kutsuka mano: minutu 2
+Ndandanda yanga ya lero
+Undimomwene peno uthambi?
+Undimomwene
+Uthambi
+Kulemedza ababereki na akulu
+Mungacita ciani?
+Mitemo ya oro
+Mabasa a kuphedza pa nyumba
+Tsamba ya ufuni
+Kucita basa ya pa nyumba
+Mabasa anga
+Thimizira
+Wotcha ya kupfunza
+Malango a kupfunza mwadidi
+Ndzidzi wa kupfunza na wa kugona
+Ndandanda yanga ya ntsiku zonsene
+Ndisafunika kugona ndzidzi uponi?
+Toera kugona mwadidi
+Ndandanda ya kupfunza ya sumana
+Segunda
+Terça
+Quarta
+Quinta
+Sexta
+Sabudu
+Dimingu
+Mavidiyo a mapfunziro
+Tithimizire!
+Mbava
+Kusamba manja
+Kutsuka mano
+Mafala a mphambvu
+Ntsiku yanga
+Kupita patsogolo kwanga
+Nyenyezi pa ndima iri yonsene
+Mendalha zanga
+Mendalha inatowera
+Nyenyezi yakutoma
+Nyenyezi ikulu
+Mendalha ipswa: {0}!
+Cifuno ca lero cakwanisika!
+Moni! Ine ndine Kanyenyezi. Sankhula ndima toera kutoma!
+Moni, {0}! Ine ndine Kanyenyezi. Sankhula ndima toera kutoma!
+Mwadidi! Nyenyezi inango!
+Mukucita mwadidi kakamwe!
+Pitiriza tenepo!
+Nkhabe pyace, yesera pontho!
+Munakwanisa!
+Manja akucena, thupi lakuwanga!
+Afrika iri na madziko 54. Musadziwa onsene?
+Ndatenda
+Ndilekerereni
+Mai
+Baba
+Kwa banja na apfunzisi
+Kuthimizira, kubulusa, tabela na mabvuto.
+Manja, mano na kusamba.
+Ulemu, phedzo na ufuni.
+Mabasa na wotcha ya kupfunza.
+Ndandanda na ndzidzi wa kugona.
+Madziko, cirengedwe, mbiri na miambo.
+Cipwitikizi, Cingerezi na Cifulansa.
+Afrika: ndzidziwo zonsene
+Madziko na mizinda mikulu
+Cirengedwe na dziko
+Mbiri na anthu akudziwika
+Miambo na makhalidwe
+Mapa ya Afrika
+Nzinda ukulu
+Cigawo
+Ntsanzo wa madziko
+Mizinda mikulu
+Mbendera
+Iri kupi?
+{0}: nzinda ukulu ndi uponi?
+Mbendera ino ndi ya dziko liponi?
+Saka pa mapa: {0}
+Undimomwene! Mwagumana nyenyezi.
+Ndi ineyi tayu. Yesera pontho!
+Inatowera
+Mukhadziwa kuti…
+Yesera pidapfunza imwe
+Pirewedwe pya boma
+Pirewedwe pya basa
+Pisalongedwa pontho
+Kumpoto kwa Afrika
+Kumadokero kwa Afrika
+Pakati pa Afrika
+Kummawa kwa Afrika
+Kumwera kwa Afrika
+Sankhula dziko
+Pyakulungama: {0}

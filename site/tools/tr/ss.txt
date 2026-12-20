@@ -1,0 +1,126 @@
+Yakha i-akhawunti yami
+Yakha lenye i-akhawunti
+Iminyaka
+Umbala wami
+Yakha bese uyacala
+Ngena
+Buyela emuva
+Sula
+Cala kufundza
+Sawubona, {0}! Chubeka lapho ugcine khona: {1}.
+etinkanyeti leti-10 lamuhla
+Phendvula
+Umusho welilanga
+Tinkanyeti leti-{0}
+Fundza ngemavidiyo
+Buka onkhe emavidiyo
+Indlela yekubala
+Kutijwayeta kubala
+Hlanganisa
+Susa
+Phindzaphindza
+Hlukanisa
+Lenye
+Lithebula lekuphindzaphindza
+Tinkinga tetindzaba
+Lusito
+Umjaho wemasekhondi la-60
+Emacebo ekucabanga
+Imibuto yemagama
+Emakhadi emagama
+Hlela umusho
+Lomunye umusho
+SiPutukezi
+SiNgisi
+SiFulentji
+Kuyamangalisa!
+Kuhle kakhulu!
+{0} Utfole inkanyeti. {1}
+Inhlanzeko: kunakekela umtimba wami
+Indlela yekugeza tandla kahle
+Manzisa tandla ngemanti lahlantekile.
+Faka insipho wente libhubhudze lelinyenti.
+Hlikihla tintfo, emuva kwetandla nasemkhatsini weminwe.
+Ungakhohlwa tinzipho netitsupho.
+Hlikihla imizuzwana lengu-20.
+Geza ngemanti bese wesula ngelithawula lelihlantekile.
+Kugeza emazinyo: imizuzu lemi-2
+Luhla lwami lwanamuhla
+Liciniso noma emanga?
+Kuhlonipha batali nalabadzala
+Ungentani?
+Imitsetfo yegolide
+Imisebenti yekusita ekhaya
+Incwadzi yelutsandvo
+Kwenta umsebenti wasekhaya
+Imisebenti yami
+Engeta
+Liwashi lekufundza
+Emaseluleko ekufundza kahle
+Sikhatsi sekufundza nesekulala
+Luhlelo lwami lwemalanga onkhe
+Kufanele ngilale ngasikhatsi sini?
+Kulala kahle
+Luhlelo lwekufundza lweliviki
+Emavidiyo etifundvo
+Asihlanganise!
+Imibala
+Kugeza tandla
+Kugeza emazinyo
+Emagama emlingo
+Lilanga lami
+Inchubekelembili yami
+Tinkanyeti ngesihloko
+Tindondo tami
+Indondo lelandzelako
+Inkanyeti yekucala
+Inkanyeti lenkhulu
+Indondo lensha: {0}!
+Inhloso yanamuhla ifezekile!
+Sawubona! NginguNkanyetana. Khetsa sihloko kute ucale!
+Sawubona, {0}! NginguNkanyetana. Khetsa sihloko kute ucale!
+Kuhle! Lenye inkanyeti!
+Wenta kahle kakhulu!
+Chubeka kanjalo!
+Akunandzaba, zama futsi!
+Utawukhona!
+Tandla letihlantekile, umtimba lophilile!
+I-Afrika inemave langu-54. Uyawati onkhe?
+Kwemndeni nabotishela
+Kuhlanganisa, kususa, emathebula netinkinga.
+Tandla, emazinyo nekugeza.
+Inhlonipho, lusito nelutsandvo.
+Imisebenti yasekhaya neliwashi lekufundza.
+Luhlelo nesikhatsi sekulala.
+Emave, imvelo, umlandvo nemasiko.
+SiPutukezi, siNgisi nesiFulentji.
+I-Afrika: lwati lolujwayelekile
+Emave nemadolobha lamakhulu
+Imvelo nejografi
+Umlandvo nebantfu labadvumile
+Emasiko nemihambo
+Libalave le-Afrika
+Lidolobha lelikhulu
+Sifundza
+Ligeyimu lemave
+Emadolobha lamakhulu
+Emafulegi
+Ikuphi?
+{0}: lidolobha lelikhulu ngumuphi?
+Lelifulegi ngelaliphi live?
+Tfola ebalaveni: {0}
+Kulungile! Utfole inkanyeti.
+Akusilo. Zama futsi!
+Lokulandzelako
+Bewati yini kutsi…
+Hlola loko lokufundzile
+Tilimi tetemtsetfo
+Tilimi tekusebenta
+Kuphindze kukhulunywe
+Inyakatfo ye-Afrika
+Ngasentshonalanga ye-Afrika
+Emkhatsini we-Afrika
+Ngasemphumalanga ye-Afrika
+Ningizimu ye-Afrika
+Khetsa live
+Letilungile: {0}

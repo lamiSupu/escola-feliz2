@@ -1,0 +1,7 @@
+{
+  "appId": "ao.escolafeliz.app",
+  "appName": "Escola Feliz",
+  "webDir": "www",
+  "android": { "backgroundColor": "#ffc93c" },
+  "ios": { "backgroundColor": "#ffc93c", "contentInset": "never" }
+}

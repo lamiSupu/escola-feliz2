@@ -1,0 +1,172 @@
+Doodaa
+Jaatee
+Kangolu
+Seneyaa
+Wuluulaalu
+Suu dookuu
+Waatoo
+Afiriki
+Widiyoolu
+Ñaatoo
+Dimbaayaa ye
+Jumaa le kalandiŋ?
+Ŋ na konti dadaa
+Konti doo dadaa
+Ŋ too
+Siinoo
+Ŋ na kulee
+Dadaa aniŋ doodaa
+Duŋ
+Muru
+Ñiniŋ
+Salaamaalekum! Ñ ye kalandi tuluŋo la?
+Kalandiroo doodaa
+Doodaa
+Taa ñaato
+Salaamaalekum, {0}! Ali be Escola Feliz.
+Salaamaalekum, {0}! Taa ñaato i loota daameŋ: {1}.
+Ŋ na kayiroo bii
+looloo 10 kaŋ bii
+Luŋo la kuŋkoo
+Jaabi
+Luŋo la kumoo
+I lafita mun kalandiŋ bii?
+Looloo {0}
+Kalandi widiyoolu la
+Widiyoolu bee juubee
+Jaatee dookuu ñaa
+Jaatee karandiroo
+Kafu
+Bondi
+Siyaayandi
+Talaa
+Juubee
+Doo
+Siyaayandiroo taabulu
+Taariyaa kuŋkoolu
+Maakoyiroo
+Bori segondi 60
+Miiroo feeroolu
+Kumoolu ñininkaaroo
+Kumoolu kaartoolu
+Kumoo tilindi
+Kumoo doo
+Portugiisikaŋo
+Angilekaŋo
+Faransikaŋo
+Kuleelu
+Suboolu
+Jaateelu
+Dimbaayaa
+Karambuŋo
+A beteyaata baake!
+A kabakoota!
+A beteyaata!
+A beteyaata baake baake!
+{0} I ye looloo soto.
+{0} I ye looloo soto. {1}
+Wo nte. I la kata kotenke!
+Ñininkaaroo {0} {1} kono
+Tulumaa kotenke
+I baraŋ!
+Seneyaa: ŋ fatoo kanta
+Bulu kuu dookuu ñaa
+I buloo sooñi jiyo seneyaata la.
+Saafuno laa aniŋ fuuraa jamaa dadaa.
+Bulu kono, bulu kooma aniŋ bulukondiŋolu teema muuru.
+Kana ñiñaa bulu ñoŋolu aniŋ bulukondiŋo baa la.
+A muuru segondi 20.
+A kuu jiyo la aniŋ a jaa fani seneyaata la.
+Ñiŋolu kuu: miniti 2
+Ŋ na lisitoo bii
+Tooñaa waraŋ faniyaa?
+Tooñaa
+Faniyaa
+Wuluulaalu aniŋ keebaalu horomandi
+I be mun ne dookuu la?
+Sanu sariyoolu
+Suu kono maakoyiroo dookuwolu
+Kanoo kaayitoo
+Suu dookuu ke
+Ŋ na dookuwolu
+Laa
+Kalandiroo waatoo
+Kalandiroo betoo yaamaarilu
+Kalandiroo aniŋ siinoo waatoo
+Ŋ na luŋ-wo-luŋ dookuwolu
+Waati jumaa le ŋ si siinoo?
+Ka siinoo beteyaa
+Lookuŋo kalandiroo
+Tenaŋ
+Talaata
+Arabaa
+Arajumaa
+Arajumaa feteŋ
+Sibiti
+Dimaasi
+Kalandiroo widiyoolu
+Ñ ye kafu!
+Kuleelu
+Bulu kuu
+Ñiŋolu kuu
+Kumoo kabakoolu
+Ŋ na luŋo
+Ŋ na ñaatoo
+Looloolu kumakaŋ kiliŋ-kiliŋ
+Ŋ na medaayoolu
+Medaayoo naalaa
+Looloo foloo
+Looloo baa
+Medaayoo kutoo: {0}!
+Bii kayiroo dafata!
+Salaamaalekum! Nte mu Lolu Dindiŋo le ti. Kumakaŋ tomboŋ ka doodaa!
+Salaamaalekum, {0}! Nte mu Lolu Dindiŋo le ti. Kumakaŋ tomboŋ ka doodaa!
+A beteyaata! Looloo doo!
+I ye a ke baake!
+Taa ñaato teŋ!
+Kuu-wo-kuu nte, i la kata kotenke!
+I be a noo la!
+Bulu seneyaata, fatoo kendeyaata!
+Afiriki ye bankoolu 54 le soto. I ye i bee loŋ?
+Abaraka
+Hakko
+Baa
+Faa
+Dimbaayaa aniŋ karammoolu ye
+Kafu, bondi, taabuloolu aniŋ kuŋkoolu.
+Buloolu, ñiŋolu aniŋ kuuroo.
+Horomoo, maakoyiroo aniŋ kanoo.
+Dookuwolu aniŋ kalandiroo waatoo.
+Luŋ-wo-luŋ dookuwolu aniŋ siinoo waatoo.
+Bankoolu, daaliroo, taariyaa aniŋ aadoolu.
+Portugiisikaŋo, Angilekaŋo aniŋ Faransikaŋo.
+Afiriki: loŋiroo bee
+Bankoolu aniŋ saatee baalu
+Daaliroo aniŋ bankoo loŋiroo
+Taariyaa aniŋ mooloo tooyaalu
+Aadoolu aniŋ landoolu
+Afiriki kaartoo
+Saatee baa
+Tundoo
+Bankoolu tulumoo
+Saatee baalu
+Darapoolu
+A be daameŋ?
+{0}: a saatee baa mu mun ne ti?
+Ñiŋ darapoo mu banku jumaa le taa ti?
+A ñini kaartoo kaŋ: {0}
+Tooñaa! I ye looloo soto.
+Wo nte. I la kata kotenke!
+Naalaa
+I ye a loŋ ko…
+I la kalandiroo ñininkaa
+Kangolu foloo
+Dookuu kangolu
+Ka a fo fanaŋ
+Afiriki saheloo
+Afiriki tilijii
+Afiriki teema
+Afiriki tilibo
+Afiriki bankoo worodu
+Banku tomboŋ
+Tooñaa: {0}

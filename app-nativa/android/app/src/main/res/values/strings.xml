@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Escola Feliz</string>
+    <string name="title_activity_main">Escola Feliz</string>
+    <string name="package_name">ao.escolafeliz.app</string>
+    <string name="custom_url_scheme">ao.escolafeliz.app</string>
+</resources>

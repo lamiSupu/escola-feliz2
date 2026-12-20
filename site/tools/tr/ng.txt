@@ -1,0 +1,172 @@
+Etameko
+Omavalu
+Omalaka
+Okukala ku na yela
+Ovavali
+Oilonga yokeumbo
+Omafimbo
+Afrika
+Ovidio
+Elalakanepo
+Kuukwaneumbo
+Olyelye ta lihongo?
+Shita akaunda yandje
+Shita akaunda imwe
+Edina landje
+Oule wonuumvo
+Ovala wandje
+Shita nokuhovela
+Inda mo
+Shuna
+Dima
+Wa uhala po! Natu lihonge tu dane?
+Hovela okulihonga
+Hovela
+Tsikila
+Wa uhala po, {0}! Wa tambulwa nawa muEscola Feliz.
+Wa uhala po, {0}! Tsikila apa wa kala wa fika: {1}.
+Elalakano lyandje lanena
+mututungu 10 nena
+Eshongo lyefiku
+Yamukula
+Etumbulo lyefiku
+Owa hala okulihonga shike nena?
+Ootungu {0}
+Lihonga nOvidio
+Tala ovidio adhihe
+Nkene haku valwa
+Omakonakono gokuvala
+Gwedha ko
+Kutha ko
+Indjipaleka
+Topola
+Tala
+Shimwe
+Etafula lyokwiindjipaleka
+Omaupyakadhi gomahokolo
+Ekwatho
+Etsiko lyoosekonde 60
+Iinima yokudhiladhila
+Omapulo gaatya
+Ookaada dhaatya
+Unga etumbulo
+Etumbulo limwe
+Oshiputu
+Oshiingilisa
+Oshifulaanisa
+Omavala
+Iinamwenyo
+Oonomola
+Uukwaneumbo
+Osikola
+Nawa unene!
+Oshikumithi!
+Nawa!
+Nawa shi vule!
+{0} Wa mono onyothi.
+{0} Wa mono onyothi. {1}
+Hasho. Kendabala ishewe!
+Epulo {0} mo {1}
+Dana ishewe
+Wa mana!
+Okukala ku na yela: okusila oshimpwiyu olutu lwandje
+Nkene haku kosha iikaha nawa
+Tika iikaha yoye nomeya ga yela.
+Tula omuthithi e to ningi epuma olindji.
+Pukulula omapupu, konima yiikaha nopokati kominwe.
+Ino dhimbwa iinala nominwe dhimbwiyu.
+Pukulula oosekonde 20.
+Kosha nomeya e to kombe nekoshitho lya yela.
+Okukosha omayego: ominute 2
+Omusholondondo gwandje gwanena
+Oshili nenge iifundja?
+Oshili
+Iifundja
+Okusimaneka aavali naakuluntu
+Owa ningi shike?
+Oompango dhoshingoldo
+Iilonga yokukwathela peumbo
+Ontumwafo yohole
+Okulonga oilonga yokeumbo
+Iilonga yandje
+Gwedha ko
+Owili yokulihonga
+Omayele gokulihonga nawa
+Ethimbo lyokulihonga nolyokunangala
+Omulandu gwandje gwesiku kehe
+Ondi na okunangala potundi yini?
+Opo u kotoke nawa
+Omulandu gwokulihonga gwoshiwike
+Omaandaha
+Etiyali
+Etitatu
+Etine
+Etitano
+Olyomakaya
+Osoondaha
+Ovidio dhiilongo
+Natu gwedhe ko!
+Omavala
+Okukosha iikaha
+Okukosha omayego
+Iitya yiikumithi
+Esiku lyandje
+Elalakanepo lyandje
+Ootungu koshitopolwa kehe
+Oomedali dhandje
+Omedali tayi landula
+Onyothi yotango
+Onyothi onene
+Omedali ompe: {0}!
+Elalakano lyanena olya gwanithwa!
+Wa uhala po! Ongame Kanyothi. Hogolola oshilongwa u hovele!
+Wa uhala po, {0}! Ongame Kanyothi. Hogolola oshilongwa u hovele!
+Nawa! Onyothi yimwe!
+Oto ningi nawa unene!
+Tsikila ngaaka!
+Kapu na uupyakadhi, kendabala ishewe!
+Oto vulu!
+Iikaha ya yela, olutu lwa kola!
+Afrika oyi na iilongo 54. Owu yi shi ayihe?
+Tangi
+Ombili
+Meme
+Tate
+Kuukwaneumbo naalongi
+Okugwedha, okukutha, omatafula nomaupyakadhi.
+Iikaha, omayego nokwiikosha.
+Esimaneko, ekwatho nohole.
+Iilonga nowili yokulihonga.
+Omulandu nethimbo lyokunangala.
+Iilongo, ombepo, ondjokonona nomithigululwakalo.
+Oshiputu, Oshiingilisa nOshifulaanisa.
+Afrika: ontseyo ayihe
+Iilongo noondoolopa dhopombanda
+Ombepo nopantu
+Ondjokonona naantu ya tseyika
+Omithigululwakalo nomikalo
+Omapa gwaAfrika
+Ondoolopa yopombanda
+Oshitopolwa
+Omudhano gwiilongo
+Oondoolopa dhopombanda
+Oombendela
+Oyi li peni?
+{0}: ondoolopa yopombanda oyini?
+Ombendela ndjika oyoshilongo shini?
+Konga pomapa: {0}
+Oshili! Wa mono onyothi.
+Hasho. Kendabala ishewe!
+Tayi landula
+Wa li wu shi kutya…
+Kendabala shoka wa lihonga
+Omalaka gopapangelo
+Omalaka giilonga
+Ohaga popiwa wo
+Uumbangalantu waAfrika
+Uuninginino waAfrika
+Pokati kaAfrika
+Uuzilongo waAfrika
+Uumbuwamu waAfrika
+Hogolola oshilongo
+Oshili: {0}

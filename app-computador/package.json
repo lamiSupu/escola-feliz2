@@ -1,0 +1,84 @@
+{
+  "name": "escola-feliz",
+  "productName": "Escola Feliz",
+  "version": "1.4.2",
+  "description": "Escola Feliz — exercícios para crianças da Iniciação à 6.ª classe",
+  "author": "Escola Feliz",
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "windows": "electron-builder --win",
+    "mac": "electron-builder --mac",
+    "linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "ao.escolafeliz.app",
+    "productName": "Escola Feliz",
+    "copyright": "Escola Feliz",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "www/**/*"
+    ],
+    "afterPack": "./afterPack.js",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Escola Feliz",
+      "artifactName": "Escola-Feliz-Instalar-Windows.exe",
+      "installerLanguages": [
+        "pt_PT",
+        "en_US",
+        "fr_FR"
+      ],
+      "language": "2070"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.education",
+      "icon": "build/icon.png",
+      "identity": null,
+      "artifactName": "Escola-Feliz-Mac-${arch}.zip"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Education",
+      "icon": "build/icon.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "resedit": "^2.0.3"
+  }
+}

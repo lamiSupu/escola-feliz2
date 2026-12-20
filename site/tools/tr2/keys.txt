@@ -1,0 +1,36 @@
+A minha classe
+Iniciação
+1.ª classe
+2.ª classe
+3.ª classe
+4.ª classe
+5.ª classe
+6.ª classe
+Língua Portuguesa
+Estudo do Meio e Ciências
+História e Geografia
+Caderno da {0}: {1} exercícios
+Já fizeste {0} de {1}.
+Continuar no n.º {0}
+Exercício n.º {0} de {1}
+Nível {0}
+Voltar aos exercícios
+Quanto é?
+Que número falta?
+Qual é o número maior?
+Que horas são?
+Que forma é esta?
+Que cor é esta?
+Pequeninos
+Onde está {0}?
+Onde está a letra {0}?
+Quantos há?
+Qual é o maior?
+Qual é o mais pequeno?
+Ouvir outra vez
+Tenta outra vez!
+Parabéns!
+#skip
+Estrelas
+Seguinte
+A mudar a língua…

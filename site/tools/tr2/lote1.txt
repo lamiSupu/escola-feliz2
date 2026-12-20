@@ -1,0 +1,370 @@
+== es
+Mi curso
+Preescolar
+1.º curso
+2.º curso
+3.º curso
+4.º curso
+5.º curso
+6.º curso
+Lengua Portuguesa
+Conocimiento del Medio y Ciencias
+Historia y Geografía
+Cuaderno de {0}: {1} ejercicios
+Ya has hecho {0} de {1}.
+Seguir en el n.º {0}
+Ejercicio n.º {0} de {1}
+Nivel {0}
+Volver a los ejercicios
+¿Cuánto es?
+¿Qué número falta?
+¿Cuál es el número mayor?
+¿Qué hora es?
+¿Qué forma es esta?
+¿Qué color es este?
+Pequeñitos
+¿Dónde está {0}?
+¿Dónde está la letra {0}?
+¿Cuántos hay?
+¿Cuál es el más grande?
+¿Cuál es el más pequeño?
+Escuchar otra vez
+¡Inténtalo otra vez!
+¡Enhorabuena!
+Aciertos
+Estrellas
+Siguiente
+Cambiando el idioma…
+== sw
+Darasa langu
+Chekechea
+Darasa la 1
+Darasa la 2
+Darasa la 3
+Darasa la 4
+Darasa la 5
+Darasa la 6
+Lugha ya Kireno
+Mazingira na Sayansi
+Historia na Jiografia
+Daftari la {0}: mazoezi {1}
+Umeshafanya {0} kati ya {1}.
+Endelea na Na. {0}
+Zoezi Na. {0} kati ya {1}
+Kiwango {0}
+Rudi kwenye mazoezi
+Ni ngapi?
+Namba gani inakosekana?
+Namba ipi ni kubwa zaidi?
+Ni saa ngapi?
+Umbo hili ni lipi?
+Rangi hii ni ipi?
+Watoto wadogo
+{0} iko wapi?
+Herufi {0} iko wapi?
+Kuna ngapi?
+Kipi ni kikubwa zaidi?
+Kipi ni kidogo zaidi?
+Sikiliza tena
+Jaribu tena!
+Hongera!
+Majibu sahihi
+Nyota
+Inayofuata
+Inabadilisha lugha…
+== ar
+صفّي
+الروضة
+الصف الأول
+الصف الثاني
+الصف الثالث
+الصف الرابع
+الصف الخامس
+الصف السادس
+اللغة البرتغالية
+دراسة البيئة والعلوم
+التاريخ والجغرافيا
+دفتر {0}: {1} تمرين
+أنجزت {0} من {1}.
+تابع عند رقم {0}
+التمرين رقم {0} من {1}
+المستوى {0}
+العودة إلى التمارين
+كم يساوي؟
+ما الرقم الناقص؟
+ما هو العدد الأكبر؟
+كم الساعة؟
+ما هذا الشكل؟
+ما هذا اللون؟
+الصغار
+أين {0}؟
+أين الحرف {0}؟
+كم يوجد؟
+أيها الأكبر؟
+أيها الأصغر؟
+استمع مرة أخرى
+حاول مرة أخرى!
+أحسنت!
+الإجابات الصحيحة
+النجوم
+التالي
+جارٍ تغيير اللغة…
+== ha
+Ajina ta
+Makarantar reno
+Aji na 1
+Aji na 2
+Aji na 3
+Aji na 4
+Aji na 5
+Aji na 6
+Harshen Portugal
+Nazarin Muhalli da Kimiyya
+Tarihi da Labarin Ƙasa
+Littafin {0}: atisaye {1}
+Ka riga ka yi {0} daga {1}.
+Ci gaba a lamba {0}
+Atisaye na {0} daga {1}
+Mataki {0}
+Koma ga atisaye
+Nawa ne?
+Wane lamba ya ɓace?
+Wane lamba ne mafi girma?
+Ƙarfe nawa ne?
+Wane siffa ne wannan?
+Wane launi ne wannan?
+Ƙananan yara
+Ina {0}?
+Ina harafin {0}?
+Guda nawa ne?
+Wanne ne mafi girma?
+Wanne ne mafi ƙanƙanta?
+Saurara kuma
+Sake gwadawa!
+Madalla!
+Amsoshi masu kyau
+Taurari
+Na gaba
+Ana canza harshe…
+== yo
+Kíláàsì mi
+Ilé-ẹ̀kọ́ àwọn ọmọdé
+Kíláàsì kìíní
+Kíláàsì kejì
+Kíláàsì kẹta
+Kíláàsì kẹrin
+Kíláàsì karùn-ún
+Kíláàsì kẹfà
+Èdè Pọtugí
+Ẹ̀kọ́ Àyíká àti Sáyẹ́nsì
+Ìtàn àti Jọ́gíráfì
+Ìwé {0}: àdánwò {1}
+O ti ṣe {0} nínú {1}.
+Tẹ̀síwájú ní nọ́mbà {0}
+Àdánwò nọ́mbà {0} nínú {1}
+Ìpele {0}
+Padà sí àwọn àdánwò
+Èló ni?
+Nọ́mbà wo ló sọnù?
+Nọ́mbà wo ló tóbi jù?
+Aago mélòó ló lù?
+Àwòrán wo nìyí?
+Àwọ̀ wo nìyí?
+Àwọn ọmọ kékeré
+Níbo ni {0} wà?
+Níbo ni lẹ́tà {0} wà?
+Mélòó ló wà?
+Èwo ló tóbi jù?
+Èwo ló kéré jù?
+Tún gbọ́
+Tún gbìyànjú!
+O kú iṣẹ́!
+Ìdáhùn tó tọ́
+Ìràwọ̀
+Èyí tó kàn
+À ń yí èdè padà…
+== am
+የእኔ ክፍል
+መዋለ ሕፃናት
+1ኛ ክፍል
+2ኛ ክፍል
+3ኛ ክፍል
+4ኛ ክፍል
+5ኛ ክፍል
+6ኛ ክፍል
+የፖርቱጋል ቋንቋ
+የአካባቢ ሳይንስ
+ታሪክና ጂኦግራፊ
+የ{0} ደብተር: {1} መልመጃዎች
+ከ{1} ውስጥ {0} ሰርተሃል።
+በቁጥር {0} ቀጥል
+መልመጃ ቁጥር {0} ከ{1}
+ደረጃ {0}
+ወደ መልመጃዎች ተመለስ
+ስንት ነው?
+የትኛው ቁጥር ጎደለ?
+ትልቁ ቁጥር የትኛው ነው?
+ስንት ሰዓት ነው?
+ይህ ምን ቅርጽ ነው?
+ይህ ምን ቀለም ነው?
+ትንንሾቹ
+{0} የት ነው?
+ፊደል {0} የት ነው?
+ስንት አሉ?
+ትልቁ የትኛው ነው?
+ትንሹ የትኛው ነው?
+እንደገና ስማ
+እንደገና ሞክር!
+እንኳን ደስ አለህ!
+ትክክለኛ መልሶች
+ኮከቦች
+ቀጣይ
+ቋንቋ እየተቀየረ ነው…
+== zu
+Ibanga lami
+Isikole sabancane
+Ibanga 1
+Ibanga 2
+Ibanga 3
+Ibanga 4
+Ibanga 5
+Ibanga 6
+IsiPutukezi
+Ezemvelo neSayensi
+Umlando neJografi
+Incwadi ye-{0}: imisebenzi engu-{1}
+Usuwenze engu-{0} kwengu-{1}.
+Qhubeka kunombolo {0}
+Umsebenzi onombolo {0} kwengu-{1}
+Izinga {0}
+Buyela emisebenzini
+Kuyini?
+Iyiphi inombolo engekho?
+Iyiphi inombolo enkulu?
+Yisikhathi sini?
+Yisimo sini lesi?
+Yimuphi umbala lona?
+Abancane
+Iphi i-{0}?
+Iphi incwadi {0}?
+Zingaki?
+Yikuphi okukhulu?
+Yikuphi okuncane?
+Lalela futhi
+Zama futhi!
+Halala!
+Izimpendulo ezifanele
+Izinkanyezi
+Okulandelayo
+Kushintshwa ulimi…
+== so
+Fasalkayga
+Xannaanada
+Fasalka 1aad
+Fasalka 2aad
+Fasalka 3aad
+Fasalka 4aad
+Fasalka 5aad
+Fasalka 6aad
+Luqadda Bortuqiiska
+Deegaanka iyo Sayniska
+Taariikhda iyo Juqraafiga
+Buugga {0}: {1} layli
+Waxaad sameysay {0} oo ka mid ah {1}.
+Ka sii wad lambar {0}
+Layliga lambar {0} ee {1}
+Heerka {0}
+Ku noqo layliyada
+Waa imisa?
+Lambarkee maqan?
+Lambarkee ugu weyn?
+Waa saacaddii meeqa?
+Waa qaabkee kani?
+Waa midabkee kani?
+Carruurta yaryar
+Xaggee {0} joogaa?
+Xaggee xarafka {0} yahay?
+Imisa ayaa jira?
+Kee ugu weyn?
+Kee ugu yar?
+Mar kale dhageyso
+Isku day mar kale!
+Hambalyo!
+Jawaabaha saxda ah
+Xiddigaha
+Ku xiga
+Luqadda waa la beddelayaa…
+== mg
+Ny kilasiko
+Sekoly zaza madinika
+Kilasy faha-1
+Kilasy faha-2
+Kilasy faha-3
+Kilasy faha-4
+Kilasy faha-5
+Kilasy faha-6
+Teny portogey
+Fandalinana ny tontolo sy siansa
+Tantara sy jeografia
+Kahie {0}: fanazaran-tena {1}
+Efa nanao {0} amin'ny {1} ianao.
+Tohizo amin'ny laharana {0}
+Fanazaran-tena laharana {0} amin'ny {1}
+Ambaratonga {0}
+Miverina amin'ny fanazaran-tena
+Firy izany?
+Isa inona no tsy ao?
+Isa inona no lehibe indrindra?
+Amin'ny firy izao?
+Endrika inona ity?
+Loko inona ity?
+Ankizy madinika
+Aiza ny {0}?
+Aiza ny litera {0}?
+Firy no misy?
+Iza no lehibe indrindra?
+Iza no kely indrindra?
+Henoy indray
+Andramo indray!
+Arahabaina!
+Valiny marina
+Kintana
+Manaraka
+Manova ny teny…
+== af
+My graad
+Voorskool
+Graad 1
+Graad 2
+Graad 3
+Graad 4
+Graad 5
+Graad 6
+Portugees
+Omgewingstudie en Wetenskap
+Geskiedenis en Aardrykskunde
+{0}-werkboek: {1} oefeninge
+Jy het al {0} van {1} gedoen.
+Gaan voort by nr. {0}
+Oefening nr. {0} van {1}
+Vlak {0}
+Terug na die oefeninge
+Hoeveel is dit?
+Watter getal ontbreek?
+Watter getal is die grootste?
+Hoe laat is dit?
+Watter vorm is dit?
+Watter kleur is dit?
+Kleintjies
+Waar is {0}?
+Waar is die letter {0}?
+Hoeveel is daar?
+Watter een is die grootste?
+Watter een is die kleinste?
+Luister weer
+Probeer weer!
+Baie geluk!
+Regte antwoorde
+Sterre
+Volgende
+Taal word verander…

@@ -1,0 +1,126 @@
+Yenza iakhawunti yam
+Yenza enye iakhawunti
+Ubudala
+Umbala wam
+Yenza uqale
+Ngena
+Buyela umva
+Cima
+Qala ukufunda
+Molo, {0}! Qhubeka apho uyeke khona: {1}.
+kwiinkwenkwezi ezili-10 namhlanje
+Phendula
+Isivakalisi sosuku
+Iinkwenkwezi ezi-{0}
+Funda ngeevidiyo
+Bona zonke iividiyo
+Indlela yokubala
+Ukuziqhelisa ukubala
+Dibanisa
+Thabatha
+Phinda-phinda
+Yahlula
+Enye
+Itafile yokuphindaphinda
+Iingxaki zamabali
+Uncedo
+Ugqatso lwemizuzwana engama-60
+Amaqhinga okucinga
+Imibuzo yamagama
+Amakhadi amagama
+Lungelelanisa isivakalisi
+Esinye isivakalisi
+IsiPhuthukezi
+IsiNgesi
+IsiFrentshi
+Kumnandi kakhulu!
+Kugqwesile!
+{0} Ufumene inkwenkwezi. {1}
+Ucoceko: ukunyamekela umzimba wam
+Indlela yokuhlamba izandla kakuhle
+Manzisa izandla ngamanzi acocekileyo.
+Faka isepha wenze amagwebu amaninzi.
+Khuhla iintende, umva wezandla naphakathi kweminwe.
+Musa ukulibala iinzipho noobhontsi.
+Khuhla imizuzwana engama-20.
+Hlambulula womise ngetawuli ecocekileyo.
+Ukuxukuxa amazinyo: imizuzu emi-2
+Uluhlu lwam lwanamhlanje
+Yinyani okanye bubuxoki?
+Hlonipha abazali nabadala
+Ungenza ntoni?
+Imithetho yegolide
+Imisebenzi yokunceda ekhaya
+Inqaku lothando
+Yenza umsebenzi wasekhaya
+Imisebenzi yam yasekhaya
+Yongeza
+Iwotshi yokufunda
+Iingcebiso zokufunda ngcono
+Ixesha lokufunda nokulala
+Inkqubo yam yemihla ngemihla
+Ndimele ndilale ngabani ixesha?
+Ukulala kakuhle
+Icebo lokufunda leveki
+Iividiyo zezifundo
+Masidibanise!
+Imibala
+Ukuhlamba izandla
+Ukuxukuxa amazinyo
+Amagama omlingo
+Usuku lwam
+Inkqubela yam
+Iinkwenkwezi ngesihloko
+Iimbasa zam
+Imbasa elandelayo
+Inkwenkwezi yokuqala
+Inkwenkwezi enkulu
+Imbasa entsha: {0}!
+Injongo yanamhlanje ifezekisiwe!
+Molo! NdinguNkwenkwezana. Khetha isihloko ukuze uqale!
+Molo, {0}! NdinguNkwenkwezana. Khetha isihloko ukuze uqale!
+Kuhle! Enye inkwenkwezi!
+Uqhuba kakuhle kakhulu!
+Qhubeka kanjalo!
+Akukho nto, zama kwakhona!
+Uza kukwazi!
+Izandla ezicocekileyo, umzimba osempilweni!
+IAfrika inamazwe angama-54. Uyawazi onke?
+Kusapho nootitshala
+Ukudibanisa, ukuthabatha, iitafile neengxaki.
+Izandla, amazinyo nokuhlamba.
+Intlonipho, uncedo nothando.
+Imisebenzi yasekhaya newotshi yokufunda.
+Inkqubo nexesha lokulala.
+Amazwe, indalo, imbali neenkcubeko.
+IsiPhuthukezi, isiNgesi nesiFrentshi.
+IAfrika: ulwazi jikelele
+Amazwe nezixeko ezinkulu
+Indalo nejografi
+Imbali nabantu abadumileyo
+Iinkcubeko nezithethe
+Imephu yeAfrika
+Ikomkhulu
+Ingingqi
+Umdlalo wamazwe
+Iinkomkhulu
+Iiflegi
+Iphi?
+{0}: lithini ikomkhulu?
+Le flegi yeliphi ilizwe?
+Fumana kwimephu: {0}
+Kulungile! Ufumene inkwenkwezi.
+Asiloloo. Zama kwakhona!
+Okulandelayo
+Ubusazi ukuba…
+Vavanya oko ukufundileyo
+Iilwimi ezisemthethweni
+Iilwimi zokusebenza
+Kukwathethwa
+UMntla weAfrika
+INtshona Afrika
+IAfrika ePhakathi
+IMpuma Afrika
+UMzantsi weAfrika
+Khetha ilizwe
+Ezichanekileyo: {0}

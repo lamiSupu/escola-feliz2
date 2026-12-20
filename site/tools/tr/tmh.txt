@@ -1,0 +1,172 @@
+Tizzar
+Eḍḍan
+Tamaweyen
+Tazdeg
+Imarawan
+Ešše n ehan
+Akud
+Afrika
+Vidyo
+Agaz
+I tawšet
+Ma iɣarrin?
+Ag akont-in
+Ag akont iyyan
+Esəm-in
+Awatay
+Taɣlit-in
+Ag tənṭaḍ
+Gəz
+Aqqal
+Kkas
+Oyyik! Nəɣri s təbaraɣ?
+Ənṭaḍ taɣri
+Ənṭaḍ
+Ilkam
+Oyyik, {0}! Ašəl alxer dax Escola Feliz.
+Oyyik, {0}! Ilkam dəɣ aɣil iyyəd tə ɣsəḍ: {1}.
+Ərkəs-in n azalada
+dəɣ atri 10 azalada
+Asənnəɣ n ašəl
+Ərəd
+Awal n ašəl
+Ma tərheḍ ad təɣreḍ azalada?
+Atri {0}
+Əɣri s vidyo
+Ənəy vidyo kul
+Ammas n eḍḍan
+Amuzar n eḍḍan
+Əssəmməd
+Ekkəs
+Əssəgət
+Əbḍu
+Ənəy
+Iyyan
+Tafelwit n asəgət
+Tiwuggəyen n imaynan
+Tamallawt
+Azəl n 60 tasinen
+Tiɣallawen n tədəwt
+Isəstan n awalan
+Tikarḍiwin n awalan
+Əssəktəb awal
+Awal iyyan
+Tapurtugit
+Tanglizt
+Tafransist
+Taɣliwin
+Ihərwan
+Ihənan
+Tawšet
+Lakkol
+Ihossay hullan!
+Iqqas!
+Ihossay!
+Ihossay har!
+{0} Təgreḍ atri.
+{0} Təgreḍ atri. {1}
+Wər tət. Ərməs ad tə ɣəleḍ!
+Asəstan {0} dəɣ {1}
+Ədəl iyyan
+Təmmədeḍ!
+Tazdeg: əntəlim taɣəssa-in
+Ammas n asərəd n ifassan
+Swəğ ifassan-nək s aman zəddəgnen.
+Ag asabun, tag aɣufi əgdan.
+Əšəkš ifassan, dəffar n ifassan d gər idəḍan.
+Ad wər tətuḍ isəkkar d idəḍan imaqqoranen.
+Əšəkš 20 tasinen.
+Ərəd s aman tag tafuḍt zəddəgnen.
+Asərəd n tuxmas: 2 tisaɣen
+Tabdart-in n azalada
+Tidət meɣ bahu?
+Tidət
+Bahu
+Ərmət imarawan d imaqqoranen
+Ma tətaggeḍ?
+Ilugan n uraɣ
+Ešše n tamallawt dax ehan
+Akatab n tara
+Ag ešše n ehan
+Ešše-in
+Əssəmməd
+Tamrilt n taɣri
+Inaggaran n taɣri ihossayan
+Akud n taɣri d n iḍəs
+Asaggəd-in n ašəl kul
+Akud wa dəɣ ad ənsaɣ?
+Fəl ad tənsəḍ ihossay
+Asaggəd n taɣri n əssəmalla
+Altanen
+Alatalat
+Alarba
+Alxamis
+Aljamaɣ
+Assibət
+Ahad
+Vidyo n tiɣriwen
+Nəssəmməd!
+Taɣliwin
+Asərəd n ifassan
+Asərəd n tuxmas
+Awalan n təmusni
+Ašəl-in
+Agaz-in
+Atri s asəntəl
+Tikardiwin-in
+Takardit ad dd-iglan
+Atri amazwaru
+Atri maqqaran
+Takardit tənayaynət: {0}!
+Ərkəs n azalada iwəḍ!
+Oyyik! Nak Atri Mədrəyən. Əfrən asəntəl fəl ad tənṭaḍ!
+Oyyik, {0}! Nak Atri Mədrəyən. Əfrən asəntəl fəl ad tənṭaḍ!
+Ihossay! Atri iyyan!
+Tətaggeḍ ihossay hullan!
+Ilkam əmmək-ən!
+Kala, ərməs ad tə ɣəleḍ!
+Ad təzəmreḍ!
+Ifassan zəddəgnen, taɣəssa təxlan!
+Afrika ɣur-əs 54 akalen. Təssanəḍ-tan kul?
+Tanəmmirt
+Sərfu-hi
+Anna
+Abba
+I tawšet d inəsəɣra
+Asəmməd, akkəs, tifelwen d tiwuggəyen.
+Ifassan, tuxmas d asərəd.
+Arəmmət, tamallawt d tara.
+Ešše d tamrilt n taɣri.
+Asaggəd d akud n iḍəs.
+Akalen, tamazzayt, amazruy d iməzrayen.
+Tapurtugit, Tanglizt d Tafransist.
+Afrika: təmusni tamatut
+Akalen d iɣərman maqqornen
+Tamazzayt d akal
+Amazruy d aytedəm əggənen
+Iməzrayen d ilugan
+Karta n Afrika
+Aɣrəm maqqaran
+Aɣil
+Ədəl n akalen
+Iɣərman maqqornen
+Ibandiran
+Ɣer man a hin?
+{0}: aɣrəm-net maqqaran?
+Abandir-a n akal wa?
+Əgmay dəɣ karta: {0}
+Tidət! Təgreḍ atri.
+Wər tət. Ərməs ad tə ɣəleḍ!
+Wa ad dd-iglan
+Təssanəḍ as…
+Əɣləs a təɣreḍ
+Tamaweyen tunṣibin
+Tamaweyen n ešše
+Tətwasəwal daɣ
+Afrika n agafa
+Afrika n ataram
+Afrika n ammas
+Afrika n amaj
+Afrika n aqbəl
+Əfrən akal
+Tidət: {0}

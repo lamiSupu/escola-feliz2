@@ -1,0 +1,172 @@
+Uputukilo
+Kutanga
+Malimi
+Kulisukula
+Akwa-kusema
+Mulimo wa ku zuwo
+Ola
+Afrika
+Mavideo
+Kukola
+Ku chisemi
+Iya ali ni kulinonga?
+Panga konta yami
+Panga konta yikwo
+Lijina lyami
+Myaka
+Langi lyami
+Panga ni kuputuka
+Njila
+Hiluka
+Moyo! Tulinonge mukusepa?
+Futa
+Putuka kulinonga
+Putuka
+Twalaho
+Moyo, {0}! Unatambuka ku Escola Feliz.
+Moyo, {0}! Twalaho haze wanyimika: {1}.
+Chiyulo chami cha lelo
+ha tutongonoka 10 lelo
+Chilingiso cha tangwa
+Kumbulula
+Liji lya tangwa
+Yika unazange kulinonga lelo?
+Tutongonoka {0}
+Linonga ni mavideo
+Tala mavideo eswe
+Chize atanga
+Kulinyingika kutanga
+Kusaka
+Kufumisa
+Kuvulisa
+Kuhanyisa
+Tala
+Yikwo
+Tabela ya kuvulisa
+Yihula ya sango
+Ukwaso
+Kuzomboka cha sekundu 60
+Mana a kunyonga
+Yihula ya maliji
+Makalata a maliji
+Nyingika liji
+Liji likwo
+Putu
+Ngeleji
+Fwalanza
+Malangi
+Yishima
+Manumbulu
+Chisemi
+Shikola
+Chipema chinji!
+Chakukomwesa!
+Chipema!
+Chipema ni kuhiana!
+{0} Unatambula katongonoka.
+{0} Unatambula katongonoka. {1}
+Kuchi chacho. Esekesa cheka!
+Chihula {0} ha {1}
+Kusepa cheka
+Unamanununa!
+Kulisukula: kulama mujimba wami
+Chize asukula moko kanawa
+Swiswa moko ni meya a kusuku.
+Haka sabau ni kupanga fulo yinji.
+Sukula mavumo, munyima ya moko ni hakachi ka minwe.
+Kanda kuvulama tujala ni minwe yinene.
+Sukula sekundu 20.
+Sukula ni meya ni kwumisa ni toalha ya kusuku.
+Kusukula mazo: minutu 2
+Mukanda wami wa lelo
+Chamwenemwene nyi mahuza?
+Chamwenemwene
+Mahuza
+Kulemesa akwa-kusema ni amakulwana
+Yika muulinga?
+Shimbi ja oru
+Milimo ya kukwasa ku zuwo
+Mukanda wa zango
+Kulinga mulimo wa ku zuwo
+Milimo yami
+Wezelela
+Ola ya kulinonga
+Malongeso a kulinonga kanawa
+Ola ya kulinonga ni ya kulala
+Yuma yami ya matangwa eswe
+Ola yika ngunatela kulala?
+Hanga ulale kanawa
+Chiyulo cha kulinonga cha semana
+Segunda
+Terça
+Quarta
+Quinta
+Sexta
+Sábado
+Dimingu
+Mavideo a malongeso
+Tusake!
+Malangi
+Kusukula moko
+Kusukula mazo
+Maliji a ufulu
+Tangwa lyami
+Kukola chami
+Tutongonoka ha chilongeso
+Madalha ami
+Madalha yinakawe
+Katongonoka ka kulivanga
+Katongonoka kanene
+Madalha yaha: {0}!
+Chiyulo cha lelo chinakumana!
+Moyo! Yami Katongonoka. Sakula chilongeso hanga uputuke!
+Moyo, {0}! Yami Katongonoka. Sakula chilongeso hanga uputuke!
+Chipema! Katongonoka kakwo!
+Unalingi kanawa chinji!
+Twalaho chocho!
+Kuchi chuma, esekesa cheka!
+Muhasa!
+Moko a kusuku, mujimba wa kanawa!
+Afrika yili ni mavu 54. Wanyingika eswe?
+Kusakwilila
+Ngulikonekena
+Mama
+Tata
+Ku chisemi ni alongeshi
+Kusaka, kufumisa, tabela ni yihula.
+Moko, mazo ni kuwela.
+Kulemesa, ukwaso ni zango.
+Milimo ni ola ya kulinonga.
+Yuma ya tangwa ni ola ya kulala.
+Mavu, yitangiwa, sango ja kunyima ni yisemwa.
+Putu, Ngeleji ni Fwalanza.
+Afrika: unyingilo weswe
+Mavu ni mbonge jinene
+Yitangiwa ni mavu
+Sango ja kunyima ni atu a kulimika
+Yisemwa ni yijila
+Mapa ya Afrika
+Mbonge yinene
+Chifuchi
+Kusepa cha mavu
+Mbonge jinene
+Mabandela
+Kuli kuli?
+{0}: mbonge yinene yika?
+Bandela yino ya chifuchi chika?
+Sa ku mapa: {0}
+Chipema! Unatambula katongonoka.
+Kuchi chacho. Esekesa cheka!
+Yinakawe
+Wanyingikine ngwe…
+Esekesa chize walinongo
+Malimi a chifuchi
+Malimi a milimo
+Ahanjika nawa
+Afrika ya Nolte
+Afrika ya Uesete
+Afrika ya Hakachi
+Afrika ya Leste
+Afrika ya Sule
+Sakula chifuchi
+Yamwenemwene: {0}

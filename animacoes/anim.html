@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:B;src:url(node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:B;src:url(node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:N;src:url(node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2);font-weight:800}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}
+svg{display:block}text{font-family:B;font-weight:800}
+</style></head><body>
+<svg id="s" width="1280" height="720" viewBox="0 0 1280 720"></svg>
+<script>
+let VL='pt';
+const TR={en:{'Vamos somar!':"Let's add!",'Contas com laranjas':'Sums with oranges','A Ana tem 3 laranjas.':'Ana has 3 oranges.','A avó dá-lhe mais 2 laranjas.':'Grandma gives her 2 more oranges.','Quantas laranjas tem agora?':'How many oranges does she have now?','Vamos contar: 1, 2, 3, 4, 5!':"Let's count: 1, 2, 3, 4, 5!",'3 + 2 = 5. Somar é juntar!':'3 + 2 = 5. Adding is putting together!','Faz mais contas na página Contas.':'Do more sums on the Maths page.',
+'Agora é a tua vez!':'Now it is your turn!','Lavar as mãos':'Washing hands','6 passos para mãos limpas':'6 steps to clean hands','1. Molha as mãos com água limpa.':'1. Wet your hands with clean water.','2. Põe sabão e faz espuma.':'2. Add soap and make bubbles.','3. Esfrega as palmas das mãos.':'3. Rub your palms together.','4. Entre os dedos e as unhas.':'4. Between fingers and nails.','5. Esfrega durante 20 segundos!':'5. Scrub for 20 seconds!','6. Passa por água e seca bem.':'6. Rinse and dry well.','sabão':'soap','segundos':'seconds','Antes de comer e depois da casa de banho.':'Before eating and after the toilet.',
+'Escovar os dentes':'Brushing teeth','Um sorriso brilhante':'A shiny smile','Pasta do tamanho de uma ervilha.':'A pea-sized bit of toothpaste.','Dentes de cima, por fora.':'Top teeth, outside.','Dentes de baixo, por fora.':'Bottom teeth, outside.','Por dentro e onde mastigamos.':'Inside and chewing surfaces.','Escova a língua devagarinho.':'Gently brush your tongue.','2 minutos, 2 vezes por dia!':'2 minutes, twice a day!','De manhã e antes de dormir.':'In the morning and before bed.',
+'Palavras mágicas':'Magic words','Respeitar os pais':'Respecting parents','Quando pedes alguma coisa…':'When you ask for something…','Por favor':'Please','Quando alguém te ajuda…':'When someone helps you…','Obrigado!':'Thank you!','Quando fizeste asneira…':'When you did something wrong…','Desculpa.':'Sorry.','Quando queres passar…':'When you want to get past…','Com licença.':'Excuse me.','Quando chegas a casa…':'When you get home…','Boa tarde, mãe!':'Good afternoon, Mum!','Por favor, obrigado, desculpa, com licença.':'Please, thank you, sorry, excuse me.',
+'As cores':'Colours','Português, inglês e francês':'Portuguese, English and French','Joga com os cartões na página Línguas.':'Play with the cards on the Languages page.',
+'O meu dia':'My day','Horário de estudo e de dormir':'Study and sleep timetable','06:00 Acordar e fazer a cama.':'06:00 Wake up and make the bed.','07:00 Ir para a escola.':'07:00 Go to school.','16:00 Fazer o trabalho de casa.':'16:00 Do homework.','17:00 Brincar e ajudar em casa.':'17:00 Play and help at home.','19:00 Jantar com a família.':'19:00 Dinner with the family.','20:00 Hora de dormir. Boa noite!':'20:00 Bedtime. Good night!','Organiza o teu dia na página Horário.':'Plan your day on the Timetable page.'},
+ln:{'Vamos somar!':'Tobakisa!','Contas com laranjas':'Mitango na malala','A Ana tem 3 laranjas.':'Ana azali na malala 3.','A avó dá-lhe mais 2 laranjas.':'Nkoko mwasi apesi ye malala 2 lisusu.','Quantas laranjas tem agora?':'Azali na malala boni sikoyo?','Vamos contar: 1, 2, 3, 4, 5!':'Totanga: 1, 2, 3, 4, 5!','3 + 2 = 5. Somar é juntar!':'3 + 2 = 5. Kobakisa ezali kosangisa!','Faz mais contas na página Contas.':'Sala mitango mosusu na lokasa Mitango.',
+'Agora é a tua vez!':'Sikoyo ezali tour na yo!','Lavar as mãos':'Kosukola maboko','6 passos para mãos limpas':'Matambe 6 mpo na maboko ya peto','1. Molha as mãos com água limpa.':'1. Tia maboko na mai ya peto.','2. Põe sabão e faz espuma.':'2. Tia sabuni mpe sala fulufulu.','3. Esfrega as palmas das mãos.':'3. Pangusa kati ya maboko.','4. Entre os dedos e as unhas.':'4. Kati ya misapi mpe manzaka.','5. Esfrega durante 20 segundos!':'5. Pangusa sekonde 20!','6. Passa por água e seca bem.':'6. Sukola mpe kausa malamu.','sabão':'sabuni','segundos':'sekonde','Antes de comer e depois da casa de banho.':'Liboso ya kolia mpe sima ya WC.',
+'Escovar os dentes':'Kopangusa mino','Um sorriso brilhante':'Seke ya kongenga','Pasta do tamanho de uma ervilha.':'Pate moke lokola mbuma moke.','Dentes de cima, por fora.':'Mino ya likolo, libanda.','Dentes de baixo, por fora.':'Mino ya nse, libanda.','Por dentro e onde mastigamos.':'Na kati mpe esika ya koyamola.','Escova a língua devagarinho.':'Pangusa lolemo malembe.','2 minutos, 2 vezes por dia!':'Miniti 2, mbala 2 na mokolo!','De manhã e antes de dormir.':'Na ntongo mpe liboso ya kolala.',
+'Palavras mágicas':'Maloba ya maji','Respeitar os pais':'Kopesa baboti limemya','Quando pedes alguma coisa…':'Ntango ozali kosenga eloko…','Por favor':'Nabondeli','Quando alguém te ajuda…':'Ntango moto asalisi yo…','Obrigado!':'Matondo!','Quando fizeste asneira…':'Ntango osali libunga…','Desculpa.':'Limbisa ngai.','Quando queres passar…':'Ntango olingi koleka…','Com licença.':'Ndingisa.','Quando chegas a casa…':'Ntango okomi na ndako…','Boa tarde, mãe!':'Mbote, mama!','Por favor, obrigado, desculpa, com licença.':'Nabondeli, matondo, limbisa ngai, ndingisa.',
+'As cores':'Balangi','Português, inglês e francês':'Lingala, français mpe portugais','Joga com os cartões na página Línguas.':'Sakana na bakarte na lokasa Nkota.',
+'O meu dia':'Mokolo na ngai','Horário de estudo e de dormir':'Ngonga ya koyekola mpe ya kolala','06:00 Acordar e fazer a cama.':'06:00 Kolamuka mpe kobongisa mbeto.','07:00 Ir para a escola.':'07:00 Kokende na eteyelo.','16:00 Fazer o trabalho de casa.':'16:00 Kosala mosala ya kelasi.','17:00 Brincar e ajudar em casa.':'17:00 Kosakana mpe kosalisa na ndako.','19:00 Jantar com a família.':'19:00 Kolia na libota.','20:00 Hora de dormir. Boa noite!':'20:00 Ngonga ya kolala. Butu malamu!','Organiza o teu dia na página Horário.':'Bongisa mokolo na yo na lokasa Ngonga.'},
+fr:{'Vamos somar!':'Additionnons !','Contas com laranjas':'Des calculs avec des oranges','A Ana tem 3 laranjas.':'Ana a 3 oranges.','A avó dá-lhe mais 2 laranjas.':'Mamie lui donne 2 oranges de plus.','Quantas laranjas tem agora?':'Combien en a-t-elle maintenant ?','Vamos contar: 1, 2, 3, 4, 5!':'Comptons : 1, 2, 3, 4, 5 !','3 + 2 = 5. Somar é juntar!':"3 + 2 = 5. Additionner, c'est réunir !",'Faz mais contas na página Contas.':'Fais d\'autres calculs sur la page Calcul.',
+'Agora é a tua vez!':"À toi de jouer !",'Lavar as mãos':'Se laver les mains','6 passos para mãos limpas':'6 étapes pour des mains propres','1. Molha as mãos com água limpa.':"1. Mouille tes mains avec de l'eau propre.",'2. Põe sabão e faz espuma.':'2. Mets du savon et fais de la mousse.','3. Esfrega as palmas das mãos.':'3. Frotte les paumes de tes mains.','4. Entre os dedos e as unhas.':'4. Entre les doigts et les ongles.','5. Esfrega durante 20 segundos!':'5. Frotte pendant 20 secondes !','6. Passa por água e seca bem.':'6. Rince et sèche bien.','sabão':'savon','segundos':'secondes','Antes de comer e depois da casa de banho.':'Avant de manger et après les toilettes.',
+'Escovar os dentes':'Se brosser les dents','Um sorriso brilhante':'Un sourire éclatant','Pasta do tamanho de uma ervilha.':"Du dentifrice gros comme un petit pois.",'Dentes de cima, por fora.':'Dents du haut, extérieur.','Dentes de baixo, por fora.':'Dents du bas, extérieur.','Por dentro e onde mastigamos.':"L'intérieur et les surfaces qui mâchent.",'Escova a língua devagarinho.':'Brosse doucement ta langue.','2 minutos, 2 vezes por dia!':'2 minutes, 2 fois par jour !','De manhã e antes de dormir.':'Le matin et avant de dormir.',
+'Palavras mágicas':'Les mots magiques','Respeitar os pais':'Respecter ses parents','Quando pedes alguma coisa…':'Quand tu demandes quelque chose…','Por favor':"S'il te plaît",'Quando alguém te ajuda…':"Quand quelqu'un t'aide…",'Obrigado!':'Merci !','Quando fizeste asneira…':'Quand tu as fait une bêtise…','Desculpa.':'Pardon.','Quando queres passar…':'Quand tu veux passer…','Com licença.':'Excuse-moi.','Quando chegas a casa…':'Quand tu rentres à la maison…','Boa tarde, mãe!':'Bonjour, maman !','Por favor, obrigado, desculpa, com licença.':"S'il te plaît, merci, pardon, excuse-moi.",
+'As cores':'Les couleurs','Português, inglês e francês':'Portugais, anglais et français','Joga com os cartões na página Línguas.':'Joue avec les cartes sur la page Langues.',
+'O meu dia':'Ma journée','Horário de estudo e de dormir':"Horaires d'étude et de sommeil",'06:00 Acordar e fazer a cama.':'06:00 Se lever et faire son lit.','07:00 Ir para a escola.':"07:00 Aller à l'école.",'16:00 Fazer o trabalho de casa.':'16:00 Faire ses devoirs.','17:00 Brincar e ajudar em casa.':'17:00 Jouer et aider à la maison.','19:00 Jantar com a família.':'19:00 Dîner en famille.','20:00 Hora de dormir. Boa noite!':'20:00 Au lit. Bonne nuit !','Organiza o teu dia na página Horário.':'Organise ta journée sur la page Emploi du temps.'}};
+const tr=s=>VL==='pt'?s:((TR[VL]||{})[s]||s);
+window.setLang=l=>{VL=l};
+
+const W=1280,H=720,INK='#1b2a4e',SUN='#ffc93c',CORAL='#e8553a',BLUE='#2456c9';
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,k)=>a+(b-a)*k;
+const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const back=x=>{x=clamp(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const prog=(t,s,d)=>clamp((t-s)/d);
+const pop=(t,s,d=.5)=>back(prog(t,s,d));
+const R=i=>{const x=Math.sin(i*12.9898+78.233)*43758.5453;return x-Math.floor(x)};
+const mixc=(c1,c2,k)=>{const p=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));const a=p(c1),b=p(c2);return '#'+a.map((v,i)=>Math.round(lerp(v,b[i],k)).toString(16).padStart(2,'0')).join('')};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const star=(x,y,r,fill,rot=0)=>{let p='';for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2+rot,rr=i%2?r*.45:r;p+=(i?'L':'M')+(x+Math.cos(a)*rr).toFixed(1)+' '+(y+Math.sin(a)*rr).toFixed(1)}return '<path d="'+p+'Z" fill="'+fill+'"/>'};
+const txt=(x,y,s,size,fill=INK,anchor='middle',extra='')=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'" text-anchor="'+anchor+'" '+extra+'>'+esc(tr(s))+'</text>';
+
+/* fundo com formas suaves */
+function bg(c1,c2,t,seed=1){let s='<defs><linearGradient id="bgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+c1+'"/><stop offset="1" stop-color="'+c2+'"/></linearGradient></defs><rect width="1280" height="720" fill="url(#bgg)"/>';
+ for(let i=0;i<7;i++){const x=R(i*3+seed)*1280,y=R(i*7+seed)*720,r=60+R(i+seed)*140;s+='<circle cx="'+(x+Math.sin(t*.4+i)*20).toFixed(1)+'" cy="'+(y+Math.cos(t*.3+i)*16).toFixed(1)+'" r="'+r.toFixed(0)+'" fill="#fff" opacity=".07"/>'}
+ return s}
+function brand(){return '<g transform="translate(36 30)"><rect width="230" height="56" rx="18" fill="#fff" opacity=".95"/>'+star(34,28,18,CORAL)+txt(60,40,'Escola Feliz',30,INK,'start')+'</g>'}
+function caption(text,tm,t0=0){if(!text)return'';text=tr(text);const k=back(prog(tm,t0,.45)),w=Math.min(1200,text.length*23+90);
+ return '<g transform="translate(640 '+(650+(1-k)*120).toFixed(1)+')" opacity="'+clamp(k)+'"><rect x="'+(-w/2)+'" y="-46" width="'+w+'" height="84" rx="26" fill="#fff"/><rect x="'+(-w/2)+'" y="30" width="'+w+'" height="8" rx="4" fill="#000" opacity=".12"/>'+txt(0,12,text,44)+'</g>'}
+
+/* criança */
+function kid(o){const {x,y,s=1,shirt=BLUE,skin='#7a4a2a',hair=INK,girl=false,wave=0,mouth='smile',eyes='open',pants=INK,adult=false}=o;
+ const sh=adult?1.25:1;let g='<g transform="translate('+x+' '+y+') scale('+s+')">';
+ g+='<ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".18"/>';
+ g+='<rect x="-28" y="'+(-80*sh)+'" width="22" height="'+(80*sh)+'" rx="10" fill="'+pants+'"/><rect x="6" y="'+(-80*sh)+'" width="22" height="'+(80*sh)+'" rx="10" fill="'+pants+'"/>';
+ g+='<ellipse cx="-18" cy="-2" rx="20" ry="9" fill="#111"/><ellipse cx="18" cy="-2" rx="20" ry="9" fill="#111"/>';
+ const top=-80*sh-100;
+ if(girl&&!adult)g+='<path d="M-46 '+(top+60)+' Q0 '+(top+40)+' 46 '+(top+60)+' L60 '+(-70*sh)+' L-60 '+(-70*sh)+'Z" fill="'+shirt+'"/>';
+ g+='<rect x="-44" y="'+top+'" width="88" height="'+(100+(adult?10:0))+'" rx="32" fill="'+shirt+'"/><rect x="-44" y="'+top+'" width="88" height="30" rx="15" fill="#fff" opacity=".18"/>';
+ const shY=top+16;g+='<path d="M-40 '+shY+' Q-66 '+(shY+40)+' -58 '+(shY+78)+'" fill="none" stroke="'+skin+'" stroke-width="18" stroke-linecap="round"/><circle cx="-58" cy="'+(shY+80)+'" r="12" fill="'+skin+'"/>';
+ const a=lerp(.35,2.7,wave),ex=40+Math.sin(a)*74,ey=shY+Math.cos(a)*74;
+ g+='<path d="M40 '+shY+' Q'+(48+Math.sin(a)*40).toFixed(1)+' '+(shY+Math.cos(a)*30).toFixed(1)+' '+ex.toFixed(1)+' '+ey.toFixed(1)+'" fill="none" stroke="'+skin+'" stroke-width="18" stroke-linecap="round"/><circle cx="'+ex.toFixed(1)+'" cy="'+ey.toFixed(1)+'" r="12" fill="'+skin+'"/>';
+ const hy=top-44;g+='<rect x="-12" y="'+(top-18)+'" width="24" height="24" fill="'+skin+'"/>';
+ if(girl)g+='<circle cx="-46" cy="'+(hy-4)+'" r="22" fill="'+hair+'"/><circle cx="46" cy="'+(hy-4)+'" r="22" fill="'+hair+'"/>';
+ if(adult&&girl)g+='<circle cx="0" cy="'+(hy-56)+'" r="24" fill="'+hair+'"/>';
+ g+='<circle cx="0" cy="'+hy+'" r="48" fill="'+skin+'"/>';
+ g+='<path d="M-48 '+(hy-6)+' Q-46 '+(hy-56)+' 0 '+(hy-54)+' Q46 '+(hy-56)+' 48 '+(hy-6)+' Q30 '+(hy-28)+' 0 '+(hy-26)+' Q-30 '+(hy-28)+' -48 '+(hy-6)+'Z" fill="'+hair+'"/>';
+ if(eyes==='closed')g+='<path d="M-24 '+(hy+2)+' q8 6 16 0 M8 '+(hy+2)+' q8 6 16 0" fill="none" stroke="'+INK+'" stroke-width="4" stroke-linecap="round"/>';
+ else g+='<circle cx="-16" cy="'+hy+'" r="6" fill="'+INK+'"/><circle cx="16" cy="'+hy+'" r="6" fill="'+INK+'"/><circle cx="-14" cy="'+(hy-2)+'" r="2" fill="#fff"/><circle cx="18" cy="'+(hy-2)+'" r="2" fill="#fff"/>';
+ g+='<circle cx="-28" cy="'+(hy+16)+'" r="7" fill="'+CORAL+'" opacity=".45"/><circle cx="28" cy="'+(hy+16)+'" r="7" fill="'+CORAL+'" opacity=".45"/>';
+ if(mouth==='open')g+='<path d="M-14 '+(hy+18)+' Q0 '+(hy+40)+' 14 '+(hy+18)+'Z" fill="#7b1e1e"/>';
+ else if(mouth==='o')g+='<ellipse cx="0" cy="'+(hy+24)+'" rx="7" ry="9" fill="#7b1e1e"/>';
+ else g+='<path d="M-16 '+(hy+18)+' Q0 '+(hy+34)+' 16 '+(hy+18)+'" fill="none" stroke="'+INK+'" stroke-width="5" stroke-linecap="round"/>';
+ return g+'</g>'}
+
+/* cartões de título e fim */
+function titleCard(title,sub,c1,c2){return t=>{const k=pop(t,.1,.6),k2=pop(t,.5,.6);
+ let s=bg(c1,c2,t,7);for(let i=0;i<12;i++){const a=i/12*Math.PI*2+t*.2;s+='<path d="M640 330 L'+(640+Math.cos(a)*900)+' '+(330+Math.sin(a)*900)+' L'+(640+Math.cos(a+.13)*900)+' '+(330+Math.sin(a+.13)*900)+'Z" fill="#fff" opacity=".06"/>'}
+ s+=brand();
+ s+='<g transform="translate(640 300) scale('+k+')">'+txt(0,0,title,96,'#fff','middle','stroke="'+INK+'" stroke-width="10" paint-order="stroke" stroke-linejoin="round"')+'</g>';
+ s+='<g opacity="'+clamp(k2)+'" transform="translate(0 '+((1-clamp(k2))*30)+')">'+'<rect x="'+(640-tr(sub).length*13-40)+'" y="350" width="'+(tr(sub).length*26+80)+'" height="66" rx="33" fill="'+INK+'"/>'+txt(640,396,sub,36,'#fff')+'</g>';
+ s+=kid({x:200,y:690,s:.95,wave:.75+Math.sin(t*6)*.2,mouth:'open'});s+=kid({x:1080,y:690,s:.9,girl:true,shirt:CORAL,skin:'#5a341c',wave:.7+Math.sin(t*6+1)*.2});
+ for(let i=0;i<6;i++)s+=star(260+i*150+Math.sin(t*2+i)*8,520+Math.cos(t*2.4+i)*10,16+R(i)*10,SUN,t+i);
+ return s}}
+function endCard(c1,c2,line2){return t=>{const k=pop(t,.1,.6);let s=bg(c1,c2,t,11)+brand();
+ s+='<g transform="translate(640 280) scale('+k+')">'+txt(0,0,'Agora é a tua vez!',92,'#fff','middle','stroke="'+INK+'" stroke-width="10" paint-order="stroke" stroke-linejoin="round"')+'</g>';
+ s+='<g opacity="'+prog(t,.5,.5)+'">'+txt(640,370,line2,40,'#fff')+'</g>';
+ for(let i=0;i<16;i++){const a=i/16*Math.PI*2,r=lerp(40,330,ease(prog(t,.2,1.2)));s+=star(640+Math.cos(a)*r*1.6,560+Math.sin(a)*r*.35,14,i%2?SUN:'#fff',t*2+i)}
+ s+=kid({x:640,y:700,s:.8,wave:.8+Math.sin(t*7)*.2,mouth:'open'});return s}}
+
+/* ======== VÍDEO 1: CONTAS ======== */
+function orange(x,y,r=34){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+')"><circle r="'+r+'" fill="#ff9f1c"/><circle r="'+r+'" fill="url(#og)"/><circle cx="'+(-r*.35)+'" cy="'+(-r*.35)+'" r="'+(r*.25)+'" fill="#fff" opacity=".35"/><path d="M0 '+(-r)+' q10 -14 24 -10 q-8 14 -24 10Z" fill="#2e9d4a"/></g>'}
+function basket(x,y){let s='<g transform="translate('+x+' '+y+')"><path d="M-190 -60 L190 -60 L160 70 Q0 90 -160 70Z" fill="#b5651d"/>';for(let i=0;i<5;i++)s+='<path d="M-180 '+(-40+i*24)+' L180 '+(-40+i*24)+'" stroke="#8a4a12" stroke-width="5"/>';return s+'<rect x="-200" y="-74" width="400" height="26" rx="13" fill="#8a4a12"/></g>'}
+const contas=[[3.5,titleCard('Vamos somar!','Contas com laranjas','#3a6fe0','#2456c9')],[19,t=>{
+ let s='<defs><radialGradient id="og" cx=".35" cy=".3"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ff7b00" stop-opacity=".0"/></radialGradient></defs>'+bg('#eaf2ff','#c9dcff',t,3)+brand();
+ s+='<rect x="0" y="560" width="1280" height="160" fill="#7fc46b"/><rect x="0" y="560" width="1280" height="14" fill="#fff" opacity=".25"/>';
+ s+=basket(700,520);
+ const slots=[[600,470],[680,462],[760,470],[640,420],[720,415]];
+ const drops=[0.8,1.6,2.4,6.6,7.4];
+ slots.forEach((p,i)=>{const k=ease(prog(t,drops[i],.6));if(t<drops[i])return;const yy=lerp(120,p[1],k)-Math.sin(prog(t,drops[i]+.6,.3)*Math.PI)*18;s+=orange(p[0],yy,36);
+  if(t>11&&t<15.5){const c=Math.floor((t-11)/.7);if(i<=c){const kk=pop(t,11+i*.7,.4);s+='<g transform="translate('+p[0]+' '+(p[1]-62)+') scale('+kk+')"><circle r="24" fill="'+CORAL+'"/>'+txt(0,11,i+1,30,'#fff')+'</g>'}}});
+ s+=kid({x:250,y:640,s:1,girl:true,shirt:CORAL,skin:'#5a341c',wave:t>5&&t<9?.6+Math.sin(t*5)*.15:.1,mouth:t>15?'open':'smile'});
+ s+=kid({x:1090,y:640,s:1.05,girl:true,adult:true,shirt:'#7b4bb7',skin:'#6b3d20',hair:'#555',wave:t>5.5&&t<8?.55:.05});
+ const eq=[['3',3.2],['+',6],['2',8.2],['=',10.5],['5',15.5]];let ex=470;
+ s+='<g transform="translate(0 0)">';eq.forEach((e,i)=>{if(t>=e[1]){const k=pop(t,e[1],.45);s+='<g transform="translate('+(ex+i*85)+' 190) scale('+k+')">'+txt(0,0,e[0],110,i===4?CORAL:INK)+'</g>'}});s+='</g>';
+ const caps=[[0,'A Ana tem 3 laranjas.'],[5,'A avó dá-lhe mais 2 laranjas.'],[9.5,'Quantas laranjas tem agora?'],[11,'Vamos contar: 1, 2, 3, 4, 5!'],[15.5,'3 + 2 = 5. Somar é juntar!']];
+ let c=caps.filter(c=>t>=c[0]).pop();s+=caption(c[1],t,c[0]);
+ if(t>15.5)for(let i=0;i<8;i++)s+=star(500+R(i)*400,90+R(i+9)*80-prog(t,15.5,2)*40,10+R(i+3)*8,SUN,t*3+i);
+ return s}],[3.5,endCard('#3a6fe0','#2456c9','Faz mais contas na página Contas.')]];
+
+/* ======== VÍDEO 2: MÃOS ======== */
+function hand(x,y,rot,flip,skin='#7a4a2a'){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+rot.toFixed(1)+') scale('+flip+' 1)"><rect x="-26" y="40" width="52" height="80" rx="20" fill="'+skin+'"/><rect x="-56" y="-40" width="112" height="110" rx="46" fill="'+skin+'"/>'+[-44,-20,4,28].map((fx,i)=>'<rect x="'+fx+'" y="'+(-110+Math.abs(i-1.5)*8)+'" width="22" height="90" rx="11" fill="'+skin+'"/>').join('')+'<rect x="40" y="-30" width="22" height="70" rx="11" fill="'+skin+'" transform="rotate(-38 50 10)"/><rect x="-56" y="-40" width="112" height="110" rx="46" fill="#fff" opacity=".06"/></g>'}
+function bubbles(t,n,cx,cy,spread,seed){let s='';for(let i=0;i<n;i++){const life=(t*.6+R(i+seed))%1,x=cx+(R(i*5+seed)-.5)*spread+Math.sin(t*2+i)*8,y=cy+(R(i*9+seed)-.5)*spread*.6-life*120,r=8+R(i*2+seed)*18;s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+r.toFixed(1)+'" fill="#fff" fill-opacity=".55" stroke="#fff" stroke-width="2" opacity="'+(1-life).toFixed(2)+'"/><circle cx="'+(x-r*.3).toFixed(1)+'" cy="'+(y-r*.3).toFixed(1)+'" r="'+(r*.22).toFixed(1)+'" fill="#fff"/>'}return s}
+function tap(water,t){let s='<g transform="translate(640 0)"><rect x="-30" y="0" width="60" height="70" fill="#aab4c8"/><rect x="-30" y="60" width="140" height="44" rx="20" fill="#c5cede"/><rect x="70" y="96" width="40" height="30" rx="8" fill="#aab4c8"/></g>';
+ if(water)for(let i=0;i<14;i++){const yy=(t*600+i*60)%520+130;s+='<path d="M'+(730+Math.sin(i)*6)+' '+yy+' q-7 14 0 22 q7 -8 0 -22Z" fill="#5ec8f0" opacity=".85"/>'}return s}
+const STEPS=[['1. Molha as mãos com água limpa.','water'],['2. Põe sabão e faz espuma.','soap'],['3. Esfrega as palmas das mãos.','rub'],['4. Entre os dedos e as unhas.','fingers'],['5. Esfrega durante 20 segundos!','count'],['6. Passa por água e seca bem.','dry']];
+const maos=[[3.5,titleCard('Lavar as mãos','6 passos para mãos limpas','#14a3ad','#0f7c86')],[27,t=>{
+ const i=Math.min(5,Math.floor(t/4.5)),lt=t-i*4.5,mode=STEPS[i][1];
+ let s=bg('#dff6f7','#aee3e7',t,5)+brand();
+ s+='<rect x="0" y="600" width="1280" height="120" fill="#fff" opacity=".55"/>';
+ s+=tap(mode==='water'||(mode==='dry'&&lt<2.2),t);
+ let rub=0,dy=0;if(mode==='rub'||mode==='count')rub=Math.sin(t*14)*36;if(mode==='fingers'){rub=Math.sin(t*12)*20;dy=Math.cos(t*12)*22}
+ const close=(mode==='water'||mode==='soap')?0:1,gap=lerp(150,60,ease(clamp(close)));
+ s+='<g transform="translate(640 380) scale(1.5) translate(-640 -380)">'+hand(640-gap+rub,400+dy,18,1)+hand(640+gap-rub,400-dy,-18,-1,'#6b3d20')+'</g>';
+ if(mode==='soap'){const k=ease(prog(lt,.2,1));s+='<g transform="translate('+lerp(1000,760,k)+' '+lerp(560,250,k)+') rotate(-12)"><rect x="-60" y="-34" width="120" height="68" rx="22" fill="#ffd7e6"/><rect x="-60" y="-34" width="120" height="22" rx="11" fill="#fff" opacity=".5"/>'+txt(0,12,'sabão',26,'#b8336a')+'</g>'}
+ if(['soap','rub','fingers','count'].includes(mode))s+=bubbles(t,mode==='soap'?prog(lt,1,1)*16:26,640,340,460,i*7);
+ if(mode==='count'){const n=Math.min(20,Math.floor(lt/3.9*20)+1);s+='<g transform="translate(1080 220)"><circle r="92" fill="#fff"/><circle r="92" fill="none" stroke="'+CORAL+'" stroke-width="14" stroke-dasharray="'+(578*n/20)+' 600" transform="rotate(-90)"/>'+txt(0,22,n,72,INK)+txt(0,60,'segundos',22,'#56627c')+'</g>'}
+ if(mode==='dry'&&lt>2.2){const k=ease(prog(lt,2.2,.8));s+='<g transform="translate(640 '+lerp(800,420,k)+') rotate('+(Math.sin(t*8)*6)+')"><rect x="-230" y="-80" width="460" height="170" rx="20" fill="'+SUN+'"/>'+[0,1,2].map(j=>'<rect x="-230" y="'+(-50+j*50)+'" width="460" height="14" fill="#fff" opacity=".5"/>').join('')+'</g>';if(lt>3.4)for(let j=0;j<6;j++)s+=star(420+j*90,170+Math.sin(t*4+j)*12,16,'#fff',t*3+j)}
+ s+='<g transform="translate(1180 60)">'+STEPS.map((_,j)=>'<circle cx="'+(j*-36)+'" cy="0" r="12" fill="'+(j<=5-0&&5-j<=i?CORAL:'#fff')+'"/>').join('')+'</g>';
+ s+=caption(STEPS[i][0],lt,0);return s}],[4,endCard('#14a3ad','#0f7c86','Antes de comer e depois da casa de banho.')]];
+
+/* ======== VÍDEO 3: DENTES ======== */
+function mouth(t,shine){let s='<g transform="translate(640 330)"><ellipse rx="430" ry="230" fill="#7a4a2a"/><path d="M-330 -40 Q0 -170 330 -40 Q340 120 0 190 Q-340 120 -330 -40Z" fill="#8b1d2c"/><path d="M-250 70 Q0 200 250 70 Q0 140 -250 70Z" fill="#e2566b"/>';
+ for(let i=0;i<8;i++){const x=-280+i*80,y=-70+Math.abs(i-3.5)*9;s+='<rect x="'+x+'" y="'+(y-10)+'" width="72" height="92" rx="26" fill="#fff"/><rect x="'+(x+10)+'" y="'+(y-2)+'" width="14" height="40" rx="7" fill="#e8f4ff"/>'}
+ for(let i=0;i<7;i++){const x=-240+i*76,y=70-Math.abs(i-3)*8;s+='<rect x="'+x+'" y="'+(y-10)+'" width="68" height="74" rx="24" fill="#fff"/>'}
+ s+='<path d="M-360 -40 Q0 -230 360 -40 Q0 -120 -360 -40Z" fill="#c0392b"/><path d="M-360 -40 Q0 300 360 -40 Q0 220 -360 -40Z" fill="#c0392b"/></g>';
+ if(shine)for(let i=0;i<7;i++)s+=star(380+R(i)*520,250+R(i+5)*160,10+R(i+2)*14*Math.abs(Math.sin(t*3+i)),'#fff',t+i);
+ return s}
+function brush(x,y,rot,paste=true){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+rot+')"><rect x="0" y="-16" width="380" height="32" rx="16" fill="'+BLUE+'"/><rect x="0" y="-16" width="380" height="10" rx="5" fill="#fff" opacity=".3"/><rect x="-110" y="-22" width="120" height="44" rx="14" fill="#fff"/>'+Array.from({length:7},(_,i)=>'<rect x="'+(-104+i*16)+'" y="-62" width="10" height="42" rx="4" fill="#9ad7ff"/>').join('')+(paste?'<path d="M-104 -62 q20 -26 50 -6 q26 -20 50 4 q-50 14 -100 2Z" fill="#7ee0b0" stroke="#fff" stroke-width="5"/>':'')+'</g>'}
+const DT=[['Pasta do tamanho de uma ervilha.',0],['Dentes de cima, por fora.',1],['Dentes de baixo, por fora.',2],['Por dentro e onde mastigamos.',3],['Escova a língua devagarinho.',4],['2 minutos, 2 vezes por dia!',5]];
+const dentes=[[3.5,titleCard('Escovar os dentes','Um sorriso brilhante','#3d8bfd','#2456c9')],[24,t=>{
+ const i=Math.min(5,Math.floor(t/4)),lt=t-i*4;let s=bg('#e7f1ff','#c7dcff',t,9)+brand();
+ if(i===0){s+=kid({x:640,y:700,s:1.25,mouth:'open',wave:.55});const k=ease(prog(lt,.3,1.2));s+=brush(lerp(1300,760,k),lerp(300,330,k),-20,true)}
+ else if(i<5){s+=mouth(t,false);const by=i===1?260:i===2?420:340,bx=640+Math.sin(t*10)*230;s+=brush(bx,by+Math.sin(t*22)*8,0,false);s+=bubbles(t,16,bx-60,by,200,i*3)}
+ else{s+=mouth(t,true);const n=prog(lt,0,3.5);s+='<g transform="translate(1110 160)"><circle r="80" fill="#fff"/><circle r="80" fill="none" stroke="'+CORAL+'" stroke-width="12" stroke-dasharray="'+(503*n)+' 520" transform="rotate(-90)"/>'+txt(0,14,'2 min',40)+'</g>'}
+ if(i===4){s+='<path d="M560 420 Q640 480 720 420 Q700 360 640 380 Q580 360 560 420Z" fill="#f08080"/>'}
+ s+=caption(DT[i][0],lt,0);return s}],[3.5,endCard('#3d8bfd','#2456c9','De manhã e antes de dormir.')]];
+
+/* ======== VÍDEO 4: PALAVRAS MÁGICAS ======== */
+function bubble(x,y,text,k,col){text=tr(text);const w=text.length*30+80;return '<g transform="translate('+x+' '+y+') scale('+k+')"><rect x="'+(-w/2)+'" y="-60" width="'+w+'" height="100" rx="40" fill="#fff" stroke="'+col+'" stroke-width="6"/><path d="M-20 38 L0 80 L20 38Z" fill="#fff" stroke="'+col+'" stroke-width="6" stroke-linejoin="round"/><rect x="-24" y="30" width="48" height="12" fill="#fff"/>'+txt(0,6,text,50,col)+'</g>'}
+function heart(x,y,r,c){return '<path transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+r/20+')" d="M0 18C-24 2 -26 -14 -14 -20C-6 -24 0 -16 0 -12C0 -16 6 -24 14 -20C26 -14 24 2 0 18Z" fill="'+c+'"/>'}
+const MW=[['Quando pedes alguma coisa…','Por favor',0],['Quando alguém te ajuda…','Obrigado!',1],['Quando fizeste asneira…','Desculpa.',0],['Quando queres passar…','Com licença.',0],['Quando chegas a casa…','Boa tarde, mãe!',0]];
+const magicas=[[3.5,titleCard('Palavras mágicas','Respeitar os pais','#d14a82','#b8336a')],[22.5,t=>{
+ const i=Math.min(4,Math.floor(t/4.5)),lt=t-i*4.5;let s=bg('#ffeef5','#ffd3e4',t,13)+brand();
+ s+='<rect x="0" y="600" width="1280" height="120" fill="#e9b98f"/><rect x="0" y="600" width="1280" height="12" fill="#000" opacity=".08"/>';
+ s+='<rect x="840" y="160" width="230" height="170" rx="12" fill="#fff" opacity=".7"/><rect x="852" y="172" width="206" height="146" rx="8" fill="#bfe3ff"/><path d="M955 172v146M852 245h206" stroke="#fff" stroke-width="8"/>';
+ const talking=lt>.6&&lt<3.6;
+ s+=kid({x:380,y:660,s:1,shirt:SUN,wave:talking?.45+Math.sin(t*5)*.1:.1,mouth:talking&&Math.sin(t*16)>0?'open':'smile'});
+ s+=kid({x:880,y:660,s:1.15,adult:true,girl:true,shirt:'#2456c9',skin:'#6b3d20',hair:INK,mouth:lt>2.6?'open':'smile',wave:lt>2.6?.35:.05});
+ s+=bubble(470,170,MW[i][1],pop(lt,.6,.5),'#b8336a');
+ if(lt>2.4)for(let j=0;j<6;j++){const f=(lt-2.4+R(j)*0.6)/2;if(f>0&&f<1)s+=heart(560+j*70+Math.sin(t*3+j)*14,440-f*260,14+R(j)*10,j%2?CORAL:'#ff8fb3')}
+ s+=caption(MW[i][0],lt,0);return s}],[3.5,endCard('#d14a82','#b8336a','Por favor, obrigado, desculpa, com licença.')]];
+
+/* ======== VÍDEO 5: CORES ======== */
+const CL=[['vermelho','red','rouge','motane','#e53935'],['azul','blue','bleu','bule','#1e5bd8'],['amarelo','yellow','jaune','jaune','#ffc93c'],['verde','green','vert','vert','#2e9d4a'],['laranja','orange','orange','orange','#ff8c1a'],['rosa','pink','rose','rose','#ff6fa1']];
+function splash(x,y,r,c,seed,k){let p='';const n=14;for(let i=0;i<=n;i++){const a=i/n*Math.PI*2,rr=r*(i%2?.78+R(i+seed)*.12:1+R(i*3+seed)*.12);p+=(i?'L':'M')+(x+Math.cos(a)*rr*k).toFixed(1)+' '+(y+Math.sin(a)*rr*k).toFixed(1)}
+ let s='<path d="'+p+'Z" fill="'+c+'" stroke-linejoin="round" stroke="'+c+'" stroke-width="30"/>';for(let i=0;i<6;i++){const a=R(i+seed)*6.28,d=r*1.4*k;s+='<circle cx="'+(x+Math.cos(a)*d).toFixed(1)+'" cy="'+(y+Math.sin(a)*d).toFixed(1)+'" r="'+(10+R(i*7+seed)*16)*k+'" fill="'+c+'"/>'}return s}
+const cores=[[3.5,titleCard('As cores','Português, inglês e francês','#ff7a59','#e8553a')],[21,t=>{
+ const i=Math.min(5,Math.floor(t/3.5)),lt=t-i*3.5,c=CL[i];let s=bg('#fffaf0','#ffeccc',t,21)+brand();
+ s+=splash(400,330,170,c[4],i*11,back(prog(lt,0,.6)));
+ const LI={pt:0,en:1,fr:2,ln:3}[VL],LN={pt:['português','inglês','francês','lingala'],en:['Portuguese','English','French','Lingala'],fr:['portugais','anglais','français','lingala'],ln:['portugais','anglais','français','lingala']}[VL],oth=VL==='ln'?[2,0]:[0,1,2].filter(x=>x!==LI),light=c[4]===SUN||c[0]==='rosa';
+ s+='<g transform="translate(400 345)" opacity="'+prog(lt,.4,.3)+'">'+'<text x="0" y="0" font-size="62" fill="'+(light?INK:'#fff')+'" text-anchor="middle">'+esc(c[LI])+'</text>'+'<text x="0" y="44" font-size="24" fill="'+(light?INK:'#fff')+'" text-anchor="middle">'+esc(LN[LI])+'</text></g>';
+ const k1=pop(lt,.9,.5),k2=pop(lt,1.7,.5);
+ const card=(y,k,j)=>'<g transform="translate(900 '+y+') scale('+k+')"><rect x="-220" y="-74" width="440" height="128" rx="34" fill="#fff"/><text x="-196" y="-36" font-size="24" fill="#56627c" text-anchor="start">'+esc(LN[j].charAt(0).toUpperCase()+LN[j].slice(1))+'</text><text x="0" y="34" font-size="72" fill="'+(c[4]===SUN?INK:c[4])+'" text-anchor="middle">'+esc(c[j])+'</text></g>';
+ s+=card(250,k1,oth[0]);
+ s+=card(430,k2,oth[1]);
+ s+='<g transform="translate(640 82)">'+CL.map((q,j)=>'<circle cx="'+((j-2.5)*46)+'" cy="0" r="'+(j===i?16:11)+'" fill="'+q[4]+'" stroke="#fff" stroke-width="4"/>').join('')+'</g>';
+ const W0=c[LI].charAt(0).toUpperCase()+c[LI].slice(1),X=c[oth[0]];s+=caption({pt:W0+' em '+LN[oth[0]]+' é '+X+'.',en:W0+' in '+LN[oth[0]]+' is '+X+'.',fr:W0+' en '+LN[oth[0]]+' se dit '+X+'.',ln:W0+' na '+LN[oth[0]]+' ezali '+X+'.'}[VL],lt,.9);return s}],[3.5,endCard('#ff7a59','#e8553a','Joga com os cartões na página Línguas.')]];
+
+/* ======== VÍDEO 6: O MEU DIA ======== */
+const DAY=[[6,'06:00 Acordar e fazer a cama.','bed0'],[7,'07:00 Ir para a escola.','bag'],[16,'16:00 Fazer o trabalho de casa.','book'],[17,'17:00 Brincar e ajudar em casa.','ball'],[19,'19:00 Jantar com a família.','plate'],[20,'20:00 Hora de dormir. Boa noite!','bed']];
+function skyAt(h){const stops=[[6,'#ffb88c','#ffe1b3'],[9,'#6ec6ff','#d6f0ff'],[16,'#5ab8f5','#cdeeff'],[17.2,'#7cc4f0','#ffe9c7'],[18,'#ff9a6b','#ffd6a8'],[19.5,'#3a3f8f','#7b6fc2'],[20.5,'#0f1b3d','#24306b']];let a=stops[0],b=stops[stops.length-1];for(let i=0;i<stops.length-1;i++)if(h>=stops[i][0]&&h<=stops[i+1][0]){a=stops[i];b=stops[i+1]}const k=b[0]===a[0]?0:clamp((h-a[0])/(b[0]-a[0]));return[mixc(a[1],b[1],k),mixc(a[2],b[2],k)]}
+function prop(kind,x,y,t){if(kind==='bag')return '<g transform="translate('+x+' '+y+')"><rect x="-50" y="-70" width="100" height="120" rx="26" fill="'+CORAL+'"/><rect x="-34" y="-10" width="68" height="40" rx="10" fill="#fff" opacity=".35"/><path d="M-26 -70 q26 -40 52 0" fill="none" stroke="'+INK+'" stroke-width="8"/></g>';
+ if(kind==='book')return '<g transform="translate('+x+' '+y+')"><path d="M0 -40 Q-60 -60 -110 -40 V50 Q-60 30 0 50Z" fill="#fff" stroke="'+INK+'" stroke-width="5"/><path d="M0 -40 Q60 -60 110 -40 V50 Q60 30 0 50Z" fill="#fff" stroke="'+INK+'" stroke-width="5"/><path d="M-90 -20h70M-90 0h70M20 -20h70M20 0h70" stroke="'+BLUE+'" stroke-width="4"/></g>';
+ if(kind==='ball')return '<g transform="translate('+x+' '+(y-Math.abs(Math.sin(t*5))*120)+')"><circle r="46" fill="#fff" stroke="'+INK+'" stroke-width="5"/><path d="M0 -20l19 14-7 22h-24l-7-22z" fill="'+INK+'"/></g>';
+ if(kind==='plate')return '<g transform="translate('+x+' '+y+')"><ellipse rx="110" ry="34" fill="#fff" stroke="#ccd" stroke-width="5"/><ellipse rx="70" ry="20" fill="#f4e4c1"/><circle cx="-20" cy="-8" r="16" fill="#2e9d4a"/><circle cx="22" cy="-6" r="18" fill="'+CORAL+'"/></g>';return''}
+function clock(h,x,y){const m=(h%1)*60,ha=(h%12+m/60)/12*Math.PI*2,ma=m/60*Math.PI*2;let s='<g transform="translate('+x+' '+y+')"><circle r="78" fill="#fff" stroke="'+SUN+'" stroke-width="10"/>';for(let i=0;i<12;i++){const a=i/12*Math.PI*2;s+='<circle cx="'+(Math.sin(a)*60).toFixed(1)+'" cy="'+(-Math.cos(a)*60).toFixed(1)+'" r="4" fill="'+INK+'"/>'}
+ return s+'<line x1="0" y1="0" x2="'+(Math.sin(ha)*36).toFixed(1)+'" y2="'+(-Math.cos(ha)*36).toFixed(1)+'" stroke="'+INK+'" stroke-width="9" stroke-linecap="round"/><line x1="0" y1="0" x2="'+(Math.sin(ma)*54).toFixed(1)+'" y2="'+(-Math.cos(ma)*54).toFixed(1)+'" stroke="'+CORAL+'" stroke-width="6" stroke-linecap="round"/><circle r="7" fill="'+INK+'"/></g>'}
+const dia=[[3.5,titleCard('O meu dia','Horário de estudo e de dormir','#4b5fd1','#1b2a4e')],[25,t=>{
+ const i=Math.min(5,Math.floor(t/4.2)),lt=t-i*4.2,cur=DAY[i],prev=i?DAY[i-1][0]:5.5,h=lerp(prev,cur[0],ease(clamp(lt/1.2)));
+ const [c1,c2]=skyAt(h);let s=bg(c1,c2,t,31)+brand();const night=h>=19.5;
+ if(night){for(let j=0;j<30;j++)s+=star(R(j)*1280,R(j+40)*380,3+R(j+2)*4*Math.abs(Math.sin(t*2+j)),'#fff');s+='<circle cx="980" cy="150" r="58" fill="#fff3c4"/><circle cx="1004" cy="134" r="52" fill="'+c1+'"/>'}
+ else{const a=clamp((h-6)/13.5)*Math.PI;s+='<circle cx="'+(200+a/Math.PI*880).toFixed(0)+'" cy="'+(430-Math.sin(a)*300).toFixed(0)+'" r="60" fill="#ffd54a"/><circle cx="'+(200+a/Math.PI*880).toFixed(0)+'" cy="'+(430-Math.sin(a)*300).toFixed(0)+'" r="80" fill="#ffd54a" opacity=".25"/>'}
+ s+='<path d="M0 560 Q320 500 640 540 T1280 520 V720 H0Z" fill="'+(night?'#1c3a2a':'#6fbf5e')+'"/>';
+ s+='<g transform="translate(130 330)"><rect x="0" y="80" width="230" height="170" fill="'+(night?'#a78b6b':'#f5d7a1')+'"/><path d="M-20 90 L115 -10 L250 90Z" fill="'+CORAL+'"/><rect x="90" y="160" width="56" height="90" fill="#8a4a12"/><rect x="24" y="120" width="50" height="46" fill="'+(night?'#ffe08a':'#bfe3ff')+'"/><rect x="160" y="120" width="50" height="46" fill="'+(night?'#ffe08a':'#bfe3ff')+'"/></g>';
+ if(cur[2]==='bed'||cur[2]==='bed0'){const sleeping=cur[2]==='bed';s+='<g transform="translate(700 600)"><rect x="-200" y="-90" width="420" height="90" rx="20" fill="#8a4a12"/><rect x="-230" y="-170" width="40" height="170" rx="12" fill="#8a4a12"/><rect x="-190" y="-130" width="110" height="50" rx="22" fill="#fff"/>';
+  if(sleeping){s+=kid({x:-30,y:-100,s:.55,eyes:'closed',mouth:'smile'}).replace('scale(0.55)','scale(0.55) rotate(-90)')+'<path d="M-90 -110 H210 V-60 H-90Z" fill="'+BLUE+'"/><path d="M-90 -110 H210 V-96 H-90Z" fill="#fff" opacity=".3"/>';for(let j=0;j<3;j++){const f=((t*.6)+j/3)%1;s+=txt(-40+f*90,-200-f*120,'z',40+j*8,'#fff','middle','opacity="'+(1-f)+'"')}}
+  s+='</g>';if(!sleeping)s+=kid({x:980,y:640,s:.95,wave:.6+Math.sin(t*6)*.2,mouth:'open'})}
+ else{s+=kid({x:760,y:640,s:.95,mouth:'smile',wave:cur[2]==='ball'?.7:.2});s+=prop(cur[2],cur[2]==='ball'?960:980,cur[2]==='plate'?560:560,t)}
+ s+=clock(h,1150,150);s+=caption(cur[1],lt,0);return s}],[3.5,endCard('#4b5fd1','#1b2a4e','Organiza o teu dia na página Horário.')]];
+
+const VIDEOS={contas,maos,dentes,magicas,cores,dia};
+window.dur=v=>VIDEOS[v].reduce((a,s)=>a+s[0],0);
+window.render=(v,t)=>{const sc=VIDEOS[v];let acc=0;for(let i=0;i<sc.length;i++){const [d,f]=sc[i];if(t<acc+d||i===sc.length-1){const lt=t-acc;let out=f(lt);const fi=clamp(1-lt/.3),fo=clamp((lt-(d-.3))/.3);const o=Math.max(i?fi:0,i<sc.length-1?fo:0);if(o>0)out+='<rect width="1280" height="720" fill="#fff" opacity="'+o.toFixed(2)+'"/>';document.getElementById('s').innerHTML=out;return}acc+=d}};
+</script></body></html>

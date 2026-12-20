@@ -1,0 +1,370 @@
+== xh
+Ibanga lam
+Isikolo sabantwana abancinci
+Ibanga 1
+Ibanga 2
+Ibanga 3
+Ibanga 4
+Ibanga 5
+Ibanga 6
+IsiPhuthukezi
+Okusingqongileyo neNzululwazi
+Imbali neJografi
+Incwadi ye-{0}: imithambo eyi-{1}
+Sele wenze eyi-{0} kweyi-{1}.
+Qhubeka kwinombolo {0}
+Umthambo onombolo {0} kweyi-{1}
+Inqanaba {0}
+Buyela kwimithambo
+Yintoni?
+Leliphi inani elingekhoyo?
+Leliphi inani elikhulu?
+Ngubani ixesha?
+Lumo luni olu?
+Ngumbala ophi lo?
+Abancinci
+Iphi i-{0}?
+Iphi ileta {0}?
+Zingaphi?
+Yeyiphi enkulu?
+Yeyiphi encinci?
+Mamela kwakhona
+Zama kwakhona!
+Siyavuyisana nawe!
+Iimpendulo ezichanekileyo
+Iinkwenkwezi
+Okulandelayo
+Kutshintshwa ulwimi…
+== ig
+Klas m
+Ụlọ akwụkwọ ụmụaka
+Klas 1
+Klas 2
+Klas 3
+Klas 4
+Klas 5
+Klas 6
+Asụsụ Pọtụgalụ
+Ọmụmụ gburugburu na Sayensị
+Akụkọ ihe mere eme na Ọdịdị ala
+Akwụkwọ {0}: mmega {1}
+I meela {0} n'ime {1}.
+Gaa n'ihu na nọmba {0}
+Mmega nọmba {0} n'ime {1}
+Ọkwa {0}
+Laghachi na mmega
+Ole ka ọ bụ?
+Kedu nọmba na-efu?
+Kedu nọmba kachasị ukwuu?
+Kedu oge ọ bụ?
+Kedu ọdịdị nke a?
+Kedu agba nke a?
+Ụmụntakịrị
+Ebee ka {0} dị?
+Ebee ka mkpụrụedemede {0} dị?
+Ole ka ha dị?
+Kedu nke kachasị ukwuu?
+Kedu nke kachasị nta?
+Gee ntị ọzọ
+Nwaa ọzọ!
+Ekele!
+Azịza ziri ezi
+Kpakpando
+Ọzọ
+A na-agbanwe asụsụ…
+== rw
+Ishuri ryanjye
+Amashuri y'incuke
+Umwaka wa 1
+Umwaka wa 2
+Umwaka wa 3
+Umwaka wa 4
+Umwaka wa 5
+Umwaka wa 6
+Igiporutugali
+Ibidukikije na Siyansi
+Amateka n'Ubumenyi bw'Isi
+Ikayi ya {0}: imyitozo {1}
+Umaze gukora {0} kuri {1}.
+Komeza kuri nimero {0}
+Umwitozo nimero {0} kuri {1}
+Urwego {0}
+Subira ku myitozo
+Ni angahe?
+Ni iyihe mibare ibura?
+Ni uwuhe mubare munini?
+Ni saa ngahe?
+Iyi ni ishusho ki?
+Iri ni ibara ki?
+Abana bato
+{0} iri he?
+Inyuguti {0} iri he?
+Ni bingahe?
+Ni ikihe kinini?
+Ni ikihe gito?
+Ongera wumve
+Ongera ugerageze!
+Wakoze neza!
+Ibisubizo by'ukuri
+Inyenyeri
+Ibikurikira
+Ururimi rurahinduka…
+== rn
+Ishure ryanje
+Amashure y'incuke
+Umwaka wa 1
+Umwaka wa 2
+Umwaka wa 3
+Umwaka wa 4
+Umwaka wa 5
+Umwaka wa 6
+Igiporutugali
+Ibidukikije na Siyansi
+Kahise n'Ubumenyi bw'isi
+Ikaye ya {0}: imyitozo {1}
+Umaze gukora {0} kuri {1}.
+Bandanya kuri nimero {0}
+Umwitozo nimero {0} kuri {1}
+Urugero {0}
+Subira ku myitozo
+Ni bingahe?
+Ni igiharuro ikihe kibuze?
+Ni igiharuro ikihe kinini?
+Ni isaha zingahe?
+Iyi ni ishusho iyihe?
+Iri ni ibara irihe?
+Abana bato
+{0} iri hehe?
+Indome {0} iri hehe?
+Ni bingahe?
+Ni ikihe kinini?
+Ni ikihe gito?
+Subira wumve
+Subira ugerageze!
+Ni vyiza cane!
+Inyishu z'ukuri
+Inyenyeri
+Ibikurikira
+Ururimi rurahinduka…
+== om
+Kutaa koo
+Mana barumsaa daa'immanii
+Kutaa 1ffaa
+Kutaa 2ffaa
+Kutaa 3ffaa
+Kutaa 4ffaa
+Kutaa 5ffaa
+Kutaa 6ffaa
+Afaan Poorchugaal
+Qo'annoo Naannoo fi Saayinsii
+Seenaa fi Jiooggiraafii
+Kitaaba {0}: shaakala {1}
+{1} keessaa {0} hojjetteerta.
+Lakkoofsa {0} irraa itti fufi
+Shaakala lakkoofsa {0} kan {1}
+Sadarkaa {0}
+Gara shaakalaatti deebi'i
+Meeqa?
+Lakkoofsi kam dhabame?
+Lakkoofsi kam guddaa dha?
+Sa'aatii meeqa?
+Kun boca maali?
+Kun halluu maali?
+Daa'imman xixiqqoo
+{0} eessa jira?
+Qubeen {0} eessa jira?
+Meeqatu jira?
+Kam guddaa dha?
+Kam xiqqaa dha?
+Ammas dhaggeeffadhu
+Ammas yaali!
+Baga gammadde!
+Deebii sirrii
+Urjiilee
+Itti aanu
+Afaan jijjiiramaa jira…
+== ti
+ክፍለይ
+መውዓሊ ህጻናት
+1ይ ክፍሊ
+2ይ ክፍሊ
+3ይ ክፍሊ
+4ይ ክፍሊ
+5ይ ክፍሊ
+6ይ ክፍሊ
+ቋንቋ ፖርቱጋል
+ናይ ከባቢ ፍልጠትን ሳይንስን
+ታሪኽን ጂኦግራፍን
+ጥራዝ {0}: {1} ልምምዳት
+ካብ {1} {0} ገይርካ።
+ካብ ቁጽሪ {0} ቀጽል
+ልምምድ ቁጽሪ {0} ካብ {1}
+ደረጃ {0}
+ናብ ልምምዳት ተመለስ
+ክንደይ እዩ?
+ኣየናይ ቁጽሪ ጎዲሉ?
+ኣየናይ ቁጽሪ ይዓቢ?
+ሰዓት ክንደይ እዩ?
+እዚ እንታይ ቅርጺ እዩ?
+እዚ እንታይ ሕብሪ እዩ?
+ንኣሽቱ
+{0} ኣበይ ኣሎ?
+ፊደል {0} ኣበይ ኣሎ?
+ክንደይ ኣለዉ?
+ኣየናይ ይዓቢ?
+ኣየናይ ይንእስ?
+ደጊምካ ስማዕ
+ደጊምካ ፈትን!
+እንቋዕ ሓጎሰካ!
+ቅኑዓት መልስታት
+ኮኾባት
+ዝቕጽል
+ቋንቋ ይቕየር ኣሎ…
+== sn
+Giredhi rangu
+Kireshi
+Giredhi 1
+Giredhi 2
+Giredhi 3
+Giredhi 4
+Giredhi 5
+Giredhi 6
+ChiPutukezi
+Zvakatipoteredza neSainzi
+Nhoroondo neJogirafi
+Bhuku re{0}: zvidzidzo {1}
+Waita {0} pa{1}.
+Enderera panhamba {0}
+Chidzidzo nhamba {0} pa{1}
+Danho {0}
+Dzokera kuzvidzidzo
+Zvingani?
+Inhamba ipi isipo?
+Inhamba ipi yakakura?
+Inguva yei?
+Chimiro chei ichi?
+Ruvara rwei urwu?
+Vadiki
+{0} iri kupi?
+Tsamba {0} iri kupi?
+Zviripo zvingani?
+Ndechipi chakakura?
+Ndechipi chidiki?
+Teerera zvakare
+Edza zvakare!
+Makorokoto!
+Mhinduro dzakarurama
+Nyeredzi
+Inotevera
+Mutauro uri kuchinjwa…
+== tn
+Mophato wa me
+Sekolo sa bana ba bannye
+Mophato 1
+Mophato 2
+Mophato 3
+Mophato 4
+Mophato 5
+Mophato 6
+Sepotokisi
+Tikologo le Saense
+Hisitori le Thutafatshe
+Buka ya {0}: ditiro di le {1}
+O setse o dirile {0} mo go {1}.
+Tswelela go nomoro {0}
+Tiro ya nomoro {0} mo go {1}
+Legato {0}
+Boela kwa ditirong
+Ke bokae?
+Ke palo efe e e tlhaelang?
+Ke palo efe e kgolo?
+Ke nako mang?
+Sebopego se ke eng?
+Mmala o ke ofe?
+Bana ba bannye
+{0} o kae?
+Tlhaka {0} e kae?
+Di kae?
+Ke sefe se segolo?
+Ke sefe se sennye?
+Reetsa gape
+Leka gape!
+Re go itumelela!
+Dikarabo tse di nepagetseng
+Dinaledi
+E e latelang
+Puo e a fetolwa…
+== st
+Sehlopha sa ka
+Sekolo sa bana ba banyenyane
+Kreite 1
+Kreite 2
+Kreite 3
+Kreite 4
+Kreite 5
+Kreite 6
+Sepotoketsi
+Tikoloho le Saense
+Histori le Jeokrafi
+Buka ya {0}: boikwetliso ba {1}
+O se o entse {0} ho {1}.
+Tswela pele nomorong ya {0}
+Boikwetliso ba nomoro {0} ho {1}
+Boemo {0}
+Kgutlela boikwetlisong
+Ke bokae?
+Ke nomoro efe e haellang?
+Ke nomoro efe e kgolo?
+Ke nako mang?
+Sebopeho sena ke sefe?
+Mmala ona ke ofe?
+Bana ba banyenyane
+{0} o hokae?
+Tlhaku {0} e hokae?
+Di kae?
+Ke sefe se seholo?
+Ke sefe se senyenyane?
+Mamela hape
+Leka hape!
+Re a o thoholetsa!
+Dikarabo tse nepahetseng
+Dinaledi
+E latelang
+Puo e a fetolwa…
+== ny
+Kalasi yanga
+Sukulu ya ana aang'ono
+Kalasi 1
+Kalasi 2
+Kalasi 3
+Kalasi 4
+Kalasi 5
+Kalasi 6
+Chipwitikizi
+Zachilengedwe ndi Sayansi
+Mbiri ndi Jogalafe
+Buku la {0}: zochita {1}
+Mwachita kale {0} mwa {1}.
+Pitirizani pa nambala {0}
+Zochita nambala {0} mwa {1}
+Gawo {0}
+Bwererani ku zochita
+Ndi zingati?
+Ndi nambala iti ikusowa?
+Ndi nambala iti yaikulu?
+Ndi nthawi yanji?
+Ichi ndi chithunzi chotani?
+Uwu ndi mtundu wanji?
+Ana aang'ono
+{0} ali kuti?
+Chilembo {0} chili kuti?
+Zilipo zingati?
+Chachikulu ndi chiti?
+Chaching'ono ndi chiti?
+Mveraninso
+Yesaninso!
+Zikomo kwambiri!
+Mayankho olondola
+Nyenyezi
+Yotsatira
+Chilankhulo chikusinthidwa…

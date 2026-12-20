@@ -1,0 +1,172 @@
+Inicio
+Cuentas
+Idiomas
+Higiene
+Los padres
+Deberes
+Horario
+África
+Vídeos
+Progreso
+Para la familia
+¿Quién está aprendiendo?
+Crear mi cuenta
+Crear otra cuenta
+Mi nombre
+Edad
+Mi color
+Crear y empezar
+Entrar
+Volver
+Borrar
+¡Hola! ¿Aprendemos jugando?
+Empezar a aprender
+Empezar
+Continuar
+¡Hola, {0}! Bienvenido a Escola Feliz.
+¡Hola, {0}! Sigue donde lo dejaste: {1}.
+Mi meta de hoy
+de 10 estrellas hoy
+Reto del día
+Responder
+Frase del día
+¿Qué quieres aprender hoy?
+{0} estrellas
+Aprende con vídeos
+Ver todos los vídeos
+Cómo hacer cuentas
+Práctica de cuentas
+Sumar
+Restar
+Multiplicar
+Dividir
+Comprobar
+Otra
+La tabla de multiplicar
+Problemas con historias
+Ayuda
+Carrera de 60 segundos
+Trucos para pensar
+Preguntas de palabras
+Tarjetas de palabras
+Ordenar la frase
+Otra frase
+Portugués
+Inglés
+Francés
+Colores
+Animales
+Números
+Familia
+Escuela
+¡Muy bien!
+¡Fantástico!
+¡Bien!
+¡Excelente!
+{0} Has ganado una estrella.
+{0} Has ganado una estrella. {1}
+No es esa. ¡Inténtalo otra vez!
+Pregunta {0} de {1}
+Jugar otra vez
+¡Terminaste!
+Higiene: cuidar mi cuerpo
+Cómo lavarse bien las manos
+Mójate las manos con agua limpia.
+Ponte jabón y haz mucha espuma.
+Frota las palmas, el dorso de las manos y entre los dedos.
+No te olvides de las uñas y los pulgares.
+Frota durante 20 segundos.
+Aclara con agua y sécate con una toalla limpia.
+Cepillarse los dientes: 2 minutos
+Mi lista de hoy
+¿Verdadero o falso?
+Verdadero
+Falso
+Respetar a los padres y a los mayores
+¿Qué harías?
+Reglas de oro
+Misiones de ayuda en casa
+Nota de cariño
+Hacer los deberes
+Mis deberes
+Añadir
+Reloj de estudio
+Consejos para estudiar mejor
+Horario de estudio y de dormir
+Mi rutina diaria
+¿A qué hora debo dormir?
+Para dormir bien
+Plan de estudio de la semana
+Lunes
+Martes
+Miércoles
+Jueves
+Viernes
+Sábado
+Domingo
+Vídeos de las lecciones
+¡Vamos a sumar!
+Los colores
+Lavarse las manos
+Cepillarse los dientes
+Palabras mágicas
+Mi día
+Mi progreso
+Estrellas por tema
+Mis medallas
+Próxima medalla
+Primera estrella
+Superestrella
+¡Nueva medalla: {0}!
+¡Meta de hoy cumplida!
+¡Hola! Soy Estrellita. ¡Elige un tema para empezar!
+¡Hola, {0}! Soy Estrellita. ¡Elige un tema para empezar!
+¡Bien! ¡Una estrella más!
+¡Lo estás haciendo muy bien!
+¡Sigue así!
+No pasa nada, ¡inténtalo otra vez!
+¡Lo vas a conseguir!
+¡Manos limpias, cuerpo sano!
+África tiene 54 países. ¿Los conoces todos?
+Gracias
+Perdón
+Mamá
+Papá
+Para la familia y los profesores
+Sumar, restar, tablas y problemas.
+Manos, dientes y baño.
+Respeto, ayuda y cariño.
+Deberes y reloj de estudio.
+Rutina y hora de dormir.
+Países, naturaleza, historia y culturas.
+Portugués, inglés y francés.
+África: cultura general
+Países y capitales
+Naturaleza y geografía
+Historia y personajes
+Culturas y tradiciones
+El mapa de África
+Capital
+Región
+Juego de los países
+Capitales
+Banderas
+¿Dónde está?
+{0}: ¿cuál es la capital?
+¿De qué país es esta bandera?
+Encuentra en el mapa: {0}
+¡Correcto! Has ganado una estrella.
+No es ese. ¡Inténtalo otra vez!
+Siguiente
+¿Sabías que…
+Pon a prueba lo que aprendiste
+Idiomas oficiales
+Idiomas de trabajo
+También se habla
+Norte de África
+África Occidental
+África Central
+África Oriental
+África Austral
+Elige un país
+Aciertos: {0}

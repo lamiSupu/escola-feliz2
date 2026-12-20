@@ -1,0 +1,172 @@
+Kubhinga
+Kutanga
+Jilinga
+Kudisukula
+Ana-mama ni ana-tata
+Kikalakalu kia ku inzo
+Ithangana
+Afrika
+Jivideo
+Kukula
+Ku muzumbu
+Nanyi ua mu dilonga?
+Bhanga konta iami
+Bhanga konta ia mukua
+Dijina diami
+Mivu
+Kolo iami
+Bhanga ni kubhinga
+Bokona
+Vutuka
+Zangula
+Kiambote! Tu dilonge mu kutonoka?
+Bhinga kudilonga
+Bhinga
+Kayela
+Kiambote, {0}! Uaibhixile ku Escola Feliz.
+Kiambote, {0}! Kayela ku uabhuile: {1}.
+Kibhangelu kiami kia lelu
+mu jitetembua 10 lelu
+Kubhonzo kua kizuua
+Tambujila
+Kizuelu kia kizuua
+Ihi i uandala kudilonga lelu?
+Jitetembua {0}
+Dilonga ni jivideo
+Mona jivideo joso
+Kiebhi ki tu tanga
+Kudilenga ku tanga
+Kubhakula
+Kukatula
+Kuvudisa
+Kuabhana
+Tala
+Ia mukua
+Mesa ia kuvudisa
+Ibhuidisu ia jisabu
+Kikuatekesu
+Kilenge kia jisekunda 60
+Ukexilu ua kuxinganeka
+Ibhuidisu ia maka
+Jikalata ja maka
+Tula kizuelu kiambote
+Kizuelu kia mukua
+Phutu
+Ngelezu
+Fulansa
+Jikolo
+Ibhaku
+Jinumbu
+Muzumbu
+Xikola
+Kiambote kiavulu!
+Kia kuzakamesa!
+Kiambote!
+Kiambote dingi!
+{0} Uatambula tetembua.
+{0} Uatambula tetembua. {1}
+Ki kiki. Mesena dingi!
+Kibhuidisu {0} mu {1}
+Tonoka dingi
+Uabhu!
+Kudisukula: kulanga mukutu uami
+Kiebhi ki tu sukula o maku kiambote
+Lembeka o maku ni menha masukuka.
+Tula sabhau ni kubhanga fulufulu iavulu.
+Kuxuxa o mbandu ja maku, dima dia maku ni mukaxi ka minuinu.
+Ku zembe o jinzala ni o minuinu ia dinene.
+Kuxuxa mu jisekunda 20.
+Sukula ni menha ni kuumisa ni tualha iasukuka.
+Kusukula o mazo: jiminutu 2
+Ilunga iami ia lelu
+Kidi mba makutu?
+Kidi
+Makutu
+Kujitumbula ana-mama ni ana-tata ni akuluakaji
+Ihi i uejiya kubhanga?
+Jixila ja ulu
+Ikalakalu ia kukuatekesa ku inzo
+Mukanda ua henda
+Kubhanga kikalakalu kia ku inzo
+Ikalakalu iami
+Bhakula
+Kalunga ka kudilonga
+Malongelu ma kudilonga kiambote
+Ithangana ia kudilonga ni ia kuzeka
+Ukexilu uami ua izuua ioso
+Ola kiebhi ngi tokala kuzeka?
+Phala kuzeka kiambote
+Kibhangelu kia kudilonga kia sumana
+Segunda
+Terça
+Quarta
+Quinta
+Sexta
+Sábado
+Dumingu
+Jivideo ja ilongesu
+Tu bhakule!
+Jikolo
+Kusukula o maku
+Kusukula o mazo
+Maka ma uanga
+Kizuua kiami
+Kukula kuami
+Jitetembua mu kilongesu
+Jimendalha jami
+Mendalha ia kaiela
+Tetembua ia dianga
+Tetembua ia dinene
+Mendalha ia ubhe: {0}!
+Kibhangelu kia lelu kiabhu!
+Kiambote! Eme ngi Katetembua. Sola kilongesu phala kubhinga!
+Kiambote, {0}! Eme ngi Katetembua. Sola kilongesu phala kubhinga!
+Kiambote! Tetembua ia mukua!
+Ua mu bhanga kiambote kiavulu!
+Kayela kiki!
+Ki kia kuila, mesena dingi!
+Uejiya kutena!
+Maku masukuka, mukutu ua kiambote!
+Afrika ia kala ni jixi 54. Uejiya ioso?
+Ngasakidila
+Ngi loloke
+Mama
+Tata
+Phala muzumbu ni alongexi
+Kubhakula, kukatula, mesa ni ibhuidisu.
+Maku, mazo ni kuzuba.
+Kujitumbula, kikuatekesu ni henda.
+Ikalakalu ni kalunga ka kudilonga.
+Ukexilu ni ola ia kuzeka.
+Jixi, ibhangelu, misoso ia kulu ni ijila.
+Phutu, Ngelezu ni Fulansa.
+Afrika: kuijiya kuoso
+Jixi ni jimbanza
+Ibhangelu ni ixi
+Misoso ia kulu ni athu ejiukile
+Ijila ni ifuxi
+Mapa ia Afrika
+Mbanza
+Kibatu
+Kutonoka kua jixi
+Jimbanza
+Jibandela
+Kuebhi ki kala?
+{0}: mbanza iê ia ihi?
+Bandela iii ia ixi iebhi?
+Sota mu mapa: {0}
+Kiambote! Uatambula tetembua.
+Ki kiki. Mesena dingi!
+Kia kaiela
+Uejidile kuila…
+Mesena ioso i uadilongo
+Jilinga ja ixi
+Jilinga ja ikalakalu
+A zuela dingi
+Afrika ia Nolete
+Afrika ia Uesete
+Afrika ia Mukaxi
+Afrika ia Leste
+Afrika ia Sule
+Sola ixi
+Iakidi: {0}

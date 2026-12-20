@@ -1,0 +1,370 @@
+== kmb
+Ixibulu yami
+Xikola ya ana a ndenge
+Ixibulu ya 1
+Ixibulu ya 2
+Ixibulu ya 3
+Ixibulu ya 4
+Ixibulu ya 5
+Ixibulu ya 6
+Dimi dia Phutu
+Ilongesu ia ixi ni Sianse
+Musoso ni Jiografia
+Kadernu ka {0}: ikalakalu {1}
+Wabange kiá {0} mu {1}.
+Kayela mu nimeru {0}
+Ikalakalu ia nimeru {0} mu {1}
+Kilembu {0}
+Vutuka ku ikalakalu
+Kiebhi?
+Nimeru kiebhi ki kambe?
+Nimeru kiebhi ki dikota?
+Ola kiebhi?
+Kifwa kiki kiebhi?
+Kolo iii iebhi?
+Ana a ndenge
+{0} uala kuebhi?
+Dixi {0} diala kuebhi?
+Kiebhi kiala?
+Kiebhi ki dikota?
+Kiebhi ki ndenge?
+Iva dingi
+Tesa dingi!
+Kiambote!
+Itambwijilu ia kiambote
+Jitetembua
+Kia kaiela
+Mu kuxinza o dimi…
+== umb
+Olusapo lwange
+Osikola yomãla vatito
+Olusapo lwa 1
+Olusapo lwa 2
+Olusapo lwa 3
+Olusapo lwa 4
+Olusapo lwa 5
+Olusapo lwa 6
+Elimi lio Putu
+Elilongiso lio Lofeka la Siênsia
+Ocitekulo la Jeografia
+Ondaka ya {0}: ovilinga {1}
+Wa linga ale {0} pokati ka {1}.
+Amamako konumeru {0}
+Ocilinga conumeru {0} pokati ka {1}
+Ocipango {0}
+Tiukila kovilinga
+Vialwa?
+Numeru yipi ya tunda?
+Numeru yipi yinene?
+Ola yipi?
+Ocindekaso eci cipi?
+Ombala eyi yipi?
+Omãla vatito
+{0} pi a kasi?
+Onoleta {0} pi yi kasi?
+Vialwa vi kasi?
+Cipi cinene?
+Cipi citito?
+Yeva vali
+Seteka vali!
+Ndapandula!
+Ovitambululo viasunguluka
+Olombuluvulu
+Ci kaliapo
+Elimi li kasi oku pongoloka…
+== kg
+Kalasi na mono
+Nzo-nkanda ya bana ya fioti
+Kalasi ya 1
+Kalasi ya 2
+Kalasi ya 3
+Kalasi ya 4
+Kalasi ya 5
+Kalasi ya 6
+Kindinga ya Mputulukesi
+Kulonguka nsi ti Siansi
+Disolo ti Zeografi
+Kayi ya {0}: bisalu {1}
+Nge me sala dezia {0} na {1}.
+Landa na nimero {0}
+Kisalu ya nimero {0} na {1}
+Kitezo {0}
+Vutuka na bisalu
+Ikwa?
+Nimero ikwa me pila?
+Nimero ikwa kele nene?
+Ntangu ikwa?
+Kidimbu yai ikele inki?
+Langi yai ikele inki?
+Bana ya fioti
+{0} kele wapi?
+Disono {0} kele wapi?
+Ikwa kele?
+Ikwa kele nene?
+Ikwa kele fioti?
+Wa diaka
+Meka diaka!
+Matondo mingi!
+Bamvutu ya kieleka
+Bambwetete
+Ya ke landa
+Kindinga ke soba…
+== cjk
+Kalasa lyami
+Shikola ya twanuke
+Kalasa ka 1
+Kalasa ka 2
+Kalasa ka 3
+Kalasa ka 4
+Kalasa ka 5
+Kalasa ka 6
+Limi lia Phutu
+Kulilongesa chifuchi ni Siensia
+Sango ni Jeografia
+Mukanda wa {0}: milimo {1}
+Hiwalinga {0} ha {1}.
+Hachilila ha nambala {0}
+Mulimo wa nambala {0} ha {1}
+Chihela {0}
+Tuhuka ku milimo
+Yingahi?
+Nambala yika yinahono?
+Nambala yika yinene?
+Ola yika?
+Chilweza chino chika?
+Kolo yino yika?
+Twanuke
+{0} kuli kuli?
+Hachi {0} kuli kuli?
+Yingahi yili?
+Chika chinene?
+Chika chikehe?
+Yeva cheka
+Yeseka cheka!
+Kalunga!
+Ngakulo jalita
+Tutumbwa
+Yinakawe
+Limi linalumuka…
+== wo
+Sama klaas
+Daaray xale yu ndaw
+Klaas bu 1
+Klaas bu 2
+Klaas bu 3
+Klaas bu 4
+Klaas bu 5
+Klaas bu 6
+Làkku Portugees
+Xam-xam ci wàlla wi ak Siyaans
+Taariix ak Seografi
+Kayitu {0}: {1} liggéey
+Def nga ba leegi {0} ci {1}.
+Kontine ci nimero {0}
+Liggéey bu nimero {0} ci {1}
+Tolluwaay {0}
+Dellu ci liggéey yi
+Ñaata la?
+Ban nimero moo ñàkk?
+Ban nimero moo gën a rëy?
+Ban waxtu la?
+Ban melo la?
+Ban kulóor la?
+Xale yu ndaw yi
+Fan la {0} nekk?
+Fan la araf {0} nekk?
+Ñaata ñoo fi nekk?
+Ban moo gën a rëy?
+Ban moo gën a tuuti?
+Déglul ko ci kanam
+Jéemaatal!
+Baraka Yàlla!
+Tontu yu wóor
+Biddiw yi
+Bi ci topp
+Ñungi soppi làkk wi…
+== bm
+N ka kalanso
+Denmisɛnw ka lakɔli
+Kalanso 1nan
+Kalanso 2nan
+Kalanso 3nan
+Kalanso 4nan
+Kalanso 5nan
+Kalanso 6nan
+Pòritigikan
+Sigida ni Sɛnsi kalan
+Tariku ni Jeografi
+{0} gafe: degeli {1}
+I ye {0} kɛ {1} la ka ban.
+Taa a fɛ nimɔrɔ {0} la
+Degeli nimɔrɔ {0} {1} la
+Hakɛ {0}
+Segin degeliw ma
+O ye joli ye?
+Nimɔrɔ jumɛn tɛ yen?
+Nimɔrɔ jumɛn ka bon?
+Waati joli don?
+Cogoya jumɛn don?
+Kulɛri jumɛn don?
+Denmisɛnw
+{0} bɛ min?
+Sɛbɛnni {0} bɛ min?
+U ye joli ye?
+Jumɛn ka bon?
+Jumɛn ka dɔgɔ?
+A lamɛn tugun
+A ɲini tugun!
+I ni ce!
+Jaabi ɲumanw
+Dolow
+Nata
+Kan bɛ ka yɛlɛma…
+== ee
+Nye klass
+Ɖevi suewo ƒe suku
+Klass 1lia
+Klass 2lia
+Klass 3lia
+Klass 4lia
+Klass 5lia
+Klass 6lia
+Portugal-gbe
+Nutoa kple Dzɔdzɔmeŋutinunya
+Ŋutinya kple Anyigbaŋutinunya
+{0} ƒe agbalẽ: dɔwɔwɔ {1}
+Èwɔ {0} le {1} me xoxo.
+Yi edzi le xexlẽdzesi {0}
+Dɔwɔwɔ xexlẽdzesi {0} le {1} me
+Ɖoƒe {0}
+Trɔ yi dɔwɔwɔwo gbɔ
+Ale ka?
+Xexlẽdzesi ka mele eme o?
+Xexlẽdzesi ka lolo wu?
+Gaƒoƒo ka?
+Nɔnɔme ka enye esia?
+Amadede ka enye esia?
+Ɖevi suewo
+Afi ka {0} le?
+Afi ka nuŋɔŋlɔ {0} le?
+Wo ale ka?
+Ka lolo wu?
+Ka sue wu?
+Ɖo to ake
+Gagbugbɔ akpɔ!
+Woezɔ!
+Ŋuɖoɖo siwo sɔ
+Ɣletiviwo
+Esi kplɔe ɖo
+Gbe le trɔtrɔm…
+== ak
+Me klase
+Mmofra sukuu
+Klase 1
+Klase 2
+Klase 3
+Klase 4
+Klase 5
+Klase 6
+Portugal kasa
+Abɔdeɛ ne Saense
+Abakɔsɛm ne Asase ho nimdeɛ
+{0} nhoma: dwumadi {1}
+Woayɛ {0} wɔ {1} mu dedaw.
+Toa so wɔ nɔma {0}
+Dwumadi nɔma {0} wɔ {1} mu
+Gyinabea {0}
+San kɔ dwumadi no so
+Ɛyɛ dodoɔ ahe?
+Nɔma bɛn na ɛyera?
+Nɔma bɛn na ɛso sen biara?
+Abɔ sɛn?
+Ɛyɛ nsusuwso bɛn?
+Ɛyɛ kɔla bɛn?
+Mmofra nketewa
+{0} wɔ he?
+Nkyerɛwde {0} wɔ he?
+Ɛyɛ dodoɔ ahe?
+Deɛ ɛwɔ he na ɛso sen biara?
+Deɛ ɛwɔ he na ɛsua sen biara?
+Tie bio
+Sɔ hwɛ bio!
+Ayekoo!
+Mmuaeɛ a ɛyɛ nokware
+Nsoromma
+Deɛ ɛdi hɔ
+Kasa no resesa…
+== lg
+Ekibiina kyange
+Essomero ly'abaana abato
+Ekibiina 1
+Ekibiina 2
+Ekibiina 3
+Ekibiina 4
+Ekibiina 5
+Ekibiina 6
+Olupotugo
+Obutonde ne Ssaayansi
+Ebyafaayo ne Jjogulaafe
+Ekitabo kya {0}: emirimu {1}
+Okoze dda {0} ku {1}.
+Weyongere ku namba {0}
+Omulimu namba {0} ku {1}
+Omutendera {0}
+Ddayo ku mirimu
+Bimeka?
+Namba ki ebulamu?
+Namba ki esinga obunene?
+Ssaawa mmeka?
+Kino kifaananyi ki?
+Langi eno ki?
+Abaana abato
+{0} ali ludda wa?
+Ennukuta {0} eri ludda wa?
+Biri bimeka?
+Ki ekisinga obunene?
+Ki ekisinga obutono?
+Wuliriza nate
+Gezaako nate!
+Weebale nnyo!
+Eby'okuddamu ebituufu
+Emmunyeenye
+Ekiddako
+Olulimi lukyusibwa…
+== ts
+Ntlawa ya mina
+Xikolo xa vana vatsongo
+Ntlawa 1
+Ntlawa 2
+Ntlawa 3
+Ntlawa 4
+Ntlawa 5
+Ntlawa 6
+Xiputukezi
+Mbango na Sayense
+Matimu na Jografi
+Buku ra {0}: mitirho {1}
+U endlile {0} eka {1}.
+Yisa emahlweni eka nomboro {0}
+Ntirho wa nomboro {0} eka {1}
+Xiyimo {0}
+Tlhelela eka mitirho
+I swingani?
+I nomboro yihi leyi pfumalaka?
+I nomboro yihi leyikulu?
+I nkarhi muni?
+Xivumbeko lexi i xihi?
+Muhlovo lowu i wihi?
+Vana vatsongo
+{0} u kwihi?
+Letere {0} ri kwihi?
+Swi kona swingani?
+Xihi xikulu?
+Xihi xitsongo?
+Yingisa nakambe
+Ringeta nakambe!
+Hi ku khensa!
+Tinhlamulo leti lulameke
+Tinyeleti
+Lexi landzelaka
+Ririmi ri cinciwa…

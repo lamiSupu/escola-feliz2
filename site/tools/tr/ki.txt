@@ -1,0 +1,172 @@
+Mwambĩrĩria
+Mathabu
+Thiomi
+Ũtheru
+Aciari
+Wĩra wa mũciĩ
+Ihinda
+Afrika
+Mavidio
+Kũthiĩ na mbere
+Nĩ ũndũ wa famĩlĩ
+Nũũ ũrathoma?
+Thondeka akaunti yakwa
+Thondeka akaunti ĩngĩ
+Rĩĩtwa rĩakwa
+Mĩaka
+Rangi wakwa
+Thondeka na ũambĩrĩrie
+Toonya
+Cooka
+Ehereria
+Wĩmwega! Tũthome tũgĩthaaka?
+Ambĩrĩria gũthoma
+Ambĩrĩria
+Thiĩ na mbere
+Wĩmwega, {0}! Wamũkĩrĩo Escola Feliz.
+Wĩmwega, {0}! Thiĩ na mbere harĩa watigĩte: {1}.
+Muoroto wakwa ũmũthĩ
+thĩinĩ wa njata 10 ũmũthĩ
+Ũgerio wa mũthenya
+Cookia
+Kiugo kĩa mũthenya
+Nĩ kĩĩ ũkwenda gũthoma ũmũthĩ?
+Njata {0}
+Thoma na mavidio
+Rora mavidio mothe
+Ũrĩa gũtarwo
+Kwĩmenyereria gũtara
+Ongerera
+Ruta
+Ingĩhia
+Gayania
+Rora
+Ĩngĩ
+Thaabũ ya kũingĩhia
+Mĩtangĩko ya ng'ano
+Ũteithio
+Ihenya rĩa thekondi 60
+Mĩtaratara ya gwĩciiria
+Ciũria cia ciugo
+Kaadi cia ciugo
+Banga kiugo
+Kiugo kĩngĩ
+Kĩputukĩ
+Gĩthũngũ
+Gĩbaranja
+Rangi
+Nyamũ
+Namba
+Famĩlĩ
+Cukuru
+Nĩ wega mũno!
+Nĩ ũrorire!
+Nĩ wega!
+Nĩ wega gũkĩra!
+{0} Wakĩnyia njata.
+{0} Wakĩnyia njata. {1}
+Ti kĩo. Geria rĩngĩ!
+Kĩũria {0} thĩinĩ wa {1}
+Thaaka rĩngĩ
+Warĩkia!
+Ũtheru: kũmenyerera mwĩrĩ wakwa
+Ũrĩa wa gũthambia moko wega
+Ĩhũgia moko maku na maaĩ marĩ matheru.
+Ĩkĩra thabuni na ũthondeke ifuro nyingĩ.
+Hũra rũhĩ, thutha wa moko na gatagatĩ ka ciara.
+Ndũkariganĩrwo nĩ ndwara na ciara nene.
+Hũra ihinda rĩa thekondi 20.
+Thambia na maaĩ na ũhũthie na taũro ĩrĩ theru.
+Gũthambia magego: ndagĩka 2
+Rũtha rwakwa rwa ũmũthĩ
+Nĩ ma kana nĩ maheeni?
+Nĩ ma
+Nĩ maheeni
+Gũtĩa aciari na athuuri
+Ũngĩĩka atĩa?
+Mawatho ma thahabu
+Mawĩra ma gũteithia mũciĩ
+Marũa ma wendo
+Gwĩka wĩra wa mũciĩ
+Mawĩra makwa
+Ongerera
+Thaa ya gũthoma
+Mataaro ma gũthoma wega
+Ihinda rĩa gũthoma na rĩa gũkoma
+Mũtaratara wakwa wa o mũthenya
+Ngĩrĩirwo gũkoma thaa ciigana?
+Nĩguo ũkome wega
+Mũbango wa gũthoma wa kiumia
+Mũmatũka
+Wakeerĩ
+Wakathatũ
+Wakana
+Wagatano
+Jumamosi
+Kiumia
+Mavidio ma mathomo
+Reke twongerere!
+Rangi
+Gũthambia moko
+Gũthambia magego
+Ciugo cia magegania
+Mũthenya wakwa
+Kũthiĩ na mbere gwakwa
+Njata kũringana na mũtwe
+Midari yakwa
+Mudari ũrĩa ũrooka
+Njata ya mbere
+Njata nene
+Mudari mwerũ: {0}!
+Muoroto wa ũmũthĩ nĩ wahingia!
+Wĩmwega! Niĩ nĩ Kanjata. Thuura mũtwe nĩguo wambĩrĩrie!
+Wĩmwega, {0}! Niĩ nĩ Kanjata. Thuura mũtwe nĩguo wambĩrĩrie!
+Nĩ wega! Njata ĩngĩ!
+Ũreka wega mũno!
+Thiĩ na mbere ũguo!
+Gũtirĩ thĩĩna, geria rĩngĩ!
+Nĩũkũhota!
+Moko marĩ matheru, mwĩrĩ mũgima!
+Afrika ĩrĩ na mabũrũri 54. Nĩũmamenyaga mothe?
+Nĩ ngaatho
+Ndekera
+Maitũ
+Baba
+Nĩ ũndũ wa famĩlĩ na arimũ
+Kwongerera, kũruta, thaabũ na mĩtangĩko.
+Moko, magego na gwĩthamba.
+Gũtĩa, ũteithio na wendo.
+Mawĩra na thaa ya gũthoma.
+Mũtaratara na ihinda rĩa gũkoma.
+Mabũrũri, maũndũ ma ndũire, historĩ na ndũire.
+Kĩputukĩ, Gĩthũngũ na Gĩbaranja.
+Afrika: ũmenyo wa jumla
+Mabũrũri na matũũra manene
+Maũndũ ma ndũire na thĩ
+Historĩ na andũ marĩ igweta
+Mĩtugo na mĩtugo ya tene
+Mapu ya Afrika
+Itũũra inene
+Rũgongo
+Mũthako wa mabũrũri
+Matũũra manene
+Bendera
+Kũrĩ kũ?
+{0}: itũũra inene nĩ rĩrĩkũ?
+Bendera ĩno nĩ ya bũrũri ũrĩkũ?
+Caria mapu-inĩ: {0}
+Nĩ ma! Wakĩnyia njata.
+Ti kĩo. Geria rĩngĩ!
+Ĩrĩa ĩrooka
+Nĩwamenyaga atĩ…
+Geria ũrĩa wathoma
+Thiomi cia watho
+Thiomi cia wĩra
+O nacio nĩ ciaragio
+Rũgongo rwa Afrika
+Ithũĩro rĩa Afrika
+Gatagatĩ ka Afrika
+Irathĩro rĩa Afrika
+Mũhuro wa Afrika
+Thuura bũrũri
+Iria cia ma: {0}

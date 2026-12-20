@@ -1,0 +1,172 @@
+Awaka
+Okubala
+Ennimi
+Obuyonjo
+Abazadde
+Omulimu gw'awaka
+Ebiseera
+Afirika
+Vidiyo
+Enkulaakulana
+Ku lw'amaka
+Ani ayiga?
+Kola akawunti yange
+Kola akawunti endala
+Erinnya lyange
+Emyaka
+Langi yange
+Kola otandike
+Yingira
+Ddayo
+Sangula
+Ki kati! Tuyige nga tuzannya?
+Tandika okuyiga
+Tandika
+Weeyongereyo
+Ki kati, {0}! Tukwaniriza mu Escola Feliz.
+Ki kati, {0}! Weeyongereyo w'okomye: {1}.
+Ekigendererwa kyange leero
+ku mmunyeenye 10 leero
+Okusoomoozebwa kw'olunaku
+Ddamu
+Sentensi y'olunaku
+Kiki ky'oyagala okuyiga leero?
+Emmunyeenye {0}
+Yiga ne vidiyo
+Laba vidiyo zonna
+Engeri y'okubala
+Okwegezaamu okubala
+Gatta
+Toolako
+Kubisaamu
+Gabanya
+Kebera
+Endala
+Taabulo y'okukubisaamu
+Ebibuuzo by'emboozi
+Obuyambi
+Embiro za sekonda 60
+Obukodyo bw'okulowooza
+Ebibuuzo by'ebigambo
+Kaadi z'ebigambo
+Sengeka sentensi
+Sentensi endala
+Olupotugo
+Olungereza
+Olufalansa
+Langi
+Ebisolo
+Ennamba
+Amaka
+Essomero
+Kirungi nnyo!
+Kyewuunyisa!
+Kirungi!
+Kisinga obulungi!
+{0} Ofunye emmunyeenye.
+{0} Ofunye emmunyeenye. {1}
+Si eyo. Ddamu ogezeeko!
+Ekibuuzo {0} ku {1}
+Zannya nate
+Omaliriza!
+Obuyonjo: okulabirira omubiri gwange
+Engeri y'okunaaba mu ngalo obulungi
+Faafa engalo zo n'amazzi amayonjo.
+Teekako sabbuuni okole ebyovu bingi.
+Kuuta ebibatu, emabega w'engalo ne wakati w'engalo.
+Teweerabira njala na bisajja.
+Kuuta okumala sekonda 20.
+Naaba n'amazzi okaze ne tawulo ennyonjo.
+Okusenya amannyo: eddakiika 2
+Olukalala lwange olwa leero
+Kituufu oba kikyamu?
+Kituufu
+Kikyamu
+Okussa ekitiibwa mu bazadde n'abakadde
+Wandikoze ki?
+Amateeka ga zaabu
+Emirimu gy'okuyamba awaka
+Akabaluwa k'okwagala
+Okukola omulimu gw'awaka
+Emirimu gyange
+Yongerako
+Essaawa y'okusoma
+Amagezi okusoma obulungi
+Ebiseera by'okusoma n'okwebaka
+Enteekateeka yange eya buli lunaku
+Nnina kwebaka ku ssaawa mmeka?
+Okwebaka obulungi
+Enteekateeka y'okusoma ey'wiiki
+Balaza
+Lwakubiri
+Lwakusatu
+Lwakuna
+Lwakutaano
+Lwamukaaga
+Sande
+Vidiyo z'ebisomo
+Ka tugatte!
+Langi
+Okunaaba mu ngalo
+Okusenya amannyo
+Ebigambo eby'amagezi
+Olunaku lwange
+Enkulaakulana yange
+Emmunyeenye buli mutwe
+Emidaali gyange
+Omudaali oguddako
+Emmunyeenye esooka
+Emmunyeenye ennene
+Omudaali omuggya: {0}!
+Ekigendererwa kya leero kituukiddwako!
+Ki kati! Nze Kammunyeenye. Londa omutwe otandike!
+Ki kati, {0}! Nze Kammunyeenye. Londa omutwe otandike!
+Kirungi! Emmunyeenye endala!
+Okola bulungi nnyo!
+Weeyongere bw'otyo!
+Tewali buzibu, ddamu ogezeeko!
+Ojja kusobola!
+Engalo ennyonjo, omubiri omulamu!
+Afirika erina amawanga 54. Ogamanyi gonna?
+Webale
+Nsonyiwa
+Maama
+Taata
+Ku lw'amaka n'abasomesa
+Okugatta, okutoolako, taabulo n'ebibuuzo.
+Engalo, amannyo n'okunaaba.
+Ekitiibwa, obuyambi n'okwagala.
+Emirimu n'essaawa y'okusoma.
+Enteekateeka n'ebiseera by'okwebaka.
+Amawanga, obutonde, ebyafaayo n'obuwangwa.
+Olupotugo, Olungereza n'Olufalansa.
+Afirika: okumanya okw'awamu
+Amawanga n'ebibuga ebikulu
+Obutonde n'ensi
+Ebyafaayo n'abantu abamanyiddwa
+Obuwangwa n'ennono
+Maapu ya Afirika
+Ekibuga ekikulu
+Ekitundu
+Omuzannyo gw'amawanga
+Ebibuga ebikulu
+Bendera
+Kiri ludda wa?
+{0}: ekibuga ekikulu kye kiruwa?
+Bendera eno ya ggwanga ki?
+Kinoonye ku maapu: {0}
+Kituufu! Ofunye emmunyeenye.
+Si eyo. Ddamu ogezeeko!
+Ekiddako
+Wali omanyi nti…
+Gezesa by'oyize
+Ennimi ez'omu mateeka
+Ennimi ez'okukoleramu
+Era boogera
+Obukiikakkono bwa Afirika
+Obugwanjuba bwa Afirika
+Wakati wa Afirika
+Obuvanjuba bwa Afirika
+Obukiikaddyo bwa Afirika
+Londa eggwanga
+Ebituufu: {0}

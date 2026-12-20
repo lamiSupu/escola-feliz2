@@ -1,0 +1,172 @@
+Qimbisa
+Lowo
+Afitte
+Saytunnaane
+Abbaa kee Innaa
+Buqre taamah
+Wakti
+Afrika
+Viidiyo
+Fooca gexo
+Buxa-xaylah
+Iyyi barittah?
+Yi akaawunti abu
+Akaawunti tanim abu
+Yi migaq
+Umri
+Yi ifti
+Abu kee qimbis
+Culus
+Gacis
+Qeedis
+Assalaamu calaykum! Digaalak nabarittoo?
+Barittah qimbis
+Qimbis
+Fooca gex
+Assalaamu calaykum, {0}! Escola Feliz-l marxaba.
+Assalaamu calaykum, {0}! Atu soolte arak fooca gex: {1}.
+Yi kassit ah saaku
+xukkuuta 10 tiyak ah saaku
+Ayro qangale
+Gacis
+Ayro yab
+Ah saaku maca barittam faxxa?
+Xukkuuta {0}
+Viidiyoh barit
+Viidiyo inkih ubul
+Lowo aysaxxagak
+Lowo gaba-xiinisiyya
+Ossis
+Kalaq
+Bayis
+Fakis
+Ubul
+Tanim
+Baysiyyah taabila
+Wargu sumaq
+Catoyya
+Sekond 60 gilgilta
+Kassit gaba-xiinisiyya
+Yab esserittaanam
+Yab kaardi
+Yab tartibis
+Yab tanim
+Portugaal af
+Ingiliis af
+Faransa af
+Iftoota
+Saqoota
+Lowwo
+Buxa-xaylo
+Madrasa
+Kaxxa meqe!
+Gibdi meqe!
+Meqe!
+Kaxxa meqe kah!
+{0} Xukkuuta geytet.
+{0} Xukkuuta geytet. {1}
+Tah maaha. Qagitak gabbat!
+Esserit {0} {1} addal
+Qagitak digaal
+Gaba tabbe!
+Saytunnaane: yi bagul dacrisa
+Gaba meqeh aysaxxaqa
+Gabak saytuna lee luk xoqoyis.
+Saabuun hay, guffe ab.
+Gaba kibcaa, gaba duddaa kee ferot fanah xuqus.
+Qacse kee ferot kaxxa mahaddaalin.
+20 sekond xuqus.
+Lee luk xaqaq, saytuna fuutaa luk dacaris.
+Bodo xaqaqa: 2 daqiiqa
+Yi liistî ah saaku
+Nummaa hinnay dirab?
+Nummaa
+Dirab
+Abbaa kee Innaa kee naba mari kabarri
+Maca abtaay?
+Dahab seera
+Buqrel catoyya taama
+Kicni barwa
+Buqre taamah ab
+Yi taamooma
+Osis
+Barittah saacat
+Meqeh barittam taqbude
+Barittaa kee dikah wakti
+Yi ayro-ayro caxxa
+Iyyi saacal dikaay?
+Meqeh dikaanamkeh
+Asbuuq barittah kassit
+Altenen
+Talaata
+Arbaqa
+Kamiisa
+Jumqa
+Sabti
+Ahad
+Barittoh viidiyo
+Nossoy!
+Iftoota
+Gaba xaqaqa
+Bodo xaqaqa
+Sixrih yab
+Yi ayro
+Yi fooca gexo
+Mawduuc-mawduucak xukkuuta
+Yi medaaliyaa
+Ikkalaah medaaliya
+Awwal xukkuuta
+Kaxxa xukkuuta
+Qusba medaaliya: {0}!
+Ah saaku kassit tabbe!
+Assalaamu calaykum! Anu Xukkuuta Unda kiyo. Mawduuc doorit qimbisah!
+Assalaamu calaykum, {0}! Anu Xukkuuta Unda kiyo. Mawduuc doorit qimbisah!
+Meqe! Xukkuuta tanim!
+Kaxxa meqeh abta!
+Tohuk fooca gex!
+Waqdi mali, qagitak gabbat!
+Duudda!
+Saytuna gaba, qaafiyat bagu!
+Afrika 54 baaxó le. Inkih taaxigee?
+Gadda
+Kacsi
+Innaa
+Abbaa
+Buxa-xaylo kee barsiisoh
+Ossissa, kalaqa, taabila kee wargu.
+Gaba, bodo kee xaqaqa.
+Kabarri, catoyya kee kicni.
+Taamooma kee barittah saacat.
+Caxxa kee dikah wakti.
+Baaxooxa, ginó, taarikhi kee caada.
+Portugaal af, Ingiliis af kee Faransa af.
+Afrika: inkih aaxaga
+Baaxooxa kee magaalooxu qasmeh
+Ginó kee baaxo
+Taarikhi kee aysaaxaggi mari
+Caada kee aada
+Afrikah karta
+Qasmeh magaala
+Rakaakay
+Baaxooxah digaala
+Qasmeh magaalooxa
+Bandeera
+Aytu tan?
+{0}: qasmeh magaala iyyi?
+Ta bandeera iyyi baaxó le?
+Kartal gurraanis: {0}
+Nummaa! Xukkuuta geytet.
+Tah maaha. Qagitak gabbat!
+Ikkalaah
+Taaxigee kaxxa…
+Baritte mari gabbat
+Doolatah afitte
+Taamah afitte
+Kaadu yaabbinan
+Afrikah gubli
+Afrikah gabbi
+Afrikah bica
+Afrikah dabqi
+Afrikah xaqqi
+Baaxó doorit
+Nummaa: {0}

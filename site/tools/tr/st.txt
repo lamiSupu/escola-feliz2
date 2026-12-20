@@ -1,0 +1,126 @@
+Etsa akhaonte ya ka
+Etsa akhaonte e nngwe
+Dilemo
+Mmala wa ka
+Etsa o qale
+Kena
+Kgutlela morao
+Hlakola
+Qala ho ithuta
+Dumela, {0}! Tswela pele moo o emeng teng: {1}.
+ho dinaleli tse 10 kajeno
+Araba
+Polelo ya letsatsi
+Dinaleli tse {0}
+Ithute ka dibidio
+Bona dibidio tsohle
+Mokgwa wa ho bala
+Boikwetliso ba dipalo
+Kopanya
+Ntsha
+Atisa
+Arola
+E nngwe
+Tafole ya ho atisa
+Mathata a dipale
+Thuso
+Peiso ya metsotswana e 60
+Maqheka a ho nahana
+Dipotso tsa mantswe
+Dikarete tsa mantswe
+Hlophisa polelo
+Polelo e nngwe
+Sepotoketsi
+Senyesemane
+Sefora
+Ho a makatsa!
+Ho hotle haholo!
+{0} O fumane naleli. {1}
+Bohloeki: ho hlokomela mmele wa ka
+Ho hlatswa matsoho hantle
+Kolobetsa matsoho ka metsi a hlwekileng.
+Kenya sesepa o etse diforo tse ngata.
+Hohla diatla, ka mora matsoho le pakeng tsa menwana.
+O se lebale manala le menwana e meholo.
+Hohla metsotswana e 20.
+Hlatswa ka metsi o omise ka thaole e hlwekileng.
+Ho hlatswa meno: metsotso e 2
+Lethathamo la ka la kajeno
+Nnete kapa leshano?
+Ho hlompha batswadi le baholo
+O ne o tla etsang?
+Melao ya kgauta
+Mesebetsi ya ho thusa lapeng
+Lengolo la lerato
+Ho etsa mosebetsi wa sekolo wa lapeng
+Mesebetsi ya ka
+Kenya
+Oache ya ho ithuta
+Malebela a ho ithuta hantle
+Nako ya ho ithuta le ho robala
+Tlwaelo ya ka ya letsatsi le letsatsi
+Ke lokela ho robala ka nako mang?
+Ho robala hantle
+Morero wa ho ithuta wa beke
+Dibidio tsa dithuto
+Ha re kopanye!
+Mebala
+Ho hlatswa matsoho
+Ho hlatswa meno
+Mantswe a boselamose
+Letsatsi la ka
+Tswelopele ya ka
+Dinaleli ka sehlooho
+Dimetale tsa ka
+Metale e latelang
+Naleli ya pele
+Naleli e kgolo
+Metale e ntjha: {0}!
+Sepheo sa kajeno se fihlelletswe!
+Dumela! Ke Nalelinyana. Kgetha sehlooho ho qala!
+Dumela, {0}! Ke Nalelinyana. Kgetha sehlooho ho qala!
+Ho hotle! Naleli e nngwe!
+O etsa hantle haholo!
+Tswela pele jwalo!
+Ha ho na taba, leka hape!
+O tla kgona!
+Matsoho a hlwekileng, mmele o phetseng hantle!
+Afrika e na le dinaha tse 54. Na o di tseba kaofela?
+Bakeng sa lelapa le matitjhere
+Ho kopanya, ho ntsha, ditafole le mathata.
+Matsoho, meno le ho hlapa.
+Tlhompho, thuso le lerato.
+Mesebetsi ya lapeng le oache ya ho ithuta.
+Tlwaelo le nako ya ho robala.
+Dinaha, tlhaho, histori le meetlo.
+Sepotoketsi, Senyesemane le Sefora.
+Afrika: tsebo e akaretsang
+Dinaha le metse-moholo
+Tlhaho le jeokrafi
+Histori le batho ba tsebahalang
+Meetlo le setso
+Mmapa wa Afrika
+Motse-moholo
+Sebaka
+Papadi ya dinaha
+Metse-moholo
+Difolakga
+E hokae?
+{0}: motse-moholo ke ofe?
+Folakga ena ke ya naha efe?
+Batla mmapeng: {0}
+Ho nepahetse! O fumane naleli.
+Hase yona. Leka hape!
+E latelang
+Na o ne o tseba hore…
+Leka seo o ithutileng sona
+Dipuo tsa semmuso
+Dipuo tsa mosebetsi
+Hape ho buuwa
+Afrika Leboya
+Afrika Bophirimela
+Afrika Bohareng
+Afrika Botjhabela
+Afrika Borwa
+Kgetha naha
+Tse nepahetseng: {0}

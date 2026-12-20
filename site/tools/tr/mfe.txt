@@ -1,0 +1,172 @@
+Lakaz
+Kalkil
+Lang
+Lizienn
+Paran
+Devwar lakaz
+Lorer
+Lafrik
+Video
+Progre
+Pou lafami
+Kisanla pe aprann?
+Kre mo kont
+Kre enn lot kont
+Mo nom
+Laz
+Mo kouler
+Kre ek koumanse
+Rantre
+Retourne
+Efase
+Bonzour! Anou aprann ar zwe?
+Koumans aprann
+Koumanse
+Kontinie
+Bonzour, {0}! Byenveni dan Escola Feliz.
+Bonzour, {0}! Kontinie kot to ti arete: {1}.
+Mo lobzektif zordi
+lor 10 zetwal zordi
+Defi zour-la
+Reponn
+Fraz zour-la
+Ki to anvi aprann zordi?
+{0} zetwal
+Aprann ar video
+Get tou bann video
+Kouma fer kalkil
+Antrennman kalkil
+Additionn
+Sistre
+Miltipliye
+Diviz
+Verifye
+Enn lot
+Tab miltiplikasion
+Problem ar zistwar
+Ed
+Lakours 60 segonn
+Bann trik pou reflesi
+Kestion lor bann mo
+Kart mo
+Met fraz-la dan lord
+Enn lot fraz
+Portige
+Angle
+Franse
+Kouler
+Zanimo
+Nimero
+Fami
+Lekol
+Tre bien!
+Fantastik!
+Bon!
+Exelan!
+{0} To finn gagn enn zetwal.
+{0} To finn gagn enn zetwal. {1}
+Pa sa enn-la. Esey ankor!
+Kestion {0} lor {1}
+Zwe ankor
+To'nn fini!
+Lizienn: pran swin mo lekor
+Kouma lav lamin bien
+Mouy to lamin ar delo prop.
+Met savon ek fer boukou lekim.
+Fro pom lamin, deryer lamin ek ant ledwa.
+Pa bliye zong ek pous.
+Fro pandan 20 segonn.
+Rins ar delo ek sek ar enn servyet prop.
+Bros dan: 2 minit
+Mo lalis zordi
+Vre ouswa fos?
+Vre
+Fos
+Respekte paran ek bann dimoun pli gran
+Ki to ti pou fer?
+Reg lor
+Misyon pou ed lakaz
+Enn ti mo lamour
+Fer devwar lakaz
+Mo bann devwar
+Azoute
+Lorloz letid
+Konsey pou aprann pli bien
+Lorer letid ek dormi
+Mo rutinn sak zour
+Ki ler mo bizin al dormi?
+Pou dormi bien
+Plan letid pou semenn
+Lindi
+Mardi
+Merkredi
+Zedi
+Vandredi
+Samdi
+Dimans
+Video bann leson
+Anou additionne!
+Bann kouler
+Lav lamin
+Bros dan
+Bann mo mazik
+Mo zournen
+Mo progre
+Zetwal par tem
+Mo bann meday
+Prosenn meday
+Premie zetwal
+Siper zetwal
+Nouvo meday: {0}!
+Lobzektif zordi atin!
+Bonzour! Mo Ti Zetwal. Swazir enn tem pou koumanse!
+Bonzour, {0}! Mo Ti Zetwal. Swazir enn tem pou koumanse!
+Bon! Enn lot zetwal!
+To pe fer bien bien!
+Kontinie koumsa!
+Pena problem, esey ankor!
+To pou kapav!
+Lamin prop, lekor an bonn sante!
+Lafrik ena 54 pei. To konn zot tou?
+Mersi
+Pardon
+Mama
+Papa
+Pou lafami ek profeser
+Additionn, sistre, tab ek problem.
+Lamin, dan ek ben.
+Respe, led ek lamour.
+Devwar ek lorlolz letid.
+Rutinn ek ler pou dormi.
+Pei, lanatir, listwar ek kiltir.
+Portige, angle ek franse.
+Lafrik: kiltir zeneral
+Pei ek kapital
+Lanatir ek zeografi
+Listwar ek bann gran dimoun
+Kiltir ek tradision
+Lakart Lafrik
+Kapital
+Rezion
+Zwe bann pei
+Kapital
+Paviyon
+Kot li ete?
+{0}: ki so kapital?
+Sa paviyon-la, ki pei?
+Rod lor lakart: {0}
+Korek! To finn gagn enn zetwal.
+Pa sa enn-la. Esey ankor!
+Swivan
+To ti kone ki…
+Tes seki to'nn aprann
+Lang ofisiel
+Lang travay
+Osi koze
+Nor Lafrik
+Lafrik Lwes
+Lafrik Santral
+Lafrik Les
+Lafrik Ostral
+Swazir enn pei
+Korek: {0}

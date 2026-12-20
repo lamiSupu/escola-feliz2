@@ -1,0 +1,172 @@
+Luyantiku
+Kutanga
+Bindinga
+Mpeve ya nitu
+Bibuti
+Kisalu ya nzo
+Ntangu
+Afelika
+Bavideo
+Ntambudulu
+Sambu na dikanda
+Nani ke longuka?
+Sala konti na mono
+Sala konti ya nkaka
+Zina na mono
+Bamvula
+Langi na mono
+Sala ye yantika
+Kota
+Vutuka
+Kudimuna
+Mbote! Beto longuka na kusakana?
+Yantika kulonguka
+Yantika
+Landa
+Mbote, {0}! Mbote na kukwiza na Escola Feliz.
+Mbote, {0}! Landa kuna nge kuyinaka: {1}.
+Lukanu na mono ya bubu
+na bambwetete 10 bubu
+Mbangika ya kilumbu
+Vutula
+Mpova ya kilumbu
+Inki nge ke zola kulonguka bubu?
+Bambwetete {0}
+Longuka na bavideo
+Tala bavideo yonso
+Mutindu ya kutanga
+Kudilonga na kutanga
+Kuyika
+Kukatula
+Kufulusa
+Kukabula
+Tala
+Ya nkaka
+Tablo ya kufulusa
+Bampasi ya masolo
+Lusadisu
+Kuzwanana ya basegonda 60
+Mayela ya kubanza
+Bangiufula ya bampova
+Bakarte ya bampova
+Tula mpova na ndonga
+Mpova ya nkaka
+Kiputulukesi
+Kingelezi
+Kifalanse
+Balangi
+Bambisi
+Bantalu
+Dikanda
+Nzo-nkanda
+Mbote mingi!
+Yo kele ya kuyituka!
+Mbote!
+Mbote kibeni!
+{0} Nge me baka mbwetete.
+{0} Nge me baka mbwetete. {1}
+Yo ve yina. Meka diaka!
+Ngiufula {0} na {1}
+Sakana diaka
+Nge me manisa!
+Mpeve ya nitu: kutanina nitu na mono
+Mutindu ya kusukula maboko mbote
+Nwika maboko na masa ya mpembe.
+Tula sabuni mpi sala mfulu mingi.
+Sukula bandambu ya maboko, nima ya maboko mpi na kati ya misapi.
+Kuvila ve banzala mpi misapi ya nene.
+Sukula na basegonda 20.
+Sukula na masa mpi yumisa na tuvalu ya mpembe.
+Kusukula meno: baminuti 2
+Lisiti na mono ya bubu
+Kieleka to luvunu?
+Kieleka
+Luvunu
+Kuzitisa bibuti mpi bambuta
+Nge zolaka sala inki?
+Bansiku ya wolo
+Bisalu ya kusadisa na nzo
+Mukanda ya zola
+Kusala kisalu ya nzo
+Bisalu na mono
+Yika
+Ntangu ya kulonguka
+Malongi ya kulonguka mbote
+Ntangu ya kulonguka mpi ya kulala
+Mambu na mono ya kilumbu na kilumbu
+Na ntangu ikwa mono fwete lala?
+Sambu na kulala mbote
+Mbangika ya kulonguka ya mposo
+Kilumbu ya ntete
+Kilumbu ya zole
+Kilumbu ya tatu
+Kilumbu ya iya
+Kilumbu ya tanu
+Sabala
+Lumingu
+Bavideo ya malongi
+Beto yika!
+Balangi
+Kusukula maboko
+Kusukula meno
+Bampova ya kiyituka
+Kilumbu na mono
+Ntambudulu na mono
+Bambwetete na disolo
+Bamedaye na mono
+Medaye ya ke landa
+Mbwetete ya ntete
+Mbwetete ya nene
+Medaye ya mpa: {0}!
+Lukanu ya bubu me lunga!
+Mbote! Mono kele Mbwetete-Mwana. Sola disolo sambu na kuyantika!
+Mbote, {0}! Mono kele Mbwetete-Mwana. Sola disolo sambu na kuyantika!
+Mbote! Mbwetete ya nkaka!
+Nge ke sala mbote mingi!
+Landa mutindu yai!
+Yo kele mambu ve, meka diaka!
+Nge ta kuka!
+Maboko ya mpembe, nitu ya kavuvu!
+Afelika kele na bansi 54. Nge ke zaba yawu yonso?
+Matondo
+Lolula
+Mama
+Tata
+Sambu na dikanda mpi balongi
+Kuyika, kukatula, tablo mpi bampasi.
+Maboko, meno mpi kuyobila.
+Luzitu, lusadisu mpi zola.
+Bisalu ya nzo mpi ntangu ya kulonguka.
+Mambu ya kilumbu mpi ntangu ya kulala.
+Bansi, bivangwa, disolo ya ntama mpi bifu.
+Kiputulukesi, Kingelezi mpi Kifalanse.
+Afelika: luzabu ya mvimba
+Bansi mpi bambanza ya nene
+Bivangwa mpi ntoto
+Disolo ya ntama mpi bantu ya mazina
+Bifu mpi binkulu
+Karti ya Afelika
+Mbanza ya nene
+Ndambu
+Kisakanu ya bansi
+Bambanza ya nene
+Bidimbu
+Yo kele wapi?
+{0}: mbanza ya nene kele inki?
+Kidimbu yai kele ya nsi ikwa?
+Sosa na karti: {0}
+Mbote! Nge me baka mbwetete.
+Yo ve yina. Meka diaka!
+Ya ke landa
+Nge zabaka nde…
+Meka yina nge me longuka
+Bindinga ya leta
+Bindinga ya kisalu
+Bo ke tuba mpi
+Nordi ya Afelika
+Westi ya Afelika
+Kati ya Afelika
+Esti ya Afelika
+Sudi ya Afelika
+Sola nsi
+Ya kieleka: {0}

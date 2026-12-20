@@ -1,0 +1,333 @@
+== kea
+Nha klasi
+Pre-skolar
+1.ª klasi
+2.ª klasi
+3.ª klasi
+4.ª klasi
+5.ª klasi
+6.ª klasi
+Lingua Purtuges
+Studu di Meiu i Siénsias
+Stória i Jiografia
+Kadernu di {0}: {1} izersísiu
+Bu dja faze {0} di {1}.
+Kontinua na nº {0}
+Izersísiu nº {0} di {1}
+Nível {0}
+Volta pa izersísius
+Kantu é?
+Ki númeru ki falta?
+Kal ki é númeru más grandi?
+Ki ora ki é?
+Ki forma ki é es?
+Ki kor ki é es?
+Pikininus
+Undi ki {0} sta?
+Undi ki létra {0} sta?
+Kantu ki ten?
+Kal ki é más grandi?
+Kal ki é más pikinoti?
+Obi otu bês
+Tenta otu bês!
+Parabens!
+Kertu
+Stréla
+Siginti
+Ta muda língua…
+== crs
+Mon klas
+Lekol mamzel
+Klas 1
+Klas 2
+Klas 3
+Klas 4
+Klas 5
+Klas 6
+Langaz Portige
+Lanvironnman ek Lasyans
+Listwar ek Zeografi
+Kaye {0}: {1} legzersis
+Ou'n fer {0} lo {1} deza.
+Kontinyen lo nimero {0}
+Legzersis nimero {0} lo {1}
+Nivo {0}
+Retourn kot bann legzersis
+Konbyen sa?
+Ki nimero ki manke?
+Ki nimero ki pli gran?
+Ki ler i ete?
+Ki form sa?
+Ki kouler sa?
+Bann pti
+Kot {0} i ete?
+Kot let {0} i ete?
+Konbyen i annan?
+Lekel ki pli gran?
+Lekel ki pli pti?
+Ekout ankor
+Esey ankor!
+Felisitasyon!
+Bon repons
+Zetwal
+Swivan
+Pe sanz langaz…
+== mfe
+Mo klas
+Pre-primer
+Klas 1
+Klas 2
+Klas 3
+Klas 4
+Klas 5
+Klas 6
+Lang Portige
+Lanvironnman ek Lasyans
+Listwar ek Zeografi
+Kaye {0}: {1} legzersis
+To'nn fer {0} lor {1} deza.
+Kontinye ar nimero {0}
+Legzersis nimero {0} lor {1}
+Nivo {0}
+Retourn ar bann legzersis
+Komie sa?
+Ki nimero ki manke?
+Ki nimero pli gran?
+Ki ler li ete?
+Ki form sa?
+Ki koulèr sa?
+Bann piti
+Kot {0} ete?
+Kot let {0} ete?
+Komie ena?
+Lekel pli gran?
+Lekel pli piti?
+Ekout ankor
+Esey ankor!
+Bravo!
+Bon repons
+Zetwal
+Swivan
+Pe sanz lang…
+== kri
+Mi klas
+Nɔsri skul
+Klas 1
+Klas 2
+Klas 3
+Klas 4
+Klas 5
+Klas 6
+Pɔtigiz
+Envayrɔmɛnt ɛn Sayɛns
+Istri ɛn Jɔgrafi
+{0} buk: {1} ɛksasaiz
+Yu dɔn du {0} pan {1}.
+Kɔntinyu na nɔmba {0}
+Ɛksasaiz nɔmba {0} pan {1}
+Lɛvul {0}
+Go bak na di ɛksasaiz dɛn
+Na ɔmɔs?
+Us nɔmba nɔ de?
+Us nɔmba big pas?
+Wetin na di tɛm?
+Us shep dis?
+Us kɔlɔ dis?
+Smɔl pikin dɛn
+Usay {0} de?
+Usay di lɛta {0} de?
+Ɔmɔs de?
+Us wan big pas?
+Us wan smɔl pas?
+Lisin bak
+Tray bak!
+Kongratulashɔn!
+Rayt ansa dɛn
+Sta dɛn
+Di nɛks wan
+Wi de chenj di langwej…
+== ss
+Libanga lami
+Sikolwa sebantfwana labancane
+Libanga 1
+Libanga 2
+Libanga 3
+Libanga 4
+Libanga 5
+Libanga 6
+SiPutukezi
+Imvelo neSayensi
+Umlandvo neJografi
+Incwadzi ye-{0}: imisebenti lengu-{1}
+Sewente lengu-{0} kulengu-{1}.
+Chubeka kunombolo {0}
+Umsebenti wenombolo {0} kulengu-{1}
+Lizinga {0}
+Buyela emisebentini
+Kungakanani?
+Ngumphi inombolo lengekho?
+Ngumphi inombolo lenkhulu?
+Sikhatsi sini?
+Simo sini lesi?
+Ngumuphi umbala lona?
+Labancane
+Uphi {0}?
+Iphi incwadzi {0}?
+Kukhona lokungakanani?
+Ngumuphi lomkhulu?
+Ngumuphi lomncane?
+Lalela futsi
+Zama futsi!
+Siyakuhalalisela!
+Timphendvulo letilungile
+Tinkhanyeti
+Lokulandzelako
+Kushintjwa lulwimi…
+== nd
+Ibanga lami
+Isikolo sabantwana abancane
+Ibanga 1
+Ibanga 2
+Ibanga 3
+Ibanga 4
+Ibanga 5
+Ibanga 6
+IsiPotukezi
+Imvelo leSayensi
+Imbali leJogirafi
+Ibhuku le-{0}: imisebenzi engu-{1}
+Usuwenze engu-{0} kwengu-{1}.
+Qhubeka enombolweni {0}
+Umsebenzi wenombolo {0} kwengu-{1}
+Izinga {0}
+Buyela emisebenzini
+Yibangaki?
+Yiyiphi inombolo engekho?
+Yiyiphi inombolo enkulu?
+Yisikhathi bani?
+Yisimo bani lesi?
+Yimuphi umbala lo?
+Abancane
+U-{0} ungaphi?
+Ihlamvu {0} lingaphi?
+Kulengaki?
+Yikuphi okukhulu?
+Yikuphi okuncane?
+Lalela futhi
+Zama futhi!
+Siyakuhalalisela!
+Izimpendulo eziqondileyo
+Izinkanyezi
+Okulandelayo
+Ulimi luyaguqulwa…
+== ki
+Kĩrathi gĩakwa
+Thukuru ya twana
+Kĩrathi kĩa 1
+Kĩrathi kĩa 2
+Kĩrathi kĩa 3
+Kĩrathi kĩa 4
+Kĩrathi kĩa 5
+Kĩrathi kĩa 6
+Rũthiomi rwa Portugal
+Maũndũ ma Mũhiano na Thayathi
+Historia na Jiografĩ
+Ibuku rĩa {0}: wĩra {1}
+Nĩwĩkĩte {0} thĩinĩ wa {1}.
+Thiĩ na mbere nambaa {0}
+Wĩra wa nambaa {0} thĩinĩ wa {1}
+Gĩtatĩro {0}
+Cooka wĩra-inĩ
+Nĩ igana?
+Nĩ namba ĩrĩkũ ĩtarĩ ho?
+Nĩ namba ĩrĩkũ nene?
+Nĩ thaa cigana?
+Ũyũ nĩ mũhiano ũrĩkũ?
+Rangi ũyũ nĩ ũrĩkũ?
+Twana
+{0} arĩ ha?
+Marũa {0} marĩ ha?
+Nĩ igana?
+Nĩ kĩrĩkũ kĩnene?
+Nĩ kĩrĩkũ kĩnini?
+Thikĩrĩria rĩngĩ
+Geria rĩngĩ!
+Nĩ wega mũno!
+Macokio ma ma
+Njata
+Kĩrĩa kĩrũmĩrĩire
+Rũthiomi nĩ rũragarũrwo…
+== luo
+Klasna
+Skul mar nyithindo matindo
+Klas 1
+Klas 2
+Klas 3
+Klas 4
+Klas 5
+Klas 6
+Dho Portugal
+Puonjruok mar Piny gi Sayans
+Sigana gi Jografi
+Bug {0}: tije {1}
+Isetimo {0} kuom {1}.
+Dhi nyime e namba {0}
+Tich namba {0} kuom {1}
+Okang {0}
+Dog e tije
+En adi?
+Namba mane ma onge?
+Namba mane maduong'?
+En sa adi?
+Kido ma en mane?
+Rangi ma en mane?
+Nyithindo matindo
+{0} nitie kanye?
+Baruwa {0} nitie kanye?
+Gin adi?
+Mane maduong'?
+Mane matin?
+Winj kendo
+Tem kendo!
+Ber ahinya!
+Dwoko makare
+Sulwe
+Machielo
+Dho loko…
+== mos
+M klaas
+Kamb bõnd lekol
+Klaas a 1
+Klaas a 2
+Klaas a 3
+Klaas a 4
+Klaas a 5
+Klaas a 6
+Portigal goam
+Tẽngã la Siãns zãmsgo
+Kibay la Zeografi
+{0} sebre: tʋʋm {1}
+Fo sɩd maana {0} {1} pʋgẽ.
+Kell n tʋm nimero {0}
+Tʋʋm nimero {0} {1} pʋgẽ
+Zĩig {0}
+Lebg tʋʋmã zĩigẽ
+Yaa wãna?
+Nimero bʋg n pa be?
+Nimero bʋg n yaa kãsenga?
+Wakat yaa wãna?
+Yaa bõe tagma?
+Yaa bõe gõmde?
+Bi-bõnse
+{0} bee yɛ?
+Sebr-biig {0} bee yɛ?
+Yaa wãna?
+Bʋg n yaa kãsenga?
+Bʋg n yaa bilfu?
+Kelg-y le
+Mak-y le!
+Barka!
+Leokr sɩda
+Ãdse
+Sẽn pʋgd
+Goamã taoorã bee tekrẽ…

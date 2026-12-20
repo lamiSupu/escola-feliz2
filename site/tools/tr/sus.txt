@@ -1,0 +1,172 @@
+Fɔlɔni
+Konti
+Xuiye
+Sɛniyɛ
+Barimaae
+Banxi wanla
+Waxati
+Afiriki
+Wideyɔe
+Siga yɛɛ ra
+Denbaya xa
+Nde xaranma?
+N ma konti rafala
+Konti gbɛtɛ rafala
+N xili
+Ɲɛɛ
+N ma kulɛri
+Rafala nun a fɔlɔ
+So
+Xɛtɛ
+Ba a ra
+Tana mu na! Won xa xaran nun ɲaxɛ ra?
+Xaranyi fɔlɔ
+Fɔlɔ
+Siga yɛɛ ra
+Tana mu na, {0}! I nɛxɛ Escola Feliz.
+Tana mu na, {0}! Siga yɛɛ ra i ti dɛnnaxɛ: {1}.
+N ma wakili to
+saren 10 to
+Lɔxɔ fe xɔdɛxɛ
+Yaabi
+Lɔxɔ masenyi
+I waxi xaranyi mundun na to?
+Saren {0}
+Xaran wideyɔe ra
+Wideyɔe birin mato
+Konti ki
+Konti xaranyi
+Malan
+Ba a ra
+Siya
+Itaxun
+Mato
+Gbɛtɛ
+Siya tabulo
+Taruxu xɔdɛxɛe
+Malin
+Gi segondi 60
+Miri fɛɛrɛe
+Falae maxɔdinyi
+Falae kartie
+Masenyi rafala
+Masenyi gbɛtɛ
+Portigali xui
+Inglisi xui
+Faransi xui
+Kulɛrie
+Subee
+Kontie
+Denbaya
+Lakɔli
+A fan ki fanyi!
+A kabanako!
+A fan!
+A fan dangu!
+{0} I saren sɔtɔ.
+{0} I saren sɔtɔ. {1}
+Na mu a ra. Mato sɔnɔn!
+Maxɔdinyi {0} {1} kui
+Ɲaxɛ sɔnɔn
+I bara a raba!
+Sɛniyɛ: n fate makantan
+Yii maxa ki fanyi
+I yiie maxa ye sɛnɛyɛxi ra.
+Safunɛ sa, ɲomui gbegbe rafala.
+Yii kui, yii xanbi nun yii sɔnsɔe tagi maxa.
+Nɛɛmu sɔnxɔe nun yii sɔnsɔ gbeee xɔn.
+A maxa segondi 20.
+A maxa ye ra, a xɔri bɛnkɛ sɛnɛyɛxi ra.
+Ɲinyi maxa: miniti 2
+N ma lisiti to
+Nɔndi ka wule?
+Nɔndi
+Wule
+Barimaae nun forie binya
+I ɲama mundun ligama?
+Xɛma sariyae
+Banxi malin walie
+Xanunteya kɛdi
+Banxi wali raba
+N ma walie
+Malan
+Xaranyi waxati
+Xaranyi fanyi maxadi
+Xaranyi nun xiyi waxati
+N ma lɔxɔ yo lɔxɔ walie
+N lan xi waxati mundun?
+Alogo i xa xi a fanyi ra
+Sɛmanɛ xaranyi feɛrɛ
+Tɛnɛn
+Talata
+Arabe
+Alamisa
+Arimiɲa
+Sibiti
+Lahadi
+Xaranyi wideyɔe
+Won xa malan!
+Kulɛrie
+Yii maxa
+Ɲinyi maxa
+Fala kabanakoe
+N ma lɔxɔ
+N siga yɛɛ ra
+Sarene fe yo fe xa
+N ma medayie
+Medayi naxan fama
+Saren singe
+Saren gbee
+Medayi nɛnɛ: {0}!
+To wakili bara kamali!
+Tana mu na! N tan na Saren Dii ra. Fe nde sugandi a fɔlɔ xinla ma!
+Tana mu na, {0}! N tan na Saren Dii ra. Fe nde sugandi a fɔlɔ xinla ma!
+A fan! Saren gbɛtɛ!
+I a rabama a fanyi ra kati!
+Siga yɛɛ ra na kiini!
+Fefe mu na, mato sɔnɔn!
+I nɔma a ra!
+Yii sɛnɛyɛxi, fate kɛndɛ!
+Afiriki bɔxi 54 nan na. I e birin kolon?
+Inuwali
+Hakɛ to
+Nga
+Baba
+Denbaya nun karamɔxɔe xa
+Malanyi, bayi, tabuloe nun xɔdɛxɛe.
+Yiie, ɲinyie nun maxayi.
+Binyɛ, malin nun xanunteya.
+Walie nun xaranyi waxati.
+Lɔxɔ walie nun xiyi waxati.
+Bɔxie, dalixi seee, taruxu nun namunyie.
+Portigali, Inglisi nun Faransi xui.
+Afiriki: kolonyi birin
+Bɔxie nun taa xungbee
+Dalixi seee nun bɔxi
+Taruxu nun muxu xili kanne
+Namunyie nun sariyae
+Afiriki kartɛ
+Taa xungbe
+Yire
+Bɔxie ɲaxɛ
+Taa xungbee
+Darapoe
+A minɛn?
+{0}: a taa xungbe nde ra?
+Darapo ito bɔxi mundun gbe?
+A fen kartɛ ma: {0}
+Nɔndi! I saren sɔtɔ.
+Na mu a ra. Mato sɔnɔn!
+Naxan fama
+I a kolon a…
+I xaranxi naxan na, a mato
+Yamanaya xuie
+Wali xuie
+E fan a falama
+Afiriki kɔɔla
+Afiriki sogegododen
+Afiriki tagi
+Afiriki sogetedeni
+Afiriki yiifanyi
+Bɔxi sugandi
+Nɔndi: {0}

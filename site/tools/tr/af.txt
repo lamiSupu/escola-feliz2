@@ -1,0 +1,126 @@
+Skep my rekening
+Skep nog 'n rekening
+Ouderdom
+My kleur
+Skep en begin
+Gaan in
+Terug
+Vee uit
+Begin leer
+Hallo, {0}! Gaan voort waar jy opgehou het: {1}.
+van 10 sterre vandag
+Antwoord
+Sin van die dag
+{0} sterre
+Leer met video's
+Sien al die video's
+Hoe om somme te maak
+Oefen somme
+Plus
+Minus
+Maal
+Deel
+Nog een
+Die maaltafel
+Storieprobleme
+Hulp
+60-sekonde-wedloop
+Truuks om te dink
+Woordvrae
+Woordkaarte
+Rangskik die sin
+Nog 'n sin
+Portugees
+Engels
+Frans
+Fantasties!
+Uitstekend!
+{0} Jy het 'n ster gewen. {1}
+Higiëne: sorg vir my liggaam
+Hoe om jou hande goed te was
+Maak jou hande nat met skoon water.
+Sit seep aan en maak baie skuim.
+Vryf die palms, die agterkant van die hande en tussen die vingers.
+Moenie die naels en duime vergeet nie.
+Vryf vir 20 sekondes.
+Spoel af en droog met 'n skoon handdoek.
+Borsel jou tande: 2 minute
+My lys vir vandag
+Waar of onwaar?
+Respekteer ouers en ouer mense
+Wat sou jy doen?
+Goue reëls
+Hulpmissies by die huis
+Liefdesbriefie
+Doen jou huiswerk
+My huiswerk
+Voeg by
+Studiehorlosie
+Wenke om beter te leer
+Studie- en slaaptyd
+My daaglikse roetine
+Hoe laat moet ek gaan slaap?
+Om goed te slaap
+Weeklikse studieplan
+Lesvideo's
+Kom ons tel bymekaar!
+Die kleure
+Hande was
+Tande borsel
+Towerwoorde
+My dag
+My vordering
+Sterre per onderwerp
+My medaljes
+Volgende medalje
+Eerste ster
+Superster
+Nuwe medalje: {0}!
+Vandag se doel bereik!
+Hallo! Ek is Sterretjie. Kies 'n onderwerp om te begin!
+Hallo, {0}! Ek is Sterretjie. Kies 'n onderwerp om te begin!
+Mooi! Nog 'n ster!
+Jy doen baie goed!
+Hou so aan!
+Dis reg, probeer weer!
+Jy sal dit regkry!
+Skoon hande, gesonde liggaam!
+Afrika het 54 lande. Ken jy hulle almal?
+Vir die gesin en onderwysers
+Plus, minus, maaltafels en probleme.
+Hande, tande en bad.
+Respek, hulp en liefde.
+Huiswerk en studiehorlosie.
+Roetine en slaaptyd.
+Lande, natuur, geskiedenis en kulture.
+Portugees, Engels en Frans.
+Afrika: algemene kennis
+Lande en hoofstede
+Natuur en aardrykskunde
+Geskiedenis en persoonlikhede
+Kulture en tradisies
+Die kaart van Afrika
+Hoofstad
+Streek
+Landespeletjie
+Hoofstede
+Vlae
+Waar is dit?
+{0}: wat is die hoofstad?
+Van watter land is hierdie vlag?
+Vind op die kaart: {0}
+Reg! Jy het 'n ster gewen.
+Dis nie hy nie. Probeer weer!
+Volgende
+Het jy geweet…
+Toets wat jy geleer het
+Amptelike tale
+Werkstale
+Ook gepraat
+Noord-Afrika
+Wes-Afrika
+Sentraal-Afrika
+Oos-Afrika
+Suider-Afrika
+Kies 'n land
+Reg: {0}

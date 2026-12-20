@@ -1,0 +1,172 @@
+Ekhaya
+Izibalo
+Izilimi
+Ukuhlanzeka
+Abazali
+Umsebenzi wasekhaya
+Uhlelo lwesikhathi
+iAfrika
+Amavidiyo
+Inqubekela phambili
+Okomndeni
+Ubani ofundayo?
+Dala iakhawunti yami
+Dala enye iakhawunti
+Igama lami
+Iminyaka
+Umbala wami
+Dala bese uqala
+Ngena
+Buyela emuva
+Susa
+Salibonani! Asifunde ngokudlala?
+Qala ukufunda
+Qala
+Qhubeka
+Salibonani, {0}! Wamukelekile ku Escola Feliz.
+Salibonani, {0}! Qhubeka lapho ugcine khona: {1}.
+Umgomo wami wanamuhla
+kwezinkanyezi eziyi-10 namuhla
+Inselele yosuku
+Phendula
+Isisho sosuku
+Ufuna ukufundani namuhla?
+Izinkanyezi ezingu-{0}
+Funda ngamavidiyo
+Bona wonke amavidiyo
+Indlela yokubala
+Ukuzijwayeza izibalo
+Ukuhlanganisa
+Ukususa
+Ukuphindaphinda
+Ukwahlukanisa
+Hlola
+Enye
+Ithebula lokuphindaphinda
+Izibalo zezindaba
+Usizo
+Umjaho wemizuzwana engu-60
+Amaqhinga okucabanga
+Imibuzo yamagama
+Amakhadi amagama
+Hlela umusho
+Omunye umusho
+isiPutukezi
+isiNgisi
+isiFulentshi
+Imibala
+Izilwane
+Izinombolo
+Umndeni
+Isikole
+Wenze kahle!
+Kuhle kakhulu!
+Yebo!
+Kuhle impela!
+{0} Uthole inkanyezi.
+{0} Uthole inkanyezi. {1}
+Akuyona leyo. Zama futhi!
+Umbuzo {0} kwengu-{1}
+Dlala futhi
+Uqedile!
+Ukuhlanzeka: ukunakekela umzimba wami
+Indlela yokugeza izandla kahle
+Manzisa izandla ngamanzi ahlanzekile.
+Faka insipho wenze amagwebu amaningi.
+Hlikihla izintende, umhlane wezandla naphakathi kweminwe.
+Ungakhohlwa izinzipho nezithupha.
+Hlikihla imizuzwana engu-20.
+Hlambulula bese usula ngethawula elihlanzekile.
+Ukuxubha amazinyo: imizuzu emi-2
+Uhlu lwami lwanamuhla
+Kuyiqiniso noma amanga?
+Iqiniso
+Amanga
+Ukuhlonipha abazali nabadala
+Ubuzokwenzani?
+Imithetho yegolide
+Imisebenzi yokusiza ekhaya
+Incwadi yothando
+Ukwenza umsebenzi wasekhaya
+Imisebenzi yami
+Engeza
+Iwashi lokufunda
+Amathiphu okufunda kangcono
+Isikhathi sokufunda nokulala
+Uhlelo lwami lwansuku zonke
+Kufanele ngilale nini?
+Ukuze ulale kahle
+Uhlelo lokufunda lweviki
+uMsombuluko
+uLwesibili
+uLwesithathu
+uLwesine
+uLwesihlanu
+uMgqibelo
+iSonto
+Amavidiyo ezifundo
+Masihlanganise!
+Imibala
+Ukugeza izandla
+Ukuxubha amazinyo
+Amagama omlingo
+Usuku lwami
+Inqubekela phambili yami
+Izinkanyezi ngesihloko
+Izindondo zami
+Indondo elandelayo
+Inkanyezi yokuqala
+Inkanyezi enkulu
+Indondo entsha: {0}!
+Umgomo wanamuhla ufezekile!
+Salibonani! NginguNkanyezi Encane. Khetha isihloko ukuze uqale!
+Salibonani, {0}! NginguNkanyezi Encane. Khetha isihloko ukuze uqale!
+Yebo! Enye inkanyezi!
+Wenza kahle kakhulu!
+Qhubeka kanjalo!
+Akunandaba, zama futhi!
+Uzokwazi!
+Izandla ezihlanzekile, umzimba ophilile!
+I-Afrika inamazwe angu-54. Uyawazi wonke?
+Ngiyabonga
+Uxolo
+Umama
+Ubaba
+Okomndeni nabafundisi
+Ukuhlanganisa, ukususa, ithebula nezibalo.
+Izandla, amazinyo nokugeza.
+Inhlonipho, usizo nothando.
+Umsebenzi wasekhaya newashi lokufunda.
+Uhlelo nesikhathi sokulala.
+Amazwe, imvelo, umlando namasiko.
+isiPutukezi, isiNgisi nesiFulentshi.
+I-Afrika: ulwazi olujwayelekile
+Amazwe nezinhloko-dolobha
+Imvelo nejografi
+Umlando nabantu abadumile
+Amasiko nemikhuba
+Imephu ye-Afrika
+Inhloko-dolobha
+Isifunda
+Umdlalo wamazwe
+Izinhloko-dolobha
+Amafulegi
+Likuphi?
+{0}: iyiphi inhloko-dolobha?
+Leli fulegi ngelezwe liphi?
+Thola emephini: {0}
+Kulungile! Uthole inkanyezi.
+Akuyona leyo. Zama futhi!
+Okulandelayo
+Ubuwazi ukuthi…
+Hlola okufundile
+Izilimi ezisemthethweni
+Izilimi zomsebenzi
+Kukhulunywa nokuthi
+INyakatho ne-Afrika
+INtshonalanga ne-Afrika
+I-Afrika Ephakathi
+IMpumalanga ne-Afrika
+INingizimu ne-Afrika
+Khetha izwe
+Kulungile: {0}

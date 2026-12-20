@@ -1,0 +1,172 @@
+Inísiu
+Kontas
+Línguas
+Ijiene
+Pai ku mai
+Trabadju di kasa
+Oráriu
+Áfrika
+Vídius
+Progresu
+Pa família
+Kenha ki sta ta prende?
+Kria nha konta
+Kria otu konta
+Nha nómi
+Idadi
+Nha kor
+Kria i kumesa
+Entra
+Volta
+Apaga
+Olá! Nu ta prende ta brinka?
+Kumesa prende
+Kumesa
+Kontinua
+Olá, {0}! Bon-binda na Escola Feliz.
+Olá, {0}! Kontinua undi bu para: {1}.
+Nha meta di oji
+di 10 strela oji
+Dezafiu di dia
+Responde
+Frazi di dia
+Kuze ki bu kre prende oji?
+{0} strela
+Prende ku vídius
+Odja tudu vídius
+Modi ki ta fazedu konta
+Trenu di konta
+Soma
+Tira
+Multiplika
+Dividi
+Verifika
+Otu
+Tabuada
+Problema ku stória
+Djuda
+Korida di 60 sigundu
+Trukis pa pensa
+Pergunta di palavra
+Kartãu di palavra
+Ordena frazi
+Otu frazi
+Purtugês
+Inglês
+Fransês
+Koris
+Animal
+Númeru
+Família
+Skóla
+Mutu ben!
+Fantástiku!
+Bon!
+Selenti!
+{0} Bu ganha un strela.
+{0} Bu ganha un strela. {1}
+Ka é kel-li. Tenta otu bes!
+Pergunta {0} di {1}
+Djuga otu bes
+Bu kaba!
+Ijiene: kuida di nha korpu
+Modi ki ta laba mon dretu
+Molha mon ku agu linpu.
+Poi sabãu i faze txeu spuma.
+Sfrega palma, kosta di mon i entri dedu.
+Ka bu skese di unha ku dedu grandi.
+Sfrega duranti 20 sigundu.
+Pasa agu i seka ku un toalha linpu.
+Skova denti: 2 minutu
+Nha lista di oji
+Verdadi o mintira?
+Verdadi
+Mintira
+Rispeta pai ku mai i algen más bédju
+Kuze ki bu ta fazeba?
+Régras di oru
+Misãu di djuda na kasa
+Bilheti di karinhu
+Faze trabadju di kasa
+Nhas devers
+Djunta
+Relójiu di studu
+Dika pa studa midjor
+Oráriu di studu i di dormi
+Nha rutina di dia
+Ki ora ki N debe bai dormi?
+Pa dormi dretu
+Planu di studu di simana
+Sigunda
+Tersa
+Kuarta
+Kinta
+Sesta
+Sábadu
+Dimingu
+Vídius di lisãu
+Nu ta soma!
+Koris
+Laba mon
+Skova denti
+Palavra májiku
+Nha dia
+Nha progresu
+Strela pa tema
+Nhas medalha
+Prósimu medalha
+Purmeru strela
+Super strela
+Nóvu medalha: {0}!
+Meta di oji kumpridu!
+Olá! Ami é Strelinha. Skodje un tema pa kumesa!
+Olá, {0}! Ami é Strelinha. Skodje un tema pa kumesa!
+Bon! Más un strela!
+Bu sta ta ba mutu ben!
+Kontinua asi!
+Ka ten problema, tenta otu bes!
+Bu ta konsigi!
+Mon linpu, korpu saudável!
+Áfrika ten 54 país. Bu konxe tudu?
+Obrigadu
+Diskulpa
+Mai
+Pai
+Pa família i prufesor
+Soma, tira, tabuada i problema.
+Mon, denti i banhu.
+Rispetu, djuda i karinhu.
+Devers i relójiu di studu.
+Rutina i ora di dormi.
+País, natureza, stória i kultura.
+Purtugês, inglês i fransês.
+Áfrika: kultura jeral
+País i kapital
+Natureza i jiografia
+Stória i personalidadi
+Kultura i tradison
+Mapa di Áfrika
+Kapital
+Rejion
+Jogu di país
+Kapital
+Bandera
+Undi ki é?
+{0}: kal ki é kapital?
+Di ki país ki é es bandera?
+Atxa na mapa: {0}
+Sertu! Bu ganha un strela.
+Ka é kel-li. Tenta otu bes!
+Sigenti
+Bu sabeba ma…
+Testa kuze ki bu prende
+Língua ofisial
+Língua di trabadju
+Tanbe ta fladu
+Norti di Áfrika
+Áfrika Osidental
+Áfrika Sentral
+Áfrika Oriental
+Áfrika Austral
+Skodje un país
+Sertu: {0}

@@ -1,0 +1,172 @@
+Masungulo
+Tinhlayo
+Tindzimi
+Ku basa
+Vatswari
+Ntirho wa le kaya
+Nkarhi
+Afrika
+Tivhidiyo
+Nhluvukiso
+Eka ndyangu
+I mani loyi a dyondzaka?
+Endla akhawunti ya mina
+Endla akhawunti yin'wana
+Vito ra mina
+Malembe
+Muvala wa mina
+Endla u sungula
+Nghena
+Tlhela endzhaku
+Sula
+Xewani! Hi dyondza hi ku tlanga?
+Sungula ku dyondza
+Sungula
+Yisa emahlweni
+Xewani, {0}! U amukeriwile eka Escola Feliz.
+Xewani, {0}! Yisa emahlweni laha u yimeke kona: {1}.
+Xikongomelo xa mina xa namuntlha
+eka tinyeleti ta 10 namuntlha
+Ntlhontlho wa siku
+Hlamula
+Xivulwa xa siku
+U lava ku dyondza yini namuntlha?
+Tinyeleti ta {0}
+Dyondza hi tivhidiyo
+Vona tivhidiyo hinkwato
+Ndlela yo hlayela
+Ku titoloveta ku hlayela
+Hlanganisa
+Susa
+Andzisa
+Avanyisa
+Kambela
+Yin'wana
+Thebulu yo andzisa
+Swiphiqo swa mintsheketo
+Mpfuno
+Mphikizano wa tisekoni ta 60
+Maqhinga ya ku ehleketa
+Swivutiso swa marito
+Tikarata ta marito
+Hlela xivulwa
+Xivulwa xin'wana
+Xiputukezi
+Xinghezi
+Xifurwa
+Mivala
+Swiharhi
+Tinomboro
+Ndyangu
+Xikolo
+Swi kahle swinene!
+Swa hlamarisa!
+Swi kahle!
+Swi kahle ku tlula!
+{0} U kumile nyeleti.
+{0} U kumile nyeleti. {1}
+A hi yona. Ringeta nakambe!
+Xivutiso {0} eka {1}
+Tlanga nakambe
+U hetile!
+Ku basa: ku khathalela miri wa mina
+Ndlela yo hlamba mavoko kahle
+Tsakamisa mavoko hi mati ya basaka.
+Veka xisibi u endla gwebu ro tala.
+Kuhlunga swandla, endzhaku ka mavoko ni exikarhi ka tintiho.
+U nga rivali tinwala ni tintiho letikulu.
+Kuhlunga tisekoni ta 20.
+Hlantswa hi mati kutani u omisa hi thawula leri basaka.
+Ku basisa meno: timinete ta 2
+Nxaxamelo wa mina wa namuntlha
+Ntiyiso kumbe mavunwa?
+Ntiyiso
+Mavunwa
+Ku xixima vatswari ni lavakulu
+A wu ta endla yini?
+Milawu ya nsuku
+Mintirho yo pfuna ekaya
+Papila ra rirhandzu
+Ku endla ntirho wa le kaya
+Mintirho ya mina
+Engetela
+Wachi ya ku dyondza
+Switsundzuxo swo dyondza kahle
+Nkarhi wo dyondza ni wo etlela
+Ndlela ya mina ya siku na siku
+Ndzi fanele ku etlela hi nkarhi wihi?
+Ku etlela kahle
+Pulani yo dyondza ya vhiki
+Musumbhunuku
+Ravumbirhi
+Ravunharhu
+Ravumune
+Ravuntlhanu
+Mugqivela
+Sonta
+Tivhidiyo ta tidyondzo
+A hi hlanganiseni!
+Mivala
+Ku hlamba mavoko
+Ku basisa meno
+Marito ya masalamusi
+Siku ra mina
+Nhluvukiso wa mina
+Tinyeleti hi nhloko-mhaka
+Timedali ta mina
+Medali leyi landzelaka
+Nyeleti yo sungula
+Nyeleti leyikulu
+Medali leyintshwa: {0}!
+Xikongomelo xa namuntlha xi fikeleriwile!
+Xewani! Hi mina Xinyeletana. Hlawula nhloko-mhaka u sungula!
+Xewani, {0}! Hi mina Xinyeletana. Hlawula nhloko-mhaka u sungula!
+Swi kahle! Nyeleti yin'wana!
+U endla kahle swinene!
+Yisa emahlweni hi ndlela yoleyo!
+A swi na mhaka, ringeta nakambe!
+U ta swi kota!
+Mavoko lama basaka, miri lowu hanyeke!
+Afrika yi na matiko ya 54. Xana wa ma tiva hinkwawo?
+Ndza khensa
+Ndzi khomele
+Manana
+Tatana
+Eka ndyangu ni vadyondzisi
+Ku hlanganisa, ku susa, tithebulu ni swiphiqo.
+Mavoko, meno ni ku hlamba.
+Xichavo, mpfuno ni rirhandzu.
+Mintirho ni wachi ya ku dyondza.
+Ndlela ya siku ni nkarhi wo etlela.
+Matiko, ntumbuluko, matimu ni mindhavuko.
+Xiputukezi, Xinghezi ni Xifurwa.
+Afrika: vutivi hinkwabyo
+Matiko ni madorobankulu
+Ntumbuluko ni jografi
+Matimu ni vanhu lava tivekaka
+Mindhavuko ni ndhavuko
+Mepe wa Afrika
+Dorobankulu
+Xifundzha
+Ntlangu wa matiko
+Madorobankulu
+Mireko
+Yi kwihi?
+{0}: dorobankulu i rihi?
+Mureko lowu i wa tiko rihi?
+Lava eka mepe: {0}
+Ntiyiso! U kumile nyeleti.
+A hi yona. Ringeta nakambe!
+Leyi landzelaka
+Xana a wu swi tiva leswaku…
+Kambela leswi u swi dyondzeke
+Tindzimi ta ximfumo
+Tindzimi ta ntirho
+Ti vulavuriwa nakambe
+N'walungu wa Afrika
+Vupeladyambu bya Afrika
+Xikarhi xa Afrika
+Vuxa bya Afrika
+Dzonga ra Afrika
+Hlawula tiko
+Leswi lulameke: {0}

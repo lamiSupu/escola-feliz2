@@ -1,0 +1,172 @@
+Bidaya
+Hisaab
+Lugaat
+Nadaafa
+Abu wa am
+Shuqul ta beit
+Jadwal
+Afrika
+Video
+Taqaddum
+Le usra
+Munu bi agara?
+Sawi akaunt taki
+Sawi akaunt tani
+Isim taki
+Umur
+Loon taki
+Sawi wa bada
+Kushu
+Ja wara
+Masa
+Salaam! Nina agara be li'ib?
+Bada agara
+Bada
+Kamil
+Salaam, {0}! Ahlan fi Escola Feliz.
+Salaam, {0}! Kamil min wen inta waga: {1}.
+Hadaf taki le yom de
+min nijuum ashara le yom de
+Tahaddi ta yom
+Rudu
+Kalaam ta yom
+Inta dairu agara shunu le yom de?
+Nijuum {0}
+Agara be video
+Shuf video kulu
+Kef nina bi hasib
+Tamriin ta hisaab
+Lammu
+Shiil
+Darab
+Gasim
+Shuf
+Tani
+Jadwal ta darab
+Mushkila ta hikaaya
+Musaada
+Sabag ta sanya sittiin
+Turug ta fikir
+Suaal ta kalaam
+Karta ta kalaam
+Rattib kalaam
+Kalaam tani
+Portugali
+Ingliizi
+Faransaawi
+Alwaan
+Haywanaat
+Arqaam
+Usra
+Madrasa
+Kweis shediid!
+Ajiib!
+Kweis!
+Mumtaaz!
+{0} Inta ligi nijma.
+{0} Inta ligi nijma. {1}
+Ma hu de. Jarib tani!
+Suaal {0} min {1}
+Li'ib tani
+Inta kammal!
+Nadaafa: hafiz jisim taki
+Kef bi gasil ide kweis
+Bilil ide taki be moya nadiif.
+Ruta sabuun wa sawi raqwa kitiir.
+Hakka kef, wara ide wa ben asaabi.
+Ma tansa dawafir wa ibhaam.
+Hakka sanya ishriin.
+Gasil be moya wa nashif be fuuta nadiif.
+Gasil sunuun: dagiiga itneen
+Gaayma taki ta yom de
+Sahi wala kizib?
+Sahi
+Kizib
+Ihtiraam abu wa am wa kubaar
+Inta bi sawi shunu?
+Qawaanin ta dahab
+Shuqul ta musaada fi beit
+Jawaab ta muhabba
+Sawi shuqul ta beit
+Shuqul taki
+Zidu
+Saa ta giraaya
+Nasaayih le giraaya kweis
+Wakit ta giraaya wa nom
+Nizaam taki kulu yom
+Ana bi nom saa kam?
+Ashaan nom kweis
+Khitta ta giraaya ta usbu
+Itneen
+Talaata
+Arba
+Khamiis
+Juma
+Sabit
+Ahad
+Video ta duruus
+Nina lammu!
+Alwaan
+Gasil ide
+Gasil sunuun
+Kalaam ta sihir
+Yom taki
+Taqaddum taki
+Nijuum le kulu mawduu
+Midaliyaat taki
+Midaliya al jaaya
+Nijma al awwal
+Nijma kabiir
+Midaliya jadiid: {0}!
+Hadaf ta yom de kammal!
+Salaam! Ana Nijma Sagayar. Azul mawduu ashaan bada!
+Salaam, {0}! Ana Nijma Sagayar. Azul mawduu ashaan bada!
+Kweis! Nijma tani!
+Inta sawi kweis shediid!
+Kamil keda!
+Ma fi mushkila, jarib tani!
+Inta bi gidir!
+Ide nadiif, jisim afiya!
+Afrika indu dawla arba wa khamsiin. Inta arif kulu?
+Shukran
+Aasif
+Am
+Abu
+Le usra wa mudarrisiin
+Lammu, shiil, jadwal wa mushkila.
+Ide, sunuun wa hammaam.
+Ihtiraam, musaada wa muhabba.
+Shuqul wa saa ta giraaya.
+Nizaam wa wakit ta nom.
+Duwal, tabiia, taariikh wa thaqaafa.
+Portugali, Ingliizi wa Faransaawi.
+Afrika: maarifa aam
+Duwal wa asima
+Tabiia wa jughraafiya
+Taariikh wa naas mashhuur
+Thaqaafa wa taqaaliid
+Kharita ta Afrika
+Asima
+Mantiqa
+Li'ib ta duwal
+Asima
+Alaam
+Hu wen?
+{0}: asima hu shunu?
+Alam de ta dawla yatu?
+Fattish fi kharita: {0}
+Sahi! Inta ligi nijma.
+Ma hu de. Jarib tani!
+Al jaay
+Inta arif inu…
+Jarib al inta agara
+Lugaat rasmi
+Lugaat ta shuqul
+Kamaan bi itkallam
+Shimaal Afrika
+Garib Afrika
+Wasat Afrika
+Shark Afrika
+Junuub Afrika
+Azul dawla
+Sahi: {0}

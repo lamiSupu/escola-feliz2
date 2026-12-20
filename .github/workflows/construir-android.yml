@@ -1,0 +1,31 @@
+# Constrói o APK Android da Escola Feliz na nuvem do GitHub (gratuito).
+# Como usar: põe esta pasta num repositório GitHub, abre o separador "Actions",
+# escolhe "Construir APK Android" e carrega em "Run workflow". No fim, descarrega
+# o ficheiro "Escola-Feliz-Android" (contém app-debug.apk) e instala-o no telefone.
+name: Construir APK Android
+on:
+  workflow_dispatch:
+  push:
+    paths: ['app-nativa/**', 'site/**']
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Instalar dependências
+        working-directory: app-nativa
+        run: npm ci || npm install
+      - name: Copiar o site para a app
+        working-directory: app-nativa
+        run: npx cap sync android
+      - name: Construir o APK
+        working-directory: app-nativa/android
+        run: chmod +x gradlew && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Escola-Feliz-Android
+          path: app-nativa/android/app/build/outputs/apk/debug/app-debug.apk

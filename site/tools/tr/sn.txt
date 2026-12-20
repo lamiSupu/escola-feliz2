@@ -1,0 +1,126 @@
+Gadzira akaundi yangu
+Gadzira imwe akaundi
+Zera
+Ruvara rwangu
+Gadzira utange
+Pinda
+Dzokera
+Dzima
+Tanga kudzidza
+Mhoro, {0}! Enderera paakamira: {1}.
+pa nyeredzi gumi nhasi
+Pindura
+Mutsara wezuva
+Nyeredzi {0}
+Dzidza nemavhidhiyo
+Ona mavhidhiyo ose
+Maverengero
+Kudzidzira masvomhu
+Wedzera
+Bvisa
+Wanza
+Govera
+Imwe
+Tafura yekuwanza
+Mibvunzo yenyaya
+Rubatsiro
+Makwikwi emasekondi 60
+Mazano ekufunga
+Mibvunzo yemazwi
+Makadhi emazwi
+Ronga mutsara
+Mumwe mutsara
+ChiPutukezi
+ChiRungu
+ChiFurenchi
+Zvinoshamisa!
+Zvakanakisa!
+{0} Wawana nyeredzi. {1}
+Utsanana: kuchengeta muviri wangu
+Kugeza maoko zvakanaka
+Nyorovesa maoko nemvura yakachena.
+Isa sipo ugadzire furo rakawanda.
+Kwesha zvanza, kumashure kwemaoko nepakati peminwe.
+Usakanganwa nzara nezvigunwe.
+Kwesha kwemasekondi 20.
+Suka nemvura woomesa nejira rakachena.
+Kukwesha mazino: maminitsi 2
+Rondedzero yangu yanhasi
+Ichokwadi here kana manyepo?
+Kuremekedza vabereki nevakuru
+Ungaitei?
+Mitemo yegoridhe
+Mabasa ekubatsira kumba
+Tsamba yerudo
+Kuita basa rekumba
+Mabasa angu
+Wedzera
+Wachi yekudzidza
+Mazano ekudzidza zviri nani
+Nguva yekudzidza neyekurara
+Hurongwa hwangu hwezuva nezuva
+Ndinofanira kurara nguva ipi?
+Kuti urare zvakanaka
+Hurongwa hwekudzidza hwevhiki
+Mavhidhiyo ezvidzidzo
+Ngatiwedzerei!
+Mavara
+Kugeza maoko
+Kukwesha mazino
+Mazwi emashiripiti
+Zuva rangu
+Kufambira mberi kwangu
+Nyeredzi pachidzidzo
+Menduru dzangu
+Menduru inotevera
+Nyeredzi yekutanga
+Nyeredzi huru
+Menduru itsva: {0}!
+Chinangwa chanhasi chazadziswa!
+Mhoro! Ndini Nyeredzana. Sarudza chidzidzo kuti utange!
+Mhoro, {0}! Ndini Nyeredzana. Sarudza chidzidzo kuti utange!
+Zvakanaka! Imwe nyeredzi!
+Uri kuita zvakanaka chaizvo!
+Ramba wakadaro!
+Hazvina basa, edza zvakare!
+Uchakwanisa!
+Maoko akachena, muviri une hutano!
+Afrika ine nyika 54. Unodziziva dzose here?
+Zvemhuri nevadzidzisi
+Kuwedzera, kubvisa, tafura nemibvunzo.
+Maoko, mazino nekugeza.
+Ruremekedzo, rubatsiro nerudo.
+Mabasa ekumba newachi yekudzidza.
+Hurongwa nenguva yekurara.
+Nyika, zvisikwa, nhoroondo netsika.
+ChiPutukezi, ChiRungu neChiFurenchi.
+Afrika: ruzivo rwese
+Nyika nemaguta makuru
+Zvisikwa nejogirafi
+Nhoroondo nevanhu vane mukurumbira
+Tsika nemagariro
+Mepu yeAfrika
+Guta guru
+Dunhu
+Mutambo wenyika
+Maguta makuru
+Mireza
+Iri kupi?
+{0}: guta guru nderipi?
+Mureza uyu ndewenyika ipi?
+Tsvaga pamepu: {0}
+Zvakanaka! Wawana nyeredzi.
+Handiyo. Edza zvakare!
+Inotevera
+Waizviziva here kuti…
+Edza zvawadzidza
+Mitauro yepamutemo
+Mitauro yebasa
+Zvakare zvinotaurwa
+Kuchamhembe kweAfrika
+Kumadokero kweAfrika
+Pakati peAfrika
+Kumabvazuva kweAfrika
+Kumaodzanyemba kweAfrika
+Sarudza nyika
+Zvakarurama: {0}

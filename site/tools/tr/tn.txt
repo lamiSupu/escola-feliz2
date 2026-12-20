@@ -1,0 +1,126 @@
+Dira akhaonto ya me
+Dira akhaonto e nngwe
+Dingwaga
+Mmala wa me
+Dira o simolole
+Tsena
+Boela morago
+Phimola
+Simolola go ithuta
+Dumela, {0}! Tswelela fa o emeng teng: {1}.
+mo dinaleding di le 10 gompieno
+Araba
+Polelo ya letsatsi
+Dinaledi di le {0}
+Ithute ka dibidio
+Bona dibidio tsotlhe
+Tsela ya go bala
+Katiso ya dipalo
+Kopanya
+Ntsha
+Atisa
+Kgaoganya
+E nngwe
+Tafole ya go atisa
+Mathata a dikgang
+Thuso
+Lobelo lwa metsotswana e le 60
+Maano a go akanya
+Dipotso tsa mafoko
+Dikarata tsa mafoko
+Rulaganya polelo
+Polelo e nngwe
+Sepotokisi
+Seesemane
+Sefora
+Go a gakgamatsa!
+Go tsamaile sentle thata!
+{0} O bone naledi. {1}
+Bophepa: go tlhokomela mmele wa me
+Tsela ya go tlhapa diatla sentle
+Kolobetsa diatla ka metsi a a phepa.
+Tsenya sesepa o dire dikgapa di le dintsi.
+Kgotlha diatla, kwa morago ga diatla le magareng a menwana.
+O se lebale dinala le menwana e metona.
+Kgotlha metsotswana e le 20.
+Tlhatswa ka metsi o omise ka toulo e e phepa.
+Go tlhatswa meno: metsotso e le 2
+Lenaane la me la gompieno
+Boammaaruri kgotsa maaka?
+Go tlotla batsadi le bagolo
+O ka dira eng?
+Melao ya gauta
+Ditiro tsa go thusa kwa gae
+Lekwalo la lorato
+Go dira tiro ya gae
+Ditiro tsa me
+Tsenya
+Ura ya go ithuta
+Dikgakololo tsa go ithuta botoka
+Nako ya go ithuta le go robala
+Thulaganyo ya me ya letsatsi le letsatsi
+Ke tshwanetse go robala ka nako mang?
+Go robala sentle
+Leano la go ithuta la beke
+Dibidio tsa dithuto
+A re kopanyeng!
+Mebala
+Go tlhapa diatla
+Go tlhatswa meno
+Mafoko a boselamose
+Letsatsi la me
+Kgatelopele ya me
+Dinaledi ka setlhogo
+Dimetale tsa me
+Metale e e latelang
+Naledi ya ntlha
+Naledi e kgolo
+Metale e ntšhwa: {0}!
+Maikemisetso a gompieno a fitlheletswe!
+Dumela! Ke Naledinyana. Tlhopha setlhogo go simolola!
+Dumela, {0}! Ke Naledinyana. Tlhopha setlhogo go simolola!
+Go siame! Naledi e nngwe!
+O dira sentle thata!
+Tswelela jalo!
+Ga go na mathata, leka gape!
+O tla kgona!
+Diatla tse di phepa, mmele o o itekanetseng!
+Aforika e na le dinaga di le 54. A o di itse tsotlhe?
+Ya lelapa le barutabana
+Go kopanya, go ntsha, ditafole le mathata.
+Diatla, meno le go tlhapa.
+Tlotlo, thuso le lorato.
+Ditiro tsa gae le ura ya go ithuta.
+Thulaganyo le nako ya go robala.
+Dinaga, tlholego, hisitori le ditso.
+Sepotokisi, Seesemane le Sefora.
+Aforika: kitso e e akaretsang
+Dinaga le metsemagolo
+Tlholego le thutafatshe
+Hisitori le batho ba ba itsegeng
+Ditso le ngwao
+Mmapa wa Aforika
+Motsemogolo
+Kgaolo
+Motshameko wa dinaga
+Metsemagolo
+Difolaga
+E kae?
+{0}: motsemogolo ke ofe?
+Folaga e ke ya naga efe?
+Batla mo mmapeng: {0}
+Go siame! O bone naledi.
+Ga se yone. Leka gape!
+E e latelang
+A o ne o itse gore…
+Leka se o se ithutileng
+Dipuo tsa semmuso
+Dipuo tsa tiro
+Gape go buiwa
+Aforika Bokone
+Aforika Bophirima
+Aforika Bogare
+Aforika Botlhaba
+Aforika Borwa
+Tlhopha naga
+Tse di nepagetseng: {0}

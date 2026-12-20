@@ -1,0 +1,126 @@
+Pangani akaunti yanga
+Pangani akaunti ina
+Zaka
+Mtundu wanga
+Pangani ndi kuyamba
+Lowani
+Bwererani
+Fufutani
+Yambani kuphunzira
+Moni, {0}! Pitirizani pomwe munasiyira: {1}.
+mwa nyenyezi 10 lero
+Yankhani
+Chiganizo cha tsiku
+Nyenyezi {0}
+Phunzirani ndi makanema
+Onani makanema onse
+Momwe mungawerengere
+Kuyeserera masamu
+Onjezani
+Chotsani
+Chulukitsani
+Gawani
+Ina
+Tebulo lochulukitsa
+Mavuto a nkhani
+Thandizo
+Mpikisano wa masekondi 60
+Njira zoganizira
+Mafunso a mawu
+Makadi a mawu
+Konzani chiganizo
+Chiganizo china
+Chipwitikizi
+Chingerezi
+Chifalansa
+Zodabwitsa!
+Zabwino kwambiri!
+{0} Mwapeza nyenyezi. {1}
+Ukhondo: kusamalira thupi langa
+Momwe mungasambire m'manja bwino
+Nyowetsani manja ndi madzi aukhondo.
+Ikani sopo ndi kupanga thovu lambiri.
+Pakani zikhatho, kumbuyo kwa manja ndi pakati pa zala.
+Musaiwale zikhadabo ndi zala zazikulu.
+Pakani kwa masekondi 20.
+Tsukani ndi madzi ndi kuumitsa ndi thaulo laukhondo.
+Kutsuka mano: mphindi 2
+Mndandanda wanga wa lero
+Zoona kapena zabodza?
+Kulemekeza makolo ndi akuluakulu
+Mungatani?
+Malamulo agolide
+Ntchito zothandiza kunyumba
+Kalata ya chikondi
+Kuchita homuweki
+Ntchito zanga
+Onjezani
+Wotchi yophunzirira
+Malangizo ophunzira bwino
+Nthawi yophunzira ndi yogona
+Ndondomeko yanga ya tsiku ndi tsiku
+Ndigone nthawi yanji?
+Kuti mugone bwino
+Ndondomeko yophunzira ya sabata
+Makanema a maphunziro
+Tiyeni tiwonjezere!
+Mitundu
+Kusamba m'manja
+Kutsuka mano
+Mawu amatsenga
+Tsiku langa
+Kupita patsogolo kwanga
+Nyenyezi pa mutu uliwonse
+Mendulo zanga
+Mendulo yotsatira
+Nyenyezi yoyamba
+Nyenyezi yapamwamba
+Mendulo yatsopano: {0}!
+Cholinga cha lero chakwaniritsidwa!
+Moni! Ndine Kanyenyezi. Sankhani mutu kuti muyambe!
+Moni, {0}! Ndine Kanyenyezi. Sankhani mutu kuti muyambe!
+Zabwino! Nyenyezi ina!
+Mukuchita bwino kwambiri!
+Pitirizani choncho!
+Palibe vuto, yesaninso!
+Mudzakwanitsa!
+Manja aukhondo, thupi lathanzi!
+Afirika ili ndi mayiko 54. Kodi mumawadziwa onse?
+Kwa banja ndi aphunzitsi
+Kuwonjezera, kuchotsa, matebulo ndi mavuto.
+Manja, mano ndi kusamba.
+Ulemu, thandizo ndi chikondi.
+Homuweki ndi wotchi yophunzirira.
+Ndondomeko ndi nthawi yogona.
+Mayiko, chilengedwe, mbiri ndi zikhalidwe.
+Chipwitikizi, Chingerezi ndi Chifalansa.
+Afirika: chidziwitso chonse
+Mayiko ndi mizinda ikuluikulu
+Chilengedwe ndi jogalafe
+Mbiri ndi anthu otchuka
+Zikhalidwe ndi miyambo
+Mapu a Afirika
+Likulu
+Chigawo
+Masewera a mayiko
+Malikulu
+Mbendera
+Ili kuti?
+{0}: likulu ndi chiyani?
+Mbendera iyi ndi ya dziko liti?
+Pezani pa mapu: {0}
+Zolondola! Mwapeza nyenyezi.
+Si limenelo. Yesaninso!
+Yotsatira
+Kodi mumadziwa kuti…
+Yesani zomwe mwaphunzira
+Zilankhulo zovomerezeka
+Zilankhulo za ntchito
+Zimalankhulidwanso
+Kumpoto kwa Afirika
+Kumadzulo kwa Afirika
+Pakati pa Afirika
+Kum'mawa kwa Afirika
+Kumwera kwa Afirika
+Sankhani dziko
+Zolondola: {0}

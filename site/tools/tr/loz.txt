@@ -1,0 +1,172 @@
+Kwa makalelo
+Kubala
+Bupuo
+Kutapa
+Bashemi
+Musebezi wa kwa ndu
+Linako
+Afrika
+Mavidio
+Kuzwela pili
+Kwa lubasi
+Ki mani ya ituta?
+Eza akaunti ya ka
+Eza akaunti ye ñwi
+Libizo la ka
+Lilimo
+Mubala wa ka
+Eza mi u kale
+Kena
+Kuta
+Pumula
+Lumela! Lu itute ka ku bapala?
+Kala ku ituta
+Kala
+Zwelapili
+Lumela, {0}! U amuhezwi kwa Escola Feliz.
+Lumela, {0}! Zwelapili fo ne u felelize: {1}.
+Mulelo wa ka wa kacenu
+mwa linaleli ze 10 kacenu
+Kanyiso ya lizazi
+Alaba
+Pulelo ya lizazi
+U bata ku ituta nto mañi kacenu?
+Linaleli ze {0}
+Ituta ka mavidio
+Bona mavidio kaufela
+Mo ku balelwa
+Ku ikwalisa ku bala
+Ekeza
+Zwisa
+Atisa
+Abanya
+Tatuba
+Ye ñwi
+Tafula ya ku atisa
+Butata bwa likwamba
+Tuso
+Mufuta wa mizuzwana ye 60
+Lizibiso za ku nahana
+Lipuzo za manzwi
+Makadi a manzwi
+Lukisa pulelo
+Pulelo ye ñwi
+SiPutukezi
+Sikuwa
+SiFora
+Mibala
+Lifolofolo
+Linombolo
+Lubasi
+Sikolo
+Ki hande hahulu!
+Ku makaza!
+Hande!
+Ki hande ku fita!
+{0} U fumani naleli.
+{0} U fumani naleli. {1}
+Haki yona. Lika hape!
+Puzo {0} ku {1}
+Bapala hape
+U felize!
+Kutapa: ku babalela mubili wa ka
+Mo ku tapelwa mazoho hande
+Kolobisa mazoho ka mezi a kenile.
+Beya sipisi mi u eze lifulo ze ñata.
+Kulubela mabeke, mwa mulaho wa mazoho ni mwahal'a minwana.
+U si ke wa libala manala ni minwana ye mituna.
+Kulubela mizuzwana ye 20.
+Tapisa ka mezi mi u omise ka taulo ye kenile.
+Ku tapisa meno: miniti ye 2
+Lisite ya ka ya kacenu
+Niti kamba buhata?
+Niti
+Buhata
+Ku kuteka bashemi ni bahulu
+U ne u ka eza cwañi?
+Milao ya gauda
+Misebezi ya ku tusa kwa ndu
+Liñolo la lilato
+Ku eza musebezi wa kwa ndu
+Misebezi ya ka
+Ekeza
+Sitopwatchi sa ku ituta
+Bunolo bwa ku ituta hande
+Linako la ku ituta ni la ku lobala
+Tukiso ya ka ya zazi ni zazi
+Ni swanela ku lobala ka nako mañi?
+Kuli u lobale hande
+Mulelo wa ku ituta wa sunda
+Mubulasunda
+Malobamabeli
+Malobamalalu
+Malobamane
+Mufilisunda
+Sabata
+Sunda
+Mavidio a lituto
+Lu ekeze!
+Mibala
+Ku tapa mazoho
+Ku tapisa meno
+Manzwi a makazo
+Lizazi la ka
+Kuzwela pili kwa ka
+Linaleli ka taba
+Limendale za ka
+Mendale ye tatama
+Naleli ya pili
+Naleli ye tuna
+Mendale ye nca: {0}!
+Mulelo wa kacenu u petilwe!
+Lumela! Ki na Kanaleli. Keta taba kuli u kale!
+Lumela, {0}! Ki na Kanaleli. Keta taba kuli u kale!
+Hande! Naleli ye ñwi!
+U eza hande hahulu!
+Zwelapili cwalo!
+Ha ku na taba, lika hape!
+U ka kona!
+Mazoho a kenile, mubili o pilile!
+Afrika i na ni linaha ze 54. Wa zi ziba kaufela?
+Ni itumezi
+Ni swalele
+Ma
+Ndate
+Kwa lubasi ni baluti
+Ku ekeza, ku zwisa, matafula ni butata.
+Mazoho, meno ni ku tapa.
+Likute, tuso ni lilato.
+Misebezi ni sitopwatchi sa ku ituta.
+Tukiso ni nako ya ku lobala.
+Linaha, bupilo bwa naha, ze ne li kale ni lizo.
+SiPutukezi, Sikuwa ni SiFora.
+Afrika: zibo ya kaufela
+Linaha ni mileneñi ye mituna
+Bupilo bwa naha ni jografi
+Litaba za kwamulaho ni batu ba ba zibahala
+Lizo ni sizo
+Mapa ya Afrika
+Muleneñi
+Sibaka
+Papali ya linaha
+Mileneñi
+Lifulaga
+I kai?
+{0}: muleneñi ki ufi?
+Fulaga ye ki ya naha mañi?
+Bata fa mapa: {0}
+Niti! U fumani naleli.
+Haki yona. Lika hape!
+Ye tatama
+Ne u ziba kuli…
+Lika ze u itutile
+Bupuo bwa mulao
+Bupuo bwa musebezi
+Hape ba bulela
+Mutulo wa Afrika
+Wiko wa Afrika
+Bukaci bwa Afrika
+Upa wa Afrika
+Mboela wa Afrika
+Keta naha
+Ze nepahezi: {0}

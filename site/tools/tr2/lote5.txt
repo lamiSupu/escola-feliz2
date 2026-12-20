@@ -1,0 +1,444 @@
+== pov
+Nha klasi
+Pre-skolar
+1.ª klasi
+2.ª klasi
+3.ª klasi
+4.ª klasi
+5.ª klasi
+6.ª klasi
+Lingu Purtuguis
+Studu di Meiu i Siensia
+Storia i Jiografia
+Kadernu di {0}: {1} izersisiu
+Bu ja fasi {0} di {1}.
+Kontinua na nº {0}
+Izersisiu nº {0} di {1}
+Nivel {0}
+Riba pa izersisius
+I kantu?
+Kal numuru ku falta?
+Kal ki numuru más garandi?
+I ki ora?
+I ki forma?
+I ki kor?
+Mininus pikininu
+Nunde ku {0} sta?
+Nunde ku letra {0} sta?
+I kantu ku ten?
+Kal ki más garandi?
+Kal ki más pikininu?
+Obi utru bias
+Tenta utru bias!
+Parabens!
+Kertu
+Streła
+Sigiunti
+Na muda lingu…
+== zdj
+Darasa langu
+Shikoli sha wana watiti
+Darasa la 1
+Darasa la 2
+Darasa la 3
+Darasa la 4
+Darasa la 5
+Darasa la 6
+Lugha ya Shireno
+Mazingira na Sayansi
+Historia na Jografia
+Daftari la {0}: mazoezi {1}
+Washa fanya {0} mwa {1}.
+Ndrongowa ha namba {0}
+Zoezi la namba {0} mwa {1}
+Kiwango {0}
+Rudi ha mazoezi
+Ni ngapvi?
+Namba ipvi ilio pvo?
+Namba ipvi iliyo nyinyi?
+Ni saa ngapvi?
+Umbo lini?
+Rangi ini?
+Wana watiti
+{0} ka hayi?
+Herufi {0} ka hayi?
+Ni ngapvi?
+Ipvi ndrongo?
+Ipvi ndziti?
+Sikiya tsena
+Jeza tsena!
+Hongera!
+Majibu ya haki
+Nyora
+Ireɗao
+Lugha ina badilishwa…
+== ff
+Kalaasi am
+Duɗal sukaaɓe tokooɓe
+Kalaasi 1ɓo
+Kalaasi 2ɓo
+Kalaasi 3ɓo
+Kalaasi 4ɓo
+Kalaasi 5ɓo
+Kalaasi 6ɓo
+Ɗemngal Portugees
+Taariindi e Siyaans
+Taariika e Jeografi
+Deftere {0}: golle {1}
+A gollii {0} e nder {1}.
+Jokku e limre {0}
+Golle limre {0} e nder {1}
+Tolno {0}
+Rutto e golle
+Ko ɗume?
+Limre hol ndee ndeeɗe?
+Limre hol ndee ɓuri mawnude?
+Ko waktu ɗume?
+Ko mbaadi hol ndii?
+Ko nooneeje hol ɗee?
+Sukaaɓe tokooɓe
+Hol to {0} woni?
+Hol to alkulal {0} woni?
+Ko ɗume woni?
+Hol ko ɓuri mawnude?
+Hol ko ɓuri tokoosude?
+Heɗito kadi
+Eto kadi!
+A jaaraama!
+Jaabawuuje goonga
+Koode
+Garoowo
+Ɗemngal ina waylee…
+== bem
+Ikalasi lyandi
+Isukulu lya bana abanono
+Ikalasi 1
+Ikalasi 2
+Ikalasi 3
+Ikalasi 4
+Ikalasi 5
+Ikalasi 6
+Ululimi lwa Portugal
+Ifyakuntanshi na Sayansi
+Ilyashi lya kale na Jografi
+Ibuuku lya {0}: imibombele {1}
+Nawabomba kale {0} pali {1}.
+Konkanya pa nambala {0}
+Umubombele wa nambala {0} pali {1}
+Icipimo {0}
+Bwelela ku mibombele
+Ni fingi?
+Nambala nshi yabula?
+Nambala nshi ikalamba?
+Ni nshita nshi?
+Ici cimonekele nshi?
+Iyi ni langi nshi?
+Abana abanono
+{0} ali kwi?
+Ilembo {0} lili kwi?
+Fyaba fingi?
+Cinshi cikalamba?
+Cinshi icinono?
+Umfwa na kabili
+Esha na kabili!
+Natotela sana!
+Amasuko ayalungika
+Intanda
+Icilekonkapo
+Ululimi lulealuka…
+== ng
+Ongundu yandje
+Ofikola yaanona aashona
+Ongundu 1
+Ongundu 2
+Ongundu 3
+Ongundu 4
+Ongundu 5
+Ongundu 6
+Elaka lyOshiputu
+Omudhingoloko nOsayensi
+Ondjokonona nOshitopolwa
+Embo lya {0}: omadhewo {1}
+Owa ninga nale {0} mu {1}.
+Tsikila pomuvalu {0}
+Edhewo lyomuvalu {0} mu {1}
+Ondondo {0}
+Galuka komadhewo
+Ongapi?
+Omuvalu guni gwa kana?
+Omuvalu guni omunene?
+Otundi yini?
+Oshimonikila shini shika?
+Olupe luni ndika?
+Aanona aashona
+{0} oku li peni?
+Ontumbo {0} oyi li peni?
+Oku na ngapi?
+Oshini oshinene?
+Oshini oshishona?
+Pulakena ishewe
+Kambadhala ishewe!
+Omagundjilo!
+Omayamukulo ga yuka
+Oonyothi
+Tayi landula
+Elaka otali lunduluthwa…
+== lua
+Kalasa kanyi
+Kalasa ka bana ba bakese
+Kalasa ka 1
+Kalasa ka 2
+Kalasa ka 3
+Kalasa ka 4
+Kalasa ka 5
+Kalasa ka 6
+Muakulu wa Mputulukesa
+Malongesha a buloba ne Siansa
+Bilele ne Jeografi
+Mukanda wa {0}: midimu {1}
+Udi muenze kale {0} mu {1}.
+Tungunuka ku nomba {0}
+Mudimu wa nomba {0} mu {1}
+Tshitupa {0}
+Pingana ku midimu
+Mbingapi?
+Nomba kayi idi ishadile?
+Nomba kayi idi minene?
+Mbola bungi kayi?
+Tshimfuanyi etshi ntshinyi?
+Langi eyi nkayi?
+Bana ba bakese
+{0} udi kuepi?
+Mukanda {0} udi kuepi?
+Bidi bingapi?
+Kayi kanene?
+Kayi kakese?
+Teleja kabidi
+Teta kabidi!
+Tuasakidila!
+Mandamuna malelela
+Mitoto
+Tshilonda
+Muakulu udi ushintuka…
+== sg
+Klasse ti mbi
+Ekole ti akete molenge
+Klasse 1
+Klasse 2
+Klasse 3
+Klasse 4
+Klasse 5
+Klasse 6
+Yanga ti Portugal
+Ndara ti sese na Siansi
+Tënë ti kozo na Zeografi
+Mbëti ti {0}: akua {1}
+Mo sara awe {0} na {1}.
+Ngbâ na nimero {0}
+Kua ti nimero {0} na {1}
+Ndo {0}
+Kiri na akua
+A yeke ngbanga?
+Nimero wa la ayeke pëpe?
+Nimero wa la akono ahon?
+A yeke ngbonga oke?
+Lo yeke ye wa?
+Couleur so ayeke wa?
+Akete molenge
+{0} ayeke na ndo wa?
+Mbëti {0} ayeke na ndo wa?
+Ayeke ngbanga?
+Wa la akono ahon?
+Wa la akete ahon?
+Mä mbeni hio
+Tara mbeni hio!
+Singila!
+Akiringo-tënë ti tâ tënë
+Atongoro
+So ayeke ga
+A yeke changé yanga…
+== dyu
+N ka kalanso
+Denmisɛnw ka lakɔli
+Kalanso 1nan
+Kalanso 2nan
+Kalanso 3nan
+Kalanso 4nan
+Kalanso 5nan
+Kalanso 6nan
+Pòritigikan
+Sigida ni Sɛnsi kalan
+Tariku ni Jeografi
+{0} gafe: degeliw {1}
+I ye {0} kɛ {1} la ka ban.
+Taa a fɛ nimɔrɔ {0} la
+Degeli nimɔrɔ {0} {1} la
+Hakɛ {0}
+Segin degeliw ma
+A ye joli ye?
+Nimɔrɔ jumɛn tɛ yen?
+Nimɔrɔ jumɛn ka bon?
+Lɛri joli don?
+Cogoya jumɛn don?
+Kulɛri jumɛn don?
+Denmisɛnw
+{0} bɛ min?
+Sɛbɛnni {0} bɛ min?
+U ye joli ye?
+Jumɛn ka bon?
+Jumɛn ka dɔgɔ?
+A lamɛn tugun
+A ɲini tugun!
+I ni ce!
+Jaabi ɲumanw
+Lolow
+Nata
+Kan bɛ ka yɛlɛma…
+== seh
+Kalasi yanga
+Xikola ya ana akuchepa
+Kalasi 1
+Kalasi 2
+Kalasi 3
+Kalasi 4
+Kalasi 5
+Kalasi 6
+Cipwitikizi
+Pyakuzungulira na Siyensiya
+Mbiri na Jiyografiya
+Bukhu ya {0}: mabasa {1}
+Mwacita kale {0} mu {1}.
+Pitiriza pa nambala {0}
+Basa ya nambala {0} mu {1}
+Ntsiku {0}
+Bwerera ku mabasa
+Ndi zingasi?
+Nambala ipi isasowa?
+Nambala ipi ikulu?
+Ndi ora zingasi?
+Ndi cithunzi cipi?
+Ndi kolo ipi?
+Ana akuchepa
+{0} ali kupi?
+Letra {0} iri kupi?
+Ziripo zingasi?
+Cipi cikulu?
+Cipi cing'ono?
+Bvera pomwe
+Yesera pomwe!
+Mwaphata!
+Matawiro akulungama
+Nyenyezi
+Inatowera
+Cilongero cinacinjwa…
+== vmw
+Ekalasi aka
+Esikola ya anamwane
+Ekalasi ya 1
+Ekalasi ya 2
+Ekalasi ya 3
+Ekalasi ya 4
+Ekalasi ya 5
+Ekalasi ya 6
+Elocwa ya Ephuthu
+Etthu sa elapo ni Siyensiya
+Ehistoria ni Yeografia
+Ekaterno ya {0}: miteko {1}
+Wapanke {0} mwa {1}.
+Ntitelela enumeru {0}
+Muteko wa enumeru {0} mwa {1}
+Ekapeelo {0}
+Ohokolela miteko
+Tthiyani?
+Enumeru xeeni ehirivo?
+Enumeru xeeni etokotoko?
+Ehora xeeni?
+Efoto ela exeeni?
+Ekoru ela exeeni?
+Anamwane
+{0} ori vayi?
+Eleetra {0} eri vayi?
+Siri sinkhayi?
+Exeeni etokotoko?
+Exeeni eyaakhaani?
+Wiriyana-tho
+Mweererye-tho!
+Koxukhuru!
+Waakhula woororomeleya
+Etheneri
+Enacharela
+Elocwa enarukunuxiwa…
+== loz
+Kilasi yaka
+Sikolo sa banana ba banyinyani
+Kilasi 1
+Kilasi 2
+Kilasi 3
+Kilasi 4
+Kilasi 5
+Kilasi 6
+Sipotukezi
+Za Lifasi ni Saensi
+Litaba za kwamulaho ni Jografi
+Buka ya {0}: misebezi {1}
+Se u ezize {0} kwa {1}.
+Zwelapili fa nomboro {0}
+Musebezi wa nomboro {0} kwa {1}
+Mwahahae {0}
+Kuta kwa misebezi
+Ki ze kai?
+Ki nomboro ifi ye si yo?
+Ki nomboro ifi ye tuna?
+Ki nako mañi?
+Sibupeho se ki sifi?
+Mubala o ki ufi?
+Banana ba banyinyani
+{0} u kai?
+Liñolo {0} li kai?
+Ki ze kai?
+Ki sifi se situna?
+Ki sifi se sinyinyani?
+Teeleza hape
+Lika hape!
+Mu ezize hande!
+Likalabo ze nepahezi
+Linaleli
+Ye tatama
+Puo i cinciwa…
+== ber
+Taneɣrit-iw
+Aɣerbaz n imecṭaḥ
+Aswir 1
+Aswir 2
+Aswir 3
+Aswir 4
+Aswir 5
+Aswir 6
+Tutlayt Taportugit
+Tamnaḍt d Tussna
+Amazray d Tarakalt
+Akaram n {0}: {1} n isenfaren
+Tgiḍ yakan {0} seg {1}.
+Kemmel deg wuṭṭun {0}
+Asenfar uṭṭun {0} seg {1}
+Aswir {0}
+Uɣal ɣer isenfaren
+Acḥal?
+Anwa uṭṭun i ixuṣṣen?
+Anwa uṭṭun i yugaren?
+Acḥal i tella tsaɛt?
+D acu i talɣa-a?
+D acu i ini-a?
+Imecṭaḥ
+Anda yella {0}?
+Anda tella tsekkilt {0}?
+Acḥal i llan?
+Anwa i yugaren?
+Anwa i d-imecṭeḥ?
+Sel tikkelt nniḍen
+Ɛreḍ tikkelt nniḍen!
+Ayuz!
+Tiririyin tiɣda
+Itran
+Ayen d-iteddun
+Tutlayt tettbeddil…

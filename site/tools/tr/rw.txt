@@ -1,0 +1,126 @@
+Kora konti yanjye
+Kora indi konti
+Imyaka
+Ibara ryanjye
+Kora utangire
+Injira
+Subira inyuma
+Siba
+Tangira kwiga
+Muraho, {0}! Komereza aho wari ugeze: {1}.
+ku nyenyeri 10 uyu munsi
+Subiza
+Interuro y'umunsi
+Inyenyeri {0}
+Iga ukoresheje amashusho
+Reba amashusho yose
+Uko babara
+Kwitoza kubara
+Guteranya
+Gukuramo
+Gukuba
+Kugabanya
+Ikindi
+Imbonerahamwe yo gukuba
+Ibibazo by'inkuru
+Ubufasha
+Isiganwa ry'amasegonda 60
+Amayeri yo gutekereza
+Ibibazo by'amagambo
+Amakarita y'amagambo
+Tunganya interuro
+Indi nteruro
+Igiporutugali
+Icyongereza
+Igifaransa
+Ni agatangaza!
+Ni indashyikirwa!
+{0} Ubonye inyenyeri. {1}
+Isuku: kwita ku mubiri wanjye
+Uko bakaraba intoki neza
+Tosa intoki n'amazi meza.
+Shyiraho isabune ukore ifuro ryinshi.
+Siga ibiganza, inyuma y'intoki no hagati y'intoki.
+Ntiwibagirwe inzara n'igikumwe.
+Siga mu masegonda 20.
+Yunyuguza amazi uhanagure n'igitambaro gisukuye.
+Koza amenyo: iminota 2
+Urutonde rwanjye rw'uyu munsi
+Ni ukuri cyangwa ni ibinyoma?
+Kubaha ababyeyi n'abakuru
+Wakora iki?
+Amategeko ya zahabu
+Ubutumwa bwo gufasha mu rugo
+Akabaruwa k'urukundo
+Gukora imikoro yo mu rugo
+Imikoro yanjye
+Ongeraho
+Isaha yo kwiga
+Inama zo kwiga neza
+Igihe cyo kwiga no kuryama
+Gahunda yanjye ya buri munsi
+Nkwiye kuryama saa ngahe?
+Kugira ngo uryame neza
+Gahunda yo kwiga y'icyumweru
+Amashusho y'amasomo
+Reka duteranye!
+Amabara
+Gukaraba intoki
+Koza amenyo
+Amagambo y'ubumaji
+Umunsi wanjye
+Iterambere ryanjye
+Inyenyeri ku nsanganyamatsiko
+Imidari yanjye
+Umudari ukurikira
+Inyenyeri ya mbere
+Inyenyeri ikomeye
+Umudari mushya: {0}!
+Intego y'uyu munsi yagezweho!
+Muraho! Ndi Nyenyerikazi. Hitamo insanganyamatsiko utangire!
+Muraho, {0}! Ndi Nyenyerikazi. Hitamo insanganyamatsiko utangire!
+Ni byiza! Indi nyenyeri!
+Urimo kwitwara neza cyane!
+Komeza utyo!
+Nta kibazo, ongera ugerageze!
+Uzabishobora!
+Intoki zisukuye, umubiri muzima!
+Afurika ifite ibihugu 54. Urabizi byose?
+Ku muryango n'abarimu
+Guteranya, gukuramo, gukuba n'ibibazo.
+Intoki, amenyo no koga.
+Kubaha, gufasha n'urukundo.
+Imikoro n'isaha yo kwiga.
+Gahunda n'igihe cyo kuryama.
+Ibihugu, ibidukikije, amateka n'imico.
+Igiporutugali, Icyongereza n'Igifaransa.
+Afurika: ubumenyi rusange
+Ibihugu n'imirwa mikuru
+Ibidukikije n'ubumenyi bw'isi
+Amateka n'abantu b'ibyamamare
+Imico n'imigenzo
+Ikarita ya Afurika
+Umurwa mukuru
+Akarere
+Umukino w'ibihugu
+Imirwa mikuru
+Amabendera
+Kiri he?
+{0}: umurwa mukuru ni uwuhe?
+Iri bendera ni iry'ikihe gihugu?
+Shakira ku ikarita: {0}
+Ni byo! Ubonye inyenyeri.
+Si cyo. Ongera ugerageze!
+Ibikurikira
+Wari uzi ko…
+Isuzume ibyo wize
+Indimi zemewe
+Indimi z'akazi
+Havugwa kandi
+Afurika y'Amajyaruguru
+Afurika y'Iburengerazuba
+Afurika yo Hagati
+Afurika y'Iburasirazuba
+Afurika y'Amajyepfo
+Hitamo igihugu
+Ibyo watsinze: {0}
