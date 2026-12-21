@@ -1,0 +1,52 @@
+# Iguais | Diferente | Sequências | Mais e menos | Qual é igual? | Qual é diferente? | O que vem a seguir? | Onde há mais? | Onde há menos?
+es|Iguales|Diferente|Secuencias|Más y menos|¿Cuál es igual?|¿Cuál es diferente?|¿Qué viene después?|¿Dónde hay más?|¿Dónde hay menos?
+sw|Sawa|Tofauti|Mfuatano|Zaidi na pungufu|Kipi ni sawa?|Kipi ni tofauti?|Kinachofuata ni nini?|Wapi kuna zaidi?|Wapi kuna pungufu?
+ar|متشابهة|مختلف|متتاليات|أكثر وأقل|أيها المطابق؟|أيها المختلف؟|ماذا يأتي بعد ذلك؟|أين يوجد أكثر؟|أين يوجد أقل؟
+ha|Iri ɗaya|Daban|Jeri|Yawa da kaɗan|Wanne ne iri ɗaya?|Wanne ne daban?|Me zai biyo baya?|Ina ne ya fi yawa?|Ina ne ya fi kaɗan?
+yo|Bákan náà|Ó yàtọ̀|Ìtẹ̀léra|Púpọ̀ àti díẹ̀|Èwo ló jọ ọ́?|Èwo ló yàtọ̀?|Kí ló kàn?|Níbo ló pọ̀ jù?|Níbo ló kéré jù?
+am|ተመሳሳይ|የተለየ|ቅደም ተከተል|ብዙና ጥቂት|የትኛው ተመሳሳይ ነው?|የትኛው የተለየ ነው?|ቀጥሎ ምን ይመጣል?|የት ብዙ አለ?|የት ጥቂት አለ?
+zu|Okufanayo|Okuhlukile|Ukulandelana|Okuningi nokuncane|Yikuphi okufanayo?|Yikuphi okuhlukile?|Kulandela ini?|Kuphi lapho kuningi khona?|Kuphi lapho kuncane khona?
+so|Isku mid|Ka duwan|Isku xig|Badan iyo yar|Kee la mid ah?|Kee ka duwan?|Maxaa xiga?|Xaggee ku badan?|Xaggee ku yar?
+mg|Mitovy|Hafa|Filaharana|Be sy kely|Iza no mitovy?|Iza no hafa?|Inona no manaraka?|Aiza no betsaka?|Aiza no vitsy?
+af|Dieselfde|Anders|Patrone|Meer en minder|Watter een is dieselfde?|Watter een is anders?|Wat kom volgende?|Waar is meer?|Waar is minder?
+xh|Okufanayo|Okwahlukileyo|Ukulandelelana|Ngaphezulu nangaphantsi|Yeyiphi efanayo?|Yeyiphi eyahlukileyo?|Kulandela ntoni?|Phi apho kukhona ngaphezulu?|Phi apho kukhona ngaphantsi?
+ig|Otu ihe|Dị iche|Usoro|Ọtụtụ na ole na ole|Kedu nke yiri ya?|Kedu nke dị iche?|Gịnị na-esote?|Ebee ka ọ ka ukwuu?|Ebee ka ọ dị ntakịrị?
+rw|Bisa|Bitandukanye|Ikurikirana|Byinshi n'bike|Ni ikihe gisa?|Ni ikihe gitandukanye?|Ni iki gikurikira?|Ni he hari byinshi?|Ni he hari bike?
+rn|Bisa|Bitandukanye|Ugukurikirana|Vyinshi n'bike|Ni ikihe gisa?|Ni ikihe gitandukanye?|Ni igiki gikurikira?|Ni hehe hari vyinshi?|Ni hehe hari bike?
+om|Walfakkaata|Adda|Tartiiba|Baay'ee fi xiqqoo|Kam walfakkaata?|Kam adda?|Itti aanee maaltu dhufa?|Eessa baay'eetu jira?|Eessa xiqqootu jira?
+ti|ተመሳሰልቲ|ዝተፈለየ|ተኸታታሊ|ብዙሕን ውሑድን|ኣየናይ ይመሳሰል?|ኣየናይ ይፍለ?|ቀጺሉ እንታይ ይመጽእ?|ኣበይ ይበዝሕ?|ኣበይ ይውሕድ?
+sn|Zvakafanana|Zvakasiyana|Kutevedzana|Zvakawanda nezvishoma|Ndechipi chakafanana?|Ndechipi chakasiyana?|Chii chinotevera?|Kupi kune zvakawanda?|Kupi kune zvishoma?
+tn|Tse di tshwanang|Se se farologaneng|Tatelano|Bontsi le bonnye|Ke sefe se se tshwanang?|Ke sefe se se farologaneng?|Go latela eng?|Go kae kwa go nang le bontsi?|Go kae kwa go nang le bonnye?
+st|Tse tshwanang|Se fapaneng|Tatelano|Ho hongata le ho honyenyane|Ke sefe se tshwanang?|Ke sefe se fapaneng?|Ho latela eng?|Ho hokae moo ho leng hongata?|Ho hokae moo ho leng honyenyane?
+ny|Zofanana|Chosiyana|Motsatizana|Zambiri ndi zochepa|Chofanana ndi chiti?|Chosiyana ndi chiti?|Chotsatira ndi chiyani?|Kuli kuti kumene kuli zambiri?|Kuli kuti kumene kuli zochepa?
+kmb|Ia difu|Kia diferu|Ia kuyulukila|Ia vulu ni ia ndenge|Kiebhi kia difu?|Kiebhi kia diferu?|Kiebhi kia kaiela?|Kuebhi kuala ia vulu?|Kuebhi kuala ia ndenge?
+umb|Via lisoka|Ca lisiyana|Vi kuamamako|Vialua lavitito|Cipi ca lisoka?|Cipi ca lisiyana?|Cipi ci kuãimo?|Pi pali vialua?|Pi pali vitito?
+kg|Ya kufwanakana|Ya kuswaswana|Ndonga|Mingi ti fioti|Ikwa ke fwanakana?|Ikwa ke swaswana?|Inki ke landa?|Wapi kele mingi?|Wapi kele fioti?
+cjk|Yaliseza|Yalisa|Mulonga|Yinji ni yikehe|Chika chaliseza?|Chika chalisa?|Yika yinakwiza?|Kulihi kuli yinji?|Kulihi kuli yikehe?
+wo|Yu niroo|Bu wuute|Toftal|Bari ak tuuti|Ban moo niroo?|Ban moo wuute?|Lan moo topp?|Fan la ëpp?|Fan la gën a tuuti?
+bm|Kelen|Danfaralen|Tugunni|Caman ni dɔɔnin|Jumɛn ye kelen ye?|Jumɛn danfaralen don?|Mun bɛ na a kɔ?|Caman bɛ min?|Dɔɔnin bɛ min?
+ee|Sɔsɔwo|Totoe|Ɖoɖo|Geɖe kple ʋɛ|Ka sɔ kplii?|Ka to vovo?|Nu ka kplɔe ɖo?|Afi ka geɖe le?|Afi ka ʋɛ le?
+ak|Sɛ|Ɛsono|Ntoatoaso|Pii ne kakra|Deɛ ɛwɔ he na ɛsɛ?|Deɛ ɛwɔ he na ɛsono?|Ɛdeɛn na ɛdi hɔ?|Ɛhe na ɛdɔɔso?|Ɛhe na ɛsua?
+lg|Ebifaanana|Ekyawukana|Okuddiriŋŋana|Bingi ne bitono|Ki ekifaanana?|Ki ekyawukana?|Kiki ekiddako?|Wa we biri bingi?|Wa we biri bitono?
+ts|Leswi fanaka|Lexi hambaneke|Ku landzelelana|Swo tala ni swo tsongo|Xihi lexi fanaka?|Xihi lexi hambaneke?|Ku landzela yini?|Kwihi laha ku nga na swo tala?|Kwihi laha ku nga na swo tsongo?
+kea|Igual|Diferenti|Sekuénsia|Más i ménus|Kal ki é igual?|Kal ki é diferenti?|Kuzé ki ta ben dipôs?|Undi ki ten más?|Undi ki ten ménus?
+crs|Parey|Diferan|Lasekans|Plis ek mwens|Lekel ki parey?|Lekel ki diferan?|Ki pou vin apre?|Kot i annan plis?|Kot i annan mwens?
+mfe|Parey|Diferan|Lasekans|Plis ek mwins|Lekel ki parey?|Lekel ki diferan?|Ki pou vinn apre?|Kot ena plis?|Kot ena mwins?
+kri|Di sem|Difrɛn|Patɛn|Mɔ ɛn lɛs|Us wan na di sem?|Us wan difrɛn?|Wetin de kam nɛks?|Usay bɔku de?|Usay smɔl de?
+ss|Lokufanako|Lokwehlukile|Kulandzelana|Lokunyenti nalokuncane|Ngumuphi lofanako?|Ngumuphi lowehlukile?|Kulandzela ini?|Kuphi lapho kunyenti khona?|Kuphi lapho kuncane khona?
+nd|Okufananayo|Okuhlukileyo|Ukulandelana|Okunengi lokuncane|Yikuphi okufananayo?|Yikuphi okuhlukileyo?|Kulandela kuphi?|Ngaphi lapho okunengi khona?|Ngaphi lapho okuncane khona?
+ki|Ihaanaine|Kĩrĩa kĩtiganĩte|Mũrũmĩrĩrie|Nyingĩ na nini|Nĩ kĩrĩkũ kĩhaanaine?|Nĩ kĩrĩkũ kĩtiganĩte?|Nĩ kĩĩ kĩrũmĩrĩire?|Nĩ kũ kũrĩ nyingĩ?|Nĩ kũ kũrĩ nini?
+luo|Machalre|Mopogore|Luwruok|Mangeny gi matin|Mane machalre?|Mane mopogore?|En ang'o ma luwo?|Kanye ma nitie mangeny?|Kanye ma nitie matin?
+mos|Sẽn wõnda taab|Sẽn yaa toor|Pʋgb-n-taare|Wʋsgo la bilfu|Bʋg n wõnda?|Bʋg n yaa toor?|Bõe n pʋgd?|Yɛ la wʋsgo be?|Yɛ la bilfu be?
+pov|Igual|Diferenti|Sekuénsia|Más i menus|Kal ki igual?|Kal ki diferenti?|Kal ku na bin dipus?|Nunde ku ten más?|Nunde ku ten menus?
+zdj|Sawa|Tafauti|Mfuatano|Zaidi na kitsi|Ipvi sawa?|Ipvi tafauti?|Ndjo ini inayo landra?|Hayi kuna zaidi?|Hayi kuna kitsi?
+ff|Nanndooji|Ceertuɗo|Jokkondiral|Ko heewi e ko famɗi|Hol ko nanndi?|Hol ko ceerti?|Ko ɗume ina rewa?|Hol to ɓuri heewde?|Hol to ɓuri famɗude?
+bem|Ifyapalana|Icapusanako|Ukukonkana|Ifingi ne fyanono|Cinshi icapalana?|Cinshi icapusanako?|Cinshi cikonkapo?|Kwi kuli ifingi?|Kwi kuli fyanono?
+ng|Iifaathana|Shi ili ya yooloka|Elandulathano|Oyindji noyishona|Oshini sha faathana?|Oshini sha yooloka?|Oshike tashi landula?|Openi pu na oyindji?|Openi pu na oyishona?
+lua|Bidi bifuanangane|Tshidi tshishilangane|Mulongo|Bia bungi ne bikese|Kayi kafuanangane?|Kayi kashilangane?|Tshinyi tshidi tshilonda?|Kuepi kudi bia bungi?|Kuepi kudi bikese?
+sg|Ayeke oko|Ayeke nde|Molongo|Mingi na kete|Wa la ayeke oko?|Wa la ayeke nde?|Nyen la ague na pekoni?|Na ndo wa la a yeke mingi?|Na ndo wa la a yeke kete?
+dyu|Kelen|Danfaralen|Tugunni|Caman ni dɔɔni|Jumɛn ye kelen ye?|Jumɛn danfaralen don?|Mun bɛ na a kɔ?|Caman bɛ min?|Dɔɔni bɛ min?
+seh|Zakulingana|Cakusiyana|Kutowerana|Zinji na zing'ono|Cipi cakulingana?|Cipi cakusiyana?|Ninji cinatowera?|Kupi kuna zinji?|Kupi kuna zing'ono?
+vmw|Sinalikana|Yoovirikana|Othaharelana|Sinchipale ni vakhaani|Exeeni enalikana?|Exeeni yoovirikana?|Exeeni enacharela?|Vayi vanchipale?|Vayi vakhaani?
+loz|Ze swana|Se si ka shutana|Tatelano|Ze ñata ni ze nyinyani|Ki sifi se si swana?|Ki sifi se si ka shutana?|Ki sika se si tatama?|Ki kai ko ku ñata?|Ki kai ko ku nyinyani?
+ber|Ttemcabin|Yemgarad|Tasmekta|Ugar d drus|Anwa i yemcabin?|Anwa i yemgaraden?|D acu i d-iteddun?|Anda i ugar?|Anda i drus?

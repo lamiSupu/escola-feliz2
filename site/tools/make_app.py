@@ -124,7 +124,7 @@ for d in ['icons', 'fonts', 'flags', 'lang']:
 pre += ['./media/%s' % f for f in sorted(os.listdir(os.path.join(OUT, 'media'))) if f.endswith('.jpg')]
 sw = '''/* Escola Feliz: guarda a app no aparelho para funcionar sem internet.
    Ao mudar o conteúdo, aumente o número da versão abaixo. */
-const C='escola-feliz-v15';
+const C='escola-feliz-v16';
 const FILES=%s;
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

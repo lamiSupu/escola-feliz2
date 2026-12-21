@@ -280,3 +280,12 @@ for _f in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file_
         _p=PACKS[_c]
         if 'd' not in _p: _p['d']=dict(zip(CORE,_p['t']))
         _p['d'].update({k:v for k,v in zip(_K2,_v) if k!='#skip'})
+
+# --- Pequeninos: 4 categorias novas (tools/tr2/peq.txt, "codigo|9 frases") ---
+_KP=['Iguais','Diferente','Sequências','Mais e menos','Qual é igual?','Qual é diferente?','O que vem a seguir?','Onde há mais?','Onde há menos?']
+for _ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'tr2','peq.txt'),encoding='utf-8'):
+    _ln=_ln.rstrip('\n')
+    if not _ln or _ln.startswith('#'): continue
+    _c,*_v=_ln.split('|')
+    assert len(_v)==len(_KP),(_c,len(_v))
+    if _c in PACKS: PACKS[_c]['d'].update(dict(zip(_KP,_v)))
