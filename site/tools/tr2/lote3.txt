@@ -18,7 +18,7 @@ Kilembu {0}
 Vutuka ku ikalakalu
 Kiebhi?
 Nimeru kiebhi ki kambe?
-Nimeru kiebhi ki dikota?
+Nimeru kiebhi kionene?
 Ola kiebhi?
 Kifwa kiki kiebhi?
 Kolo iii iebhi?
@@ -26,8 +26,8 @@ Ana a ndenge
 {0} uala kuebhi?
 Dixi {0} diala kuebhi?
 Kiebhi kiala?
-Kiebhi ki dikota?
-Kiebhi ki ndenge?
+Kiebhi kionene?
+Kiebhi kiofele?
 Iva dingi
 Tesa dingi!
 Kiambote!
@@ -53,7 +53,7 @@ Amamako konumeru {0}
 Ocilinga conumeru {0} pokati ka {1}
 Ocipango {0}
 Tiukila kovilinga
-Vialwa?
+Vinami?
 Numeru yipi ya tunda?
 Numeru yipi yinene?
 Ola yipi?
@@ -62,7 +62,7 @@ Ombala eyi yipi?
 Omãla vatito
 {0} pi a kasi?
 Onoleta {0} pi yi kasi?
-Vialwa vi kasi?
+Vinami vi kasi?
 Cipi cinene?
 Cipi citito?
 Yeva vali
@@ -141,7 +141,7 @@ Chika chinene?
 Chika chikehe?
 Yeva cheka
 Yeseka cheka!
-Kalunga!
+Waissamba!
 Ngakulo jalita
 Tutumbwa
 Yinakawe

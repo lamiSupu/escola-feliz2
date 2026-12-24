@@ -19,8 +19,8 @@ sn|Zvakafanana|Zvakasiyana|Kutevedzana|Zvakawanda nezvishoma|Ndechipi chakafanan
 tn|Tse di tshwanang|Se se farologaneng|Tatelano|Bontsi le bonnye|Ke sefe se se tshwanang?|Ke sefe se se farologaneng?|Go latela eng?|Go kae kwa go nang le bontsi?|Go kae kwa go nang le bonnye?
 st|Tse tshwanang|Se fapaneng|Tatelano|Ho hongata le ho honyenyane|Ke sefe se tshwanang?|Ke sefe se fapaneng?|Ho latela eng?|Ho hokae moo ho leng hongata?|Ho hokae moo ho leng honyenyane?
 ny|Zofanana|Chosiyana|Motsatizana|Zambiri ndi zochepa|Chofanana ndi chiti?|Chosiyana ndi chiti?|Chotsatira ndi chiyani?|Kuli kuti kumene kuli zambiri?|Kuli kuti kumene kuli zochepa?
-kmb|Ia difu|Kia diferu|Ia kuyulukila|Ia vulu ni ia ndenge|Kiebhi kia difu?|Kiebhi kia diferu?|Kiebhi kia kaiela?|Kuebhi kuala ia vulu?|Kuebhi kuala ia ndenge?
-umb|Via lisoka|Ca lisiyana|Vi kuamamako|Vialua lavitito|Cipi ca lisoka?|Cipi ca lisiyana?|Cipi ci kuãimo?|Pi pali vialua?|Pi pali vitito?
+kmb|Ia sokela|Kiengi|Ia kukaiela|Kiavulu ni kiofele|Kiebhi kiasokela?|Kiebhi kiengi?|Kiebhi kia kaiela?|Kuebhi kuala kiavulu?|Kuebhi kuala kiofele?
+umb|Via lisoka|Ca kambuka|Vi kuamamako|Vialua lavitito|Cipi ca lisoka?|Cipi ca kambuka?|Cipi ci kuãimo?|Pi pali vialua?|Pi pali vitito?
 kg|Ya kufwanakana|Ya kuswaswana|Ndonga|Mingi ti fioti|Ikwa ke fwanakana?|Ikwa ke swaswana?|Inki ke landa?|Wapi kele mingi?|Wapi kele fioti?
 cjk|Yaliseza|Yalisa|Mulonga|Yinji ni yikehe|Chika chaliseza?|Chika chalisa?|Yika yinakwiza?|Kulihi kuli yinji?|Kulihi kuli yikehe?
 wo|Yu niroo|Bu wuute|Toftal|Bari ak tuuti|Ban moo niroo?|Ban moo wuute?|Lan moo topp?|Fan la ëpp?|Fan la gën a tuuti?
